@@ -60,6 +60,10 @@ button,[role="button"],select,summary,input,textarea{min-height:2.75rem}
 .hero-photo figcaption{font-size:.86rem;color:#dcead6;padding:6px 2px 10px}
 .datebar{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0}
 .chip{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:6px 14px;font-size:.88rem;font-weight:600}
+.chip-link{color:inherit;text-decoration:none;cursor:pointer;transition:background .15s ease,border-color .15s ease,transform .1s ease}
+.chip-link:hover{background:rgba(255,255,255,.27);border-color:rgba(255,255,255,.65)}
+.chip-link:active{transform:scale(.97)}
+.chip-link:focus-visible{outline:2px solid #fff;outline-offset:2px}
 /* Ticker */
 .ticker{background:var(--accent);color:#fff;display:flex;align-items:stretch}
 .ticker-view{overflow:hidden;white-space:nowrap;flex:1;display:flex;align-items:center}
@@ -128,16 +132,18 @@ button,[role="button"],select,summary,input,textarea{min-height:2.75rem}
 .cal-cell:hover{border-color:var(--brand)}
 .cal-cell.sel{border-color:var(--brand);box-shadow:0 0 0 2.5px var(--brand),0 3px 8px rgba(28,42,26,.14)}
 .cal-cell.today.sel{box-shadow:0 0 0 2.5px #ffe9b0,0 0 0 5px var(--brand),0 3px 8px rgba(28,42,26,.14)}
-.cal-cell .ev{display:-webkit-box;-webkit-line-clamp:2;line-clamp:2;-webkit-box-orient:vertical;width:100%;font-size:.6rem;line-height:1.3;font-weight:600;color:var(--ink2);text-align:left;min-height:2.6em;max-height:2.6em;overflow:hidden;padding-right:20px;word-break:break-word}
-.cal-cell .ad{position:absolute;top:4px;right:5px;font-size:.66rem;font-weight:600;color:var(--ink2);line-height:1.2}
-.cal-cell .bs{font-size:1.3rem;font-weight:700;line-height:1.2;margin-top:1px}
-.cal-cell .tithi{display:block;font-size:.64rem;line-height:1.25;color:var(--ink2);margin-top:1px}
+.cal-cell .ev{display:block;width:100%;font-size:.66rem;line-height:1.6;font-weight:600;color:var(--ink2);text-align:left;min-height:3.2em;padding:1px 20px 1px 1px;overflow-wrap:break-word;word-break:break-word}
+.cal-cell .ev .ev-more{display:block;font-weight:800;color:var(--brand2);margin-top:1px}
+.cal-cell .ad{position:absolute;top:4px;right:5px;font-size:.66rem;font-weight:600;color:var(--ink2);line-height:1.35}
+.cal-cell .bs{font-size:1.3rem;font-weight:700;line-height:1.4;margin-top:2px;padding:1px 0}
+.cal-cell .tithi{display:block;font-size:.67rem;line-height:1.55;color:var(--ink2);margin-top:2px;padding-bottom:2px}
 .cal-cell.sat .bs{color:var(--red)}
 .cal-cell.fest .bs{color:var(--red)}
 .cal-cell.fest .ev{color:var(--red)}
 .cal-cell.today{background:var(--brand);border-color:var(--brand)}
 .cal-cell.today .bs{color:#fff}
 .cal-cell.today .ev,.cal-cell.today .tithi,.cal-cell.today .ad{color:#eaf5ea}
+.cal-cell.today .ev .ev-more{color:#ffe9b0}
 .cal-cell.empty{border:0;background:transparent;cursor:default;min-height:0}
 .cal-day{margin-top:14px;background:var(--surface2);border:1px solid var(--line);border-radius:12px;padding:14px 16px;box-shadow:var(--shadow)}
 .cal-day .cd-main{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
@@ -158,7 +164,7 @@ button,[role="button"],select,summary,input,textarea{min-height:2.75rem}
 .hol-badge{background:var(--red);color:#fff;font-size:.72rem;font-weight:800;border-radius:999px;padding:1px 9px;vertical-align:middle;white-space:nowrap}
 .fest-row.hol{border-color:var(--red)}
 .fest-row.hol b{color:var(--red)}
-@media(max-width:560px){.cal-cell{min-height:86px;padding:3px 2px 4px}.cal-cell .bs{font-size:1.05rem}.cal-cell .ev{font-size:.52rem;padding-right:14px}.cal-cell .ad{font-size:.58rem;top:3px;right:3px}.cal-cell .tithi{font-size:.56rem}.cal-dow div{font-size:.72rem}.cal-dow,.cal-grid{gap:3px}}
+@media(max-width:560px){.cal-cell{min-height:88px;padding:4px 2px 5px}.cal-cell .bs{font-size:1.08rem}.cal-cell .ev{font-size:.57rem;padding-right:15px}.cal-cell .ad{font-size:.58rem;top:3px;right:3px}.cal-cell .tithi{font-size:.59rem}.cal-dow div{font-size:.72rem}.cal-dow,.cal-grid{gap:3px}}
 /* Patro hub — मिति परिवर्तन, पर्व सूची, जग्गा नाप, अंक परिवर्तन, नोटहरू, थप सेवाहरू */
 .hub-card{margin-top:14px}
 .hub-card h3{margin-top:0}
@@ -395,8 +401,8 @@ footer li{margin-bottom:6px}
       <p class="settlements"><span aria-hidden="true">📍</span> कालागौडी · आमघाट · मरघटिया · मरघटिया शिविर · तिलकी · चन्दापुर · दुवाहा · एकान्तकुना · शान्तिटोल · जैजाला · दमलपट्टी · खल्ला कालागौडी · खल्ला · खल्ला शिविर · वसन्तपुर · कुण्डा टोल · वैशाखा शिविर</p>
       <p>कञ्चनपुर, सुदूरपश्चिम प्रदेश · साविक देखतभुली गा.वि.स. क्षेत्र — नागरिक बडापत्र, सूचना, जनप्रतिनिधि सम्पर्क र वडाका सबै सेवाहरू अब तपाईंको मोबाइलमै।</p>
       <div class="datebar">
-        <span class="chip" id="bsDate">📅 आज: …</span>
-        <span class="chip" id="adDate"></span>
+        <a class="chip chip-link" id="bsDate" href="#patro" title="पात्रो खोल्नुहोस्">📅 आज: …</a>
+        <a class="chip chip-link" id="adDate" href="#patro" title="पात्रो खोल्नुहोस्" aria-label="अंग्रेजी मिति — पात्रो खोल्नुहोस्"></a>
       </div>
     </div>
     <figure class="hero-photo" style="margin:0">
@@ -442,6 +448,14 @@ footer li{margin-bottom:6px}
 
       <article class="rcm-card">
         <div class="rcm-badges"><span class="rcm-type live">🔴 लाइभ</span><span class="rcm-date">📅 १९ मंसिर २०८३</span></div>
+        <div class="rcm-embed"><iframe class="vid" src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2F100068714046650%2Fvideos%2F3126796350997604%2F&show_text=false&width=560" loading="lazy" title="RCM Television — महायज्ञ Day 7 — श्रृङ्गारिक महाआरती (चौथो प्रत्यक्ष प्रसारण)" sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox" referrerpolicy="no-referrer" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" allowfullscreen></iframe></div>
+        <p class="rcm-cap"><b>महायज्ञ Day 7 — श्रृङ्गारिक महाआरती (चौथो प्रत्यक्ष प्रसारण)</b> — Day 7 : शुक्लाफाँटा –१२ कालागौडी श्री डिलासैनी भगवती मन्दिरमा सञ्चालनरत श्रीराम कथा, चण्डी पाठ तथा धन–धान्याञ्चल ज्ञान महायज्ञ -श्रृङ्गारिक महाआरती</p>
+        <p class="rcm-src">स्रोत: RCM Television (कबिर पन्त) — समुदाय स्रोत</p>
+        <a class="rcm-link" href="https://www.facebook.com/100068714046650/videos/3126796350997604/" target="_blank" rel="noopener">मूल पोस्ट हेर्नुहोस् ↗</a>
+      </article>
+
+      <article class="rcm-card">
+        <div class="rcm-badges"><span class="rcm-type live">🔴 लाइभ</span><span class="rcm-date">📅 १९ मंसिर २०८३</span></div>
         <div class="rcm-embed"><iframe class="vid" src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2F100068714046650%2Fvideos%2F4640918992853443%2F&show_text=false&width=560" loading="lazy" title="RCM Television — महायज्ञ Day 7 — श्रृङ्गारिक महाआरती (तेस्रो प्रत्यक्ष प्रसारण)" sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox" referrerpolicy="no-referrer" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" allowfullscreen></iframe></div>
         <p class="rcm-cap"><b>महायज्ञ Day 7 — श्रृङ्गारिक महाआरती (तेस्रो प्रत्यक्ष प्रसारण)</b> — Day 7 : शुक्लाफाँटा –१२ कालागौडी श्री डिलासैनी भगवती मन्दिरमा सञ्चालनरत श्रीराम कथा, चण्डी पाठ तथा धन–धान्याञ्चल ज्ञान महायज्ञ -श्रृङ्गारिक महाआरती</p>
         <p class="rcm-src">स्रोत: RCM Television (कबिर पन्त) — समुदाय स्रोत</p>
@@ -480,14 +494,6 @@ footer li{margin-bottom:6px}
         <a class="rcm-link" href="https://www.facebook.com/100068714046650/videos/1747184450268181/" target="_blank" rel="noopener">मूल पोस्ट हेर्नुहोस् ↗</a>
       </article>
 
-      <article class="rcm-card">
-        <div class="rcm-badges"><span class="rcm-type">🎥 भिडियो</span><span class="rcm-date">📅 १९ मंसिर २०८३</span></div>
-        <div class="rcm-embed"><iframe class="vid" src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1152643434189570&show_text=false&width=560" loading="lazy" title="RCM Television — नारायण दत्त भट्ट र राधेश्याम भजन समूहको देउडा भजन (भिडियो)" sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox" referrerpolicy="no-referrer" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" allowfullscreen></iframe></div>
-        <p class="rcm-cap">प्रसिद्ध भजन गायक नारायण दत्त भट्ट र राधेश्याम भजन समूहको सुमधुर देउडा भजनमा झुम्दै भक्तजनहरू, देउडा</p>
-        <p class="rcm-src">स्रोत: RCM Television (कबिर पन्त) — समुदाय स्रोत</p>
-        <a class="rcm-link" href="https://www.facebook.com/reel/1152643434189570/" target="_blank" rel="noopener">मूल पोस्ट हेर्नुहोस् ↗</a>
-      </article>
-
     </div>
     <div class="rcm-foot">
       <a class="btn rcm-btn" href="https://www.facebook.com/profile.php?id=100068714046650" target="_blank" rel="noopener">सबै हेर्नुहोस् — RCM Television पेज ↗</a>
@@ -522,8 +528,13 @@ footer li{margin-bottom:6px}
   <!-- ============ नागरिक बडापत्र ============ -->
   <section class="block" id="badapatra">
     <h2><span aria-hidden="true">📜</span> नागरिक बडापत्र</h2>
-    <p class="sub">वडा कार्यालयबाट पाइने १२ प्रमुख सेवाहरू — आवश्यक कागजात, प्रक्रिया र निवेदन ढाँचा। दस्तुर र समय हरेक सेवामा फरक हुन सक्ने भएकाले <b>कार्यालयमा बुझ्नुहोस्</b>। <b>अन्तिम जाँच: १८ मंसिर २०८३</b></p>
-    <div class="grid" id="svcGrid" style="grid-template-columns:1fr"></div>
+    <details class="folder" id="fldBadapatra">
+      <summary><span>📜 सबै सेवाहरू — आवश्यक कागजात, प्रक्रिया र निवेदन ढाँचा</span><span class="n">१२ सेवा</span></summary>
+      <div class="fbody">
+        <p class="sub" style="color:var(--ink2);margin:14px 0 16px">वडा कार्यालयबाट पाइने १२ प्रमुख सेवाहरू — आवश्यक कागजात, प्रक्रिया र निवेदन ढाँचा। दस्तुर र समय हरेक सेवामा फरक हुन सक्ने भएकाले <b>कार्यालयमा बुझ्नुहोस्</b>। <b>अन्तिम जाँच: १८ मंसिर २०८३</b></p>
+        <div class="grid" id="svcGrid" style="grid-template-columns:1fr"></div>
+      </div>
+    </details>
   </section>
 
   <!-- ============ सूचना पाटी ============ -->
@@ -1116,11 +1127,13 @@ footer li{margin-bottom:6px}
     <div class="hub-result" id="convAdResult" aria-live="polite"></div>
   </div>
 
-  <div class="card hub-card">
-    <h3><span aria-hidden="true">📋</span> बिदाहरू तथा पर्वहरू <span id="festListYear"></span></h3>
-    <p class="hub-sub">माथिको पात्रोमा हेर्दै गरेको वर्षका चाडपर्व तथा दिवसहरू, क्रमबद्ध सूचीमा — रातो चिन्ह र “बिदा” ब्याज भएका दिन सार्वजनिक बिदा हुन्। पात्रोको वर्ष बदलेसँगै यो सूची पनि बदलिन्छ।</p>
-    <div id="festList" style="margin-top:12px"></div>
-  </div>
+  <details class="folder" id="fldFest" style="margin-top:14px">
+    <summary><span><span aria-hidden="true">📋</span> बिदाहरू तथा पर्वहरू <span id="festListYear"></span></span><span class="n">फोल्डर</span></summary>
+    <div class="fbody">
+      <p class="hub-sub" style="margin-top:12px">माथिको पात्रोमा हेर्दै गरेको वर्षका चाडपर्व तथा दिवसहरू, क्रमबद्ध सूचीमा — रातो चिन्ह र “बिदा” ब्याज भएका दिन सार्वजनिक बिदा हुन्। पात्रोको वर्ष बदलेसँगै यो सूची पनि बदलिन्छ।</p>
+      <div id="festList" style="margin-top:12px"></div>
+    </div>
+  </details>
 
   <div class="card hub-card">
     <h3><span aria-hidden="true">🧮</span> जग्गा नाप परिवर्तन</h3>
@@ -1439,6 +1452,7 @@ document.getElementById('search').addEventListener('input',function(){
   }
   filt('#tiles .tile');
   filt('#svcGrid .svc');
+  if(q&&document.querySelector('#svcGrid .svc:not(.hidden)')){var bf=document.getElementById('fldBadapatra');if(bf)bf.open=true;}
   filt('#noticeGrid .notice');
   filt('#peopleGrid .person, #munGrid .person');
   filt('#projects .proj');
@@ -2014,7 +2028,10 @@ function renderCal(){
       var dow=ad.getDay();
       var data=calDayData(y,m,dd);
       var verified=!!CAL_EV_VERIFIED[y];
-      var evTxt=(verified&&data&&data[1]&&data[1].length)?data[1].join(' / '):'';
+      var evList=(verified&&data&&data[1]&&data[1].length)?data[1]:null;
+      var evTxt=evList?evList.join(' / '):'';
+      var evShow=evTxt,evMore=0;
+      if(evList&&evList.length>3){evShow=evList.slice(0,3).join(' / ');evMore=evList.length-3;}
       var tithi=(data&&data[0])?data[0]:'';
       var isHol=!!(verified&&data&&data[2]===1);
       var isToday=calToday&&calToday.y===y&&calToday.m===m&&calToday.d===dd;
@@ -2022,7 +2039,7 @@ function renderCal(){
       var btn=document.createElement('button');
       btn.type='button';
       btn.className='cal-cell'+(dow===6?' sat':'')+(isHol?' fest':'')+(isToday?' today':'')+(isSel?' sel':'');
-      btn.innerHTML='<span class="ev" aria-hidden="true">'+(evTxt?calEsc(evTxt):'&nbsp;')+'</span>'
+      btn.innerHTML='<span class="ev" aria-hidden="true">'+(evShow?calEsc(evShow):'&nbsp;')+(evMore?'<span class="ev-more">+थप '+toNep(evMore)+'</span>':'')+'</span>'
         +'<span class="ad" aria-hidden="true">'+ad.getDate()+'</span>'
         +'<span class="bs">'+toNep(dd)+'</span>'
         +'<span class="tithi" aria-hidden="true">'+(tithi?calEsc(tithi):'&nbsp;')+'</span>';
@@ -2181,6 +2198,7 @@ function closePatro(){
   window.scrollTo({top:0,behavior:'smooth'});
 }
 document.getElementById('tilePatro').addEventListener('click',function(e){e.preventDefault();openPatro();});
+['bsDate','adDate'].forEach(function(id){document.getElementById(id).addEventListener('click',function(e){e.preventDefault();openPatro();});});
 document.getElementById('backHomeP').addEventListener('click',closePatro);
 document.getElementById('backHomeP2').addEventListener('click',closePatro);
 
@@ -2232,22 +2250,87 @@ var BHAJANS=[
   if(!fab||!panel||!video||!list)return;
   var current=-1;
   var ytPlayer=null;
-  /* ---------- एक पटकमा एउटा मात्र मिडिया: भजन र HTML5 भिडियो एकअर्कालाई रोक्ने ---------- */
+  /* ---------- एक पटकमा एउटा मात्र मिडिया: भजन र HTML5 भिडियो एकअर्कालाई रोक्ने + बाधा सकिएपछि आफैं फेरि बज्ने (auto-resume) ----------
+     नियम: बाधाले आफैं रोकिएको (auto-paused) मिडिया मात्र फेरि बज्छ — प्रयोगकर्ताले आफैं pause गरेको कुरा कहिल्यै आफैं बज्दैन।
+     pendingBhajanBy    = जुन भिडियोले भजन रोक्यो; त्यो भिडियो pause/end भए भजन रोकिएकै ठाउँबाट फेरि बज्छ।
+     pendingVideo       = भजनले रोकेको भिडियो; भजन ⏹ रोकिए वा ट्र्याक सकिए त्यो भिडियो फेरि चल्छ।
+     pendingBhajanTrack = API तयार नभएको बेला रोकिएको ट्र्याक (iframe नै हटाइएकाले त्यो ट्र्याक फेरि बजाइन्छ)। */
+  var bhajanAutoPaused=false;
+  var pendingBhajanBy=null;
+  var pendingBhajanTrack=-1;
+  var pendingVideo=null;
   function pauseAllVideos(){
     var vids=document.querySelectorAll('video');
-    for(var vi=0;vi<vids.length;vi++){try{vids[vi].pause();}catch(e){}}
+    for(var vi=0;vi<vids.length;vi++){
+      var v=vids[vi];
+      if(!v.paused&&!v.ended){
+        v.__autoPaused=true; /* यो pause हाम्रो हो — तलको 'pause' handler ले यसलाई भजन-resume को संकेत नमानोस् */
+        pendingVideo=v;      /* भजनले बाधा पुर्‍याएको भिडियो: भजन रोकिए/सकिएपछि फेरि चल्ने */
+        try{v.pause();}catch(e){}
+      }
+    }
+  }
+  function resumeBhajan(){
+    var tr=pendingBhajanTrack;
+    pendingBhajanBy=null;pendingBhajanTrack=-1;bhajanAutoPaused=false;
+    if(tr>=0){playBhajan(tr);return;} /* API नभएको अवस्था: रोकिएको ट्र्याक फेरि बजाउने */
+    if(ytPlayer&&ytPlayer.playVideo){try{ytPlayer.playVideo();}catch(e){}}
+  }
+  function resumePendingVideo(){
+    var v=pendingVideo;pendingVideo=null;
+    if(v&&v.paused&&document.contains(v)){
+      try{var p=v.play();if(p&&p.catch)p.catch(function(){});}catch(e){}
+    }
   }
   function onYtState(ev){
-    /* YouTube भजन बज्न थाले सबै HTML5 भिडियो रोक्ने */
-    if(window.YT&&ev.data===YT.PlayerState.PLAYING)pauseAllVideos();
+    if(!window.YT)return;
+    if(ev.data===YT.PlayerState.PLAYING){
+      /* YouTube भजन बज्न थाले सबै HTML5 भिडियो रोक्ने — भजन अब बजिरहेको छ, त्यसैले भजन-resume pending रद्द */
+      bhajanAutoPaused=false;pendingBhajanBy=null;pendingBhajanTrack=-1;
+      pauseAllVideos();
+    }else if(ev.data===YT.PlayerState.ENDED){
+      /* ट्र्याक सकियो — भजनले रोकेको भिडियो थियो भने फेरि चलाउने */
+      bhajanAutoPaused=false;
+      resumePendingVideo();
+    }
   }
   /* कुनै HTML5 भिडियो बज्न थाले भजन रोक्ने — capture phase, त्यसैले पछि देखिने/थपिने भिडियो पनि समेटिन्छ */
   document.addEventListener('play',function(ev){
     var t=ev.target;
-    if(t&&t.tagName==='VIDEO'){
-      if(ytPlayer&&ytPlayer.pauseVideo){try{ytPlayer.pauseVideo();}catch(e){}}
-      else if(current>=0){stopBhajan();} /* API नआए fallback: iframe src हटाएर भजन रोक्ने */
+    if(!t||t.tagName!=='VIDEO')return;
+    pendingVideo=null; /* कुनै भिडियो चल्नु = अघिल्लो pending video-resume रद्द (आफैं चलाएको भए पनि, अर्कोमा सरेको भए पनि) */
+    if(ytPlayer&&ytPlayer.pauseVideo){
+      var st=-1;
+      try{st=ytPlayer.getPlayerState();}catch(e){}
+      var playing=window.YT&&(st===YT.PlayerState.PLAYING||st===YT.PlayerState.BUFFERING||st===YT.PlayerState.CUED||st===-1);
+      if(playing||bhajanAutoPaused){
+        /* बजिरहेको (वा अघिल्लो भिडियोले रोकिराखेको) भजन यो भिडियोले रोक्यो — यो भिडियो सकिए/रोकिए भजन फेरि बज्ने */
+        if(playing)bhajanAutoPaused=true;
+        pendingBhajanBy=t;pendingBhajanTrack=-1;
+      }
+      try{ytPlayer.pauseVideo();}catch(e){}
     }
+    else if(current>=0){
+      /* API तयार छैन fallback: iframe हटाएर भजन रोक्ने — तर कुन ट्र्याक थियो सम्झेर राख्ने, भिडियो सकिए त्यही ट्र्याक फेरि बज्ने।
+         pending मानहरू stopBhajan पछि राख्नुपर्छ, किनकि stopBhajan ले ती सफा गर्छ। */
+      var trk=current;
+      stopBhajan(false);
+      pendingBhajanBy=t;pendingBhajanTrack=trk;bhajanAutoPaused=true;
+    }
+  },true);
+  /* भिडियो pause/end हुँदा: त्यो भिडियोले नै भजन रोकेको थियो भने मात्र भजन फेरि बजाउने।
+     हामीले आफैं pause गरेको (__autoPaused) भिडियो र प्रयोगकर्ताले अरू बेला pause गरेको भिडियोले केही गर्दैन। */
+  document.addEventListener('pause',function(ev){
+    var t=ev.target;
+    if(!t||t.tagName!=='VIDEO')return;
+    if(t.__autoPaused){t.__autoPaused=false;return;}
+    if(pendingBhajanBy===t)resumeBhajan();
+  },true);
+  document.addEventListener('ended',function(ev){
+    var t=ev.target;
+    if(!t||t.tagName!=='VIDEO')return;
+    t.__autoPaused=false;
+    if(pendingBhajanBy===t)resumeBhajan();
   },true);
   BHAJANS.forEach(function(tr,i){
     var b=document.createElement('button');
@@ -2264,7 +2347,8 @@ var BHAJANS=[
   }
   function playBhajan(i){
     current=i;
-    pauseAllVideos(); /* ट्र्याक छान्दा बजिरहेको भिडियो रोक्ने */
+    bhajanAutoPaused=false;pendingBhajanBy=null;pendingBhajanTrack=-1; /* नयाँ ट्र्याक छानियो: पुरानो भजन-resume pending रद्द */
+    pauseAllVideos(); /* ट्र्याक छान्दा बजिरहेको भिडियो रोक्ने — त्यो भिडियो pendingVideo बन्छ, यो ट्र्याक रोकिए/सकिए फेरि चल्छ */
     ytPlayer=null;
     video.classList.add('hasvid');
     video.innerHTML='<iframe id="bhajanYtFrame" src="https://www.youtube.com/embed/'+BHAJANS[i].id+'?rel=0&autoplay=1&enablejsapi=1" title="'+BHAJANS[i].t+' — YouTube प्लेयर" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>';
@@ -2275,15 +2359,18 @@ var BHAJANS=[
     fab.textContent='🎶';
     markOn();
   }
-  function stopBhajan(){
+  function stopBhajan(resumeVid){
     if(ytPlayer&&ytPlayer.stopVideo){try{ytPlayer.stopVideo();}catch(e){}}
     ytPlayer=null;
     current=-1;
+    bhajanAutoPaused=false;pendingBhajanBy=null;pendingBhajanTrack=-1;
     video.classList.remove('hasvid');
     video.innerHTML='<span>तलको सूचीबाट एउटा भजन/मन्त्र छान्नुहोस् ▶</span>';
     fab.classList.remove('playing');
     fab.textContent='🎵';
     markOn();
+    /* ⏹ ले रोकिएको हो भने भजनले रोकेको भिडियो फेरि चलाउने; fallback-रोकाइमा होइन (त्यो भिडियो भर्खर चल्न थालेको हुन्छ) */
+    if(resumeVid){resumePendingVideo();}else{pendingVideo=null;}
   }
   fab.addEventListener('click',function(){
     var nowHidden=panel.classList.toggle('hidden');
@@ -2294,7 +2381,7 @@ var BHAJANS=[
     panel.classList.add('hidden');
     fab.setAttribute('aria-expanded','false');
   });
-  document.getElementById('bhajanStop').addEventListener('click',stopBhajan);
+  document.getElementById('bhajanStop').addEventListener('click',function(){stopBhajan(true);});
 })();
 
 /* ---------- 📅 पात्रो हब — मिति परिवर्तन, पर्व सूची, जग्गा नाप, अंक परिवर्तन, मेरा नोटहरू ---------- */
