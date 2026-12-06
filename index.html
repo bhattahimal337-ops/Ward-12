@@ -339,7 +339,7 @@ footer li{margin-bottom:6px}
 @keyframes bhajanpulse{0%,100%{box-shadow:0 6px 18px rgba(0,0,0,.3),0 0 0 0 rgba(30,107,52,.45)}50%{box-shadow:0 6px 18px rgba(0,0,0,.3),0 0 0 13px rgba(30,107,52,0)}}
 @media(min-width:860px){.bhajan-fab{bottom:24px}}
 @media (prefers-reduced-motion: reduce){.bhajan-fab.playing{animation:none}}
-.bhajan-panel{position:fixed;right:16px;bottom:calc(152px + env(safe-area-inset-bottom));width:min(344px,calc(100vw - 24px));background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:0 14px 40px rgba(0,0,0,.28);z-index:81;overflow:hidden}
+.bhajan-panel{position:fixed;right:16px;bottom:calc(152px + env(safe-area-inset-bottom));width:min(344px,calc(100vw - 24px));max-height:calc(100dvh - 170px);overflow-y:auto;background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:0 14px 40px rgba(0,0,0,.28);z-index:81}
 @media(min-width:860px){.bhajan-panel{bottom:94px}}
 .bhajan-panel .bp-head{display:flex;align-items:center;justify-content:space-between;gap:8px;background:var(--brand2);color:#fff;padding:8px 8px 8px 14px}
 .bhajan-panel .bp-head b{font-size:1rem}
@@ -356,6 +356,19 @@ footer li{margin-bottom:6px}
 .bp-track .a{display:block;font-size:.8rem;color:var(--ink2)}
 .bp-track.on{background:var(--accent-soft)}
 .bp-track.on .n{background:var(--brand);color:#fff}
+.bp-sangrah{border-top:1px solid var(--line)}
+.bp-sangrah summary{cursor:pointer;padding:11px 14px;font-weight:700;font-size:.93rem;line-height:1.45;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px;background:var(--accent-soft);color:var(--ink)}
+.bp-sangrah summary::-webkit-details-marker{display:none}
+.bp-sangrah summary .cnt{background:var(--accent);color:#fff;border-radius:999px;padding:2px 11px;font-size:.82rem;font-weight:800;flex:none}
+.bp-sangrah .sbody{padding:10px 12px 12px}
+.bp-search{width:100%;font:inherit;font-size:.93rem;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:9px 12px;min-height:44px}
+.bp-coll-list{display:flex;flex-direction:column;max-height:220px;overflow-y:auto;margin-top:8px;border:1px solid var(--line);border-radius:10px}
+.bp-coll{display:flex;align-items:center;gap:10px;text-align:left;background:transparent;border:0;border-bottom:1px solid var(--line);padding:8px 10px;font:inherit;color:var(--ink);cursor:pointer;min-height:44px;width:100%}
+.bp-coll:last-child{border-bottom:0}
+.bp-coll .rk{flex:none;min-width:40px;text-align:center;padding:3px 7px;border-radius:999px;background:var(--surface2);color:var(--brand2);font-weight:800;font-size:.8rem}
+.bp-coll .tt{flex:1;min-width:0;font-size:.88rem;line-height:1.4}
+.bp-coll.on{background:var(--accent-soft)}
+.bp-coll.on .rk{background:var(--brand);color:#fff}
 .bp-foot{display:flex;flex-direction:column;gap:8px;padding:10px 14px;border-top:1px solid var(--line);background:var(--surface2)}
 .bp-stop{align-self:flex-start;background:var(--red);border:1px solid var(--red);color:#fff;border-radius:999px;padding:8px 16px;font:inherit;font-weight:700;font-size:.88rem;cursor:pointer;min-height:44px}
 .bp-note{margin:0;font-size:.8rem;color:var(--ink2);line-height:1.55}
@@ -447,6 +460,14 @@ footer li{margin-bottom:6px}
     <div class="rcm-scroll">
 
       <article class="rcm-card">
+        <div class="rcm-badges"><span class="rcm-type">🎥 भिडियो</span><span class="rcm-date">📅 २० मंसिर २०८३</span></div>
+        <div class="rcm-embed"><iframe class="vid" src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1666950368215960&show_text=false&width=560" loading="lazy" title="RCM Television — ‘हाई पदमका फूल, कृष्ण तेरा भजनमा’ — देउडा भजन (भिडियो)" sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox" referrerpolicy="no-referrer" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" allowfullscreen></iframe></div>
+        <p class="rcm-cap"><b>‘हाई पदमका फूल, कृष्ण तेरा भजनमा’ — देउडा भजन</b> — ‘हाई पदमका फूल, कृष्ण तेरा भजनमा’ देउडा भजनमा रमाउँदै भक्तजनहरू</p>
+        <p class="rcm-src">स्रोत: RCM Television (कबिर पन्त) — समुदाय स्रोत</p>
+        <a class="rcm-link" href="https://www.facebook.com/reel/1666950368215960/" target="_blank" rel="noopener">मूल पोस्ट हेर्नुहोस् ↗</a>
+      </article>
+
+      <article class="rcm-card">
         <div class="rcm-badges"><span class="rcm-type live">🔴 लाइभ</span><span class="rcm-date">📅 १९ मंसिर २०८३</span></div>
         <div class="rcm-embed"><iframe class="vid" src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2F100068714046650%2Fvideos%2F3126796350997604%2F&show_text=false&width=560" loading="lazy" title="RCM Television — महायज्ञ Day 7 — श्रृङ्गारिक महाआरती (चौथो प्रत्यक्ष प्रसारण)" sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox" referrerpolicy="no-referrer" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" allowfullscreen></iframe></div>
         <p class="rcm-cap"><b>महायज्ञ Day 7 — श्रृङ्गारिक महाआरती (चौथो प्रत्यक्ष प्रसारण)</b> — Day 7 : शुक्लाफाँटा –१२ कालागौडी श्री डिलासैनी भगवती मन्दिरमा सञ्चालनरत श्रीराम कथा, चण्डी पाठ तथा धन–धान्याञ्चल ज्ञान महायज्ञ -श्रृङ्गारिक महाआरती</p>
@@ -484,14 +505,6 @@ footer li{margin-bottom:6px}
         <p class="rcm-cap"><b>शोभातालमा पिकनिक र पर्यटकको चहलपहल बढ्दै</b> — कन्चनपुर बेलौरीको शोभातालमा पिकनिक मनाउने र घुम्न आउने पर्यटकको चहलपहल बढ्दै / कञ्चनपुरको बेलौरी नगरपालिका–५ स्थित पर्यटकीय स्थल शोभाताल पछिल्लो समय एकदिने पिकनिक तथा घुमफिरका लागि आकर्षक गन्तव्य बन्दै गएको छ। कैलाली, कञ्चनपुरलगायत विभिन्न स्थानबाट विद्यालयका विद्यार्थी तथा स्थानीय पर्यटकहरू शोभाताल पुगेर रमाइलो गर्ने र प्राकृतिक दृश्यको आनन्द लिने गरेका छन्। पछिल्लो समय विद्यालयका विद्यार्थी तथा परिवारसहित घुम्न आउनेहरूको रोजाइमा शोभाताल पर्न थालेको छ। #rcmtelevision</p>
         <p class="rcm-src">स्रोत: RCM Television (कबिर पन्त) — समुदाय स्रोत</p>
         <a class="rcm-link" href="https://www.facebook.com/permalink.php?story_fbid=pfbid0D4cH7Ys1iRKgPd59buKdo4NfmXKudTe4EzHQ1bhgtftDfUNEV65qz2rkRRLmXoypl&id=100068714046650" target="_blank" rel="noopener">मूल पोस्ट हेर्नुहोस् ↗</a>
-      </article>
-
-      <article class="rcm-card">
-        <div class="rcm-badges"><span class="rcm-type live">🔴 लाइभ</span><span class="rcm-date">📅 १९ मंसिर २०८३</span></div>
-        <div class="rcm-embed"><iframe class="vid" src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2F100068714046650%2Fvideos%2F1747184450268181%2F&show_text=false&width=560" loading="lazy" title="RCM Television — महायज्ञ Day 7 — श्रृङ्गारिक महाआरती (प्रत्यक्ष प्रसारण)" sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox" referrerpolicy="no-referrer" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" allowfullscreen></iframe></div>
-        <p class="rcm-cap">Day 7 : शुक्लाफाँटा –१२ कालागौडी श्री डिलासैनी भगवती मन्दिरमा सञ्चालनरत श्रीराम कथा, चण्डी पाठ तथा धन–धान्याञ्चल ज्ञान महायज्ञ -श्रृङ्गारिक महाआरती</p>
-        <p class="rcm-src">स्रोत: RCM Television (कबिर पन्त) — समुदाय स्रोत</p>
-        <a class="rcm-link" href="https://www.facebook.com/100068714046650/videos/1747184450268181/" target="_blank" rel="noopener">मूल पोस्ट हेर्नुहोस् ↗</a>
       </article>
 
     </div>
@@ -1403,6 +1416,13 @@ footer li{margin-bottom:6px}
   <div class="bp-head"><b>🎵 भजन / मन्त्र सुन्नुहोस्</b><button class="bp-close" id="bhajanClose" type="button" aria-label="प्लेयर बन्द गर्नुहोस् (गीत बजिरहन्छ)">✕</button></div>
   <div class="bp-video" id="bhajanVideo"><span>तलको सूचीबाट एउटा भजन/मन्त्र छान्नुहोस् ▶</span></div>
   <div class="bp-list" id="bhajanList"></div>
+  <details class="bp-sangrah" id="bhajanSangrah">
+    <summary><span>📜 भजन संग्रह — भजन, कीर्तन, चालीसा, मन्त्र, प्रार्थना, स्तोत्र, र आरती संग्रह</span><span class="cnt">२६१</span></summary>
+    <div class="sbody">
+      <input class="bp-search" id="bhajanSearch" type="search" placeholder="भजन खोज्नुहोस्…" aria-label="भजन संग्रहमा खोज्नुहोस्">
+      <div class="bp-coll-list" id="bhajanCollList"></div>
+    </div>
+  </details>
   <div class="bp-foot">
     <button class="bp-stop" id="bhajanStop" type="button">⏹ गीत रोक्नुहोस्</button>
     <p class="bp-note">नोट: ब्राउजरको नियमले गीत आफैं सुरु हुँदैन — एकपटक ▶ थिच्नुहोस्, त्यसपछि सबै पेजमा बजिरहन्छ।</p>
@@ -2242,13 +2262,17 @@ var BHAJANS=[
  {t:"मधुराष्टकम्",a:"Agam Aggarwal",id:"7D198nSeAT0"},
  {t:"हे कृष्ण आइदेउन (नेपाली भजन)",a:"Ashok Pandey",id:"CUT_hdgbV1I"}
 ];
+var SANGRAH=[["HH_a6aRO1TE","संकटमोचन हनुमान अष्टक, Sankat Mochan Hanuman Ashtak,HARIHARAN,Hindi, English Lyrics, Hanuman Chalisa"],["3ucCEjXS9n8","ॐ जय जगदीश हरे आरती Om Jai Jagdish Hare Aarti I ANURADHA PAUDWAL I Vishnu Aarti I Video SongAartiyan"],["442ewPgXHQ0","Aigiri Nandini With Lyrics | Mahishasura Mardini Stotram For Spiritual Growth | Rajalakshmee Sanjay"],["dXl2NdlmeIE","Lofi Version | Bajrang Baan (बजरंग बाण)  With Lyrics - Rasraj Ji Maharaj  @lofibhajans"],["MuVrsDfgwI0","Shreeman Narayan Narayan Hari Hari - Dhun"],["BLlTFapgvOo","Rasraj Ji Maharaj - Lo-fi Version श्री हनुमान चालीसा { Slowed & Reverb } Shree Hanuman Chalisa"],["S980-z1qx3g","Shiv Tandav Stotram | Shankar Mahadevan | रावण रचित शिव तांडव स्तोत्र | Shiv Bhajan | Shiva Bhakti"],["YClyaRTDNOQ","हम कथा सुनाते राम सकल गुण धाम की - Hum Katha Sunate - Lyrical Video | Tilak Bhajanavali"],["Wlrkit6A3jE","हम कथा सुनाते राम सकल गुण धाम की - Hum Katha Sunate - Lyrical Video"],["xVU2UDaFOfE","Radha Gori Gori (Lyrical Video) | Indresh Upadhyay | B Praak | Kripa Records"],["vBJ5HSs-N9o","Jubin Nautiyal: Mere Ghar Ram Aaye Hain | Payal Dev | Manoj Muntashir, Dipika C, Lovesh N |Bhushan K"],["zKC17254flc","Vishnu Sahasranamam Full Version Original"],["5-Xoh7jKVo8","अच्युतम केशवम - Lyrical | Achyutam Keshavam Krishna Damodaram | Krishna Bhajan by Alka Yagnik"],["q8lcgclUVSQ","सबसे ज़्यादा सुनी जाने वाली आरतियां | सम्पूर्ण आरती संग्रह | जय लक्ष्मी माता | जय गणेश देवा"],["YutkSde3F3k","Shri Krishna Govind Hare Murari | Ravindra Jain's Krishna Bhajans"],["sd31yGqZFlA","Om Jai Jagdish Hare Aarti Sangrah, Best Aarti Collection By Anuradha Paudwal I Audio Juke Box"],["r6SbfF9FjTg","आरंभ है प्रचंड बोले मस्तको के झुंड | Aarambh hai Prachand | Full Song | with हिन्दी/HINDI LYRICS"],["AIOTIR7Awb4","विष्णु सहस्रनाम केवल 12 मिनिट में | Vishnu Sahasranamam Fast | Shreeman Narayan Narayan Hari Hari"],["SLFZEwxmA4U","Mithe Ras Se Bharyo Radha Rani Lage | Lord Krishna Bhajans |"],["_yhBlE3D9cc","Sri Venkatesha Stotram - Invoking the Lord's Mercy"],["O6rrsYHp1lg","Hey Ram Hey Ram - Jagjit Singh Full Devotional Song"],["61EGpAy4Ids","[राधे राधे बरसाने वाली राधे] Radhe Radhe Barsane wali Radhe 84 Kos Yatra Vipul Music"],["MnuL0F2kicc","गणपती आरती Ganpati Aarti - सुखकर्ता दुखहर्ता Sukhkarta Dukhharta Full Aarti | Ganpatichi Aarti"],["qwNS5KwwGeI","हनुमान चालीसा | Hanuman Chalisa | Full Audio | Shankar Mahadevan | Ajay-Atul Song | 2023"],["y7aVWyGVvj8","Meri Lagi Shyam Sang Preet, Krishna Bhajan Hindi English Lyrics, DEVI CHITRALEKHA"],["-AWHvsfxlC8","रामायण चौपाई | Ramayan Chaupai | सम्पूर्ण रामायण | मंगल भवन अमंगल हारी || Kumar Vishu || Ram Katha"],["mXNudXlAEjw","Remove Negativity Instantly | शिव स्तुति: | Powerful Shiva Mantra for Peace & Protection"],["bo62sjQ0CmE","Shendur Lal Chadhayo Achchha Gajmukhko - Ganesh Aarti | Ganpati Songs | Sindur Lal Chadayo"],["9cBqVkPhIH4","मंगल भवन अमंगल हारी | Mangal Bhavan Amangal Haari | Ramayan Chaupai | Shree Ram Aradhana"],["nJuWV5ryiu8","रामायण चौपाई | Ramayan Chaupai | सम्पूर्ण रामायण | मंगल भवन अमंगल हारी || Kumar Vishu ||  Ram Katha"],["SHjcWy_tf6g","Vishnu Sahasranamam | विष्णु सहस्रनाम | Vishnu Sahstranaam | Vishnu Sahstra Paath 2026"],["9SMZEUMzvXk","पंचमुखी हनुमान कवच - Panchmukhi Hanuman Kavach !! Devotional Song 2017 || #Premprakashdubey"],["ghOd7lPtskk","Ugram Viram Maha Vishnum - Ultimate Prayer to Overcome FEAR | Abhayam"],["DWyDQQbhHPo","Ugram Viram Maha Vishnum - Ultimate Prayer to Overcome FEAR - Abhayam"],["ZBQ_TID-ry4","Adharam Madhuram Lofi - Krishna Bhajan | Bhakti Song | Bhajan Song | Madhurashtakam"],["vVgz3Pg-EMs","Shendur Laal Chadhayo (Aarti) Lyrical Video | Vaastav - The Reality | Ravindra Sathe |Sanjay Dutt"],["ruAjzg4odq0","Shri Krishnastakam| Bhaje Vrajaika  Mandanam  | Vishnu Stuti|Krishna Bhajan| Madhvi Madhukar Jha"],["YIU-7ZesjTU","MADHURASHTAKAM | मधुराष्टकम् | ADHARAM MADHURAM KRISHNA BHAJAN | VERY BEAUTIFUL SONG"],["MjMsBPAj6EQ","Rama Rama Rama Rama Rama Nama Tarakam | Vande Guru Paramparaam | Rama Navami"],["0XavcJI26Qg","Best Aarti Sangrah, Best Aarti Collection I HARIHARAN, VIPIN SACHDEVA I Full Audio Songs Juke Box"],["Hy55Ij78amM","Hey Ram Hey Ram - Shri Ram Dhun | Jagjit Singh | हे राम हे राम | Sudarshan Faakir"],["nYkOoOCbQIw","Krishnaya Vasudevaya | कृष्णाय वासुदेवाय | Krishna Mantra 108 Times | Vajrang Aphale | DJ Glory"],["TVQyllXcASE","Sukh Karta Dukh Harta Lyrics By Sadhana Sargam | Ganesh Aarti  सुखकर्ता दुखहर्ता आरती | Ganpati Song"],["g1zd0hUIsM8","Ram Ram Jai Raja Ram | Ram Bhajan | Students Of Ajivasan Music Academy | Ram Bhakti Song 2024"],["Qzv2g6bkpSc","AUSPICIOUS Mantra for PROSPERITY | Shri Krishna Govinda | श्री कृष्ण गोविंद | Akshay Tritiya 2024 |"],["DSmq18PhRyU","हनुमान चालीसा हिंदी SCROLLING LYRICS | Full Hanuman Chalisa Scrolling Lyrics in Hindi"],["LQUTumlQb-Q","Govind Damodar Stotra ગોવિંદ દામોદર સ્તોત્ર | Shri Krishna Songs | Bhakti Song | Damodar Stotra"],["9eY93xAilfw","Sansari Maya Bichitra || Ratna Bahadur Ghising | Chandra Kumar Dong | Nepali Devotional Song"],["mWKw7tlMiPE","POPULAR NEW SHRI KRISHNA BHAJAN | मधुराष्टकम् | MADHURASHTAKAM | VERY BEAUTIFUL SONG"],["UaWTtHjniG8","Sananda manandavane Vasantm -  काशी विश्वनाथ मंत्र - Meditation - Tanvi Senjaliya"],["Dh-97IQkekE","आरती कुंज बिहारी कीAarti Kunjbihari Ki,LAKHBIR SINGH LAKKHA,Hindi English Lyrics,Aartiyan HiAartiyan"],["8VuPVL1-_iE","Radhe Radhe Govind - Parikrama"],["fLqhhWJaj6c","वीर हनुमाना अति बलवाना - Veer Hanumana Ati Balwana | New Hanuman Bhajan | Jai Shree Ram"],["SCJpls2_5g4","Hare Rama Hare Rama Rama Rama Hare Hare | हरे राम हरे रामा राम राम हरे हरे | Bhakti Song"],["rh8-H_Mlygs","Hari sundar nand mukunda - Gitanjali Rai"],["LPYDdmco9F4","कभी प्यासे को पानी पिलाया नहीं | Kabhi Pyase Ko Pani Pilaya Nhi | Nirgun Bhakti Song | Bhakti Songs"],["xFvfdjw2eno","Shiv Panchakshar Stotra पंचाक्षर स्त्रोत | Nagendra Haraya Trilochanaya | Shiva Songs | Bhakti Song"],["qFsZwFUoviE","Top 05 Shiv bhajans - Shiv Dhun - Om Namah Shivaya - Namah Shivay - Shiv Shankar - Bolo Sab Bolo"],["kxxhO92X8ro","Vakratunda Mahakaya वक्रतुंड महाकाय | Ganesh Mantra | Anup Jalota | Hindi English Lyrics"],["PZW5hLuAi9Y","राधा नाम पुकार!|| Shri Hit Premanand Govind Sharan Ji Maharaj ||"],["9qJRFAzgieE","AYODHYADAS-He ri  mai to  prem diwani (Raag Bhim palasi) हे री मैं तो प्रेम-दिवानी"],["I5gHVQH5jiQ","Panchdev Prarthana (Panchdev Pooja) | Satish Dehra, Prem Prakash Dubey and Rajlakshmi | Vandana"],["HF-nGmIeoGU","Pawansut | Narci | Hindi Rap Song | Prod. By Narci"],["FpYQ_9UsdWM","दुर्गा कवच पाठ|| Durga Kavach lyrics in sanskrit || Devi Kavacham ||  Madhvi Madhukar Jha"],["Pij5V6vI_vQ","श्रीमन नारायण धुन I New Graphics, Pictures I Shriman Narayan Dhun Fresh Version I SURESH WADKAR I HD"],["Gp3vaJdoOy0","श्री विश्वकर्मा पूजा स्पेशल आरती : Shree Vishwakarma Aarti | Hindi Most Popular Devotional Bhajan"],["72TngWhEJy8","विष्णु मंत्र | शान्ताकारं भुजगशयनं | Shantakaram Bhujagashayanam | Vishnu Mantra With Lyrics #mantra"],["9hTMZkzIv4w","Narayan | Narci | Narsingh Avatar Rap (Prod. By Narci)"],["QQr0-GpQvxY","Shiv Stuti - Umapati Maheshvaram Namami Shiv Shankaram || Popular Shiva Song ||"],["DP_bQHvb8lc","Hare Rama Hare Karishna"],["WcOIWCp2DP8","Govind Damodar Madhaveti - Pujya Shri Indresh Upadhyay Ji || BhaktiPath"],["TEGAPv2ei6k","Hey Raam Hey Raam  Jagjit Singh          JAI SHREE RAM"],["dNNNHpvuO_8","श्री सत्यनारायण व्रत कथा हिंदी फिल्म Shree Satyanarayan Vrat Katha English Subtitles, Hindi Movie"],["rASfOfvfl5A","Narayan Narayan By Gitanjali Rai"],["uN5uOZvFKUs","BHU के छात्र Indrajeet गा रहे हैं शिव तांडव / Shiv Tandav / BHU Student Sanskrit Singing"],["R0e4Y0KuTSY","Shiv Tandav Stotram | Shankar Mahadevan | रावण रचित शिव तांडव स्तोत्र"],["c76_vSpgeZs","Hare Rama Hare Krishna || Ravindra Jain || Sampurna Ramayan # Spiritual Activity"],["RJ4gn8pv60o","Krishnaya Vasudevaya - Shri Krishna Mantra"],["qZKBHa_wQAg","श्री कृष्ण गोविन्द हरे मुरारी || भजन || Cover By Muzic Mantra || 2023 Janmashtmi Bhajan"],["PrTIo48Oi9k","guru maat pita...Art of living bhajan"],["wMcJT80DbBg","नीलसरस्वती स्तोत्रम् | Ancient Saraswati Mantra l Neel Saraswati Stotram | Madhvi Madhukar Jha"],["LORDCFCpVyc","SRINIVASA GOVINDA SRI VENKATESA GOVINDA - Govinda Namalu Chorus - Bhakti Music - Tirumala Balaji"],["Mf1zZ5JDmdw","Hari Sundar Nand Mukunda | Antarnaad | Guinness Book Record India | Art of Living Bhajans"],["YiuOMu1S9Ws","Top 10 Vedic mantras (2012)"],["G5bo2P9vzLw","Morning गुरुवार भजन | विष्णु अमृतवाणी भजन | विष्णु कथा 2026| Nonstop Vishnu Bhajan | Hari Ke Bhajan"],["lC7tNJwm6qY","Jai Jagdish Hare | जय जगदीश हरे"],["6rADqP4UZmo","Hanuman Chalisa with Lyrics"],["Wrb7Re6SSIo","नवग्रह मंत्रा: || नवग्रह मंत्र || Navgrah Mantra || RK Vyas Palji"],["PQ_UzdnjbTg","श्री राम स्तुति  Shri Ram Stuti | Beautiful Morning Prayer by Prince School Sikar"],["I4czUBKsQ44","LIVE श्री कृष्णा अखंड कीर्तन | अखंड राधे कृष्णा धुन 2023 | Shree krishna kirtan"],["_nGygyx1UJk","श्री राम चंद्र कृपालु भजमन Shree Ram Chandra Kripalu Bhajman | Ram Stuti | ANURADHA PAUDWAL | HD"],["VIe0v9HdamQ","Shiv Tandav Stotram with Easy-to-Read Lyrics |  Jata tavi galajalla"],["slPb1D87o8g","Tu Na Sambhale To Hamen | तू ना संभाले तो हैं कौन संभाले | Indresh Upadhyay Ji #indreshji #jagannath"],["L0tljL4z6uQ","Shree Pashupati Nath Sandhya Aarati  - Dharmadas Budhathoki |  श्री पशुपतिनाथ आरती | Bhajan Nepal"],["eYvukClDRrQ","बैकुंठ एकादशी स्पेशल भजन : भजमन नारायण | Bhajman Narayan | Deepak Kumar | Most Popular Vishnu Bhajan"],["RzGds1XowoA","धनुष राम ने तोड़ा है (भजन) - मैथिली ठाकुर | Tum Utho Siya Sringar Karo | Maithili Thakur LIVE"],["pWsES5eUszI","ॐ नमः शिवाय मंत्र जाप ll Om Namah Shivay Mantra ll Shiv Shankar Mahadev Bholenath 🙏🙏💐🥀🍂🌺🍁🏵️🌹🌷🌼"],["log_B4nMkH0","Neel Saraswati Stotram | नील सरस्वती स्तोत्रम् | बुध्दी शक्ती कला प्रदान करनेवाला स्तोत्र #saraswati"],["GPuPoCAjjvc","चारों युगों में निकृष्ट है कलयुग | Charo yugo me nikrisht hai kalyug song | Ravindra Jain"],["lIdxCoOlk-w","Kainchi"],["QUw-FAmmaGw","गोविंद बोलो हरी गोपाल बोलो | कृष्ण भजन | Govind Bolo Hari Gopal Bolo | Kumar Vishu | Krishan Bhajan"],["AafMDVg6W94","NARASIMHA KAVACHA STOTRAM - MOST POWERFUL PRAYERS FOR PROTECTION WITH LYRICS | नृसिंह कवच"],["gbfaq7WIupY","Krishna Jhula Vajan   P. Kamalnayan Gautam ko"],["X0HJjVDsn9Y","10 MOST POWERFUL MANTRAS TO IMPROVE YOUR LIFE | आपके दिन की सही शुरुआत करने के 10 मंत्र"],["O_3MSNrB6xU","Hare Krishna Maha Mantra - Love in Separation - Shyamananda Kirtan Mandali"],["kLKP3P3q-S0","Hari Sundar Nand Mukunda - Raag Bhup - Antarnaad"],["W6ahBGT3A84","वीर हनुमाना अति बलवाना - Ayachi Thakur, Maithili Thakur, Rishav Thakur"],["tgd4UmkF2NI","Shri Ram Jai Ram Jai Jai Ram (Gondavale chant)"],["z2Rzqrew7c8","श्री राधे राधे - SWEETEST Radha Rani Bhajan | Shri Radhe Radhe | Jagadguru Shri Kripalu Ji Maharaj"],["z3MqXsvhiwE","Jai Kanhaiya Lal Ki जय कन्हैया लाल की | Kumar Vishu | Krishna Bhajan| Krishan Janmashtami Song"],["W9D2mJaEI2Y","ISKCON Morning Program Prayers with Lyrics | Samsara Davanala - Narsimha Aarti - Tulsi Aarati"],["KjhIBtmEGdo","33 कोटि देवी-देवताओं की आरती एक साथ 33 Koti Devi-Devta Ki Aarti Aik Sath@भक्तिरस-ङ8प"],["WpH4wvaNg18","Nepali Vajan"],["auSbCogLix4","Vanamali Vasudeva Manamohana Radha Ramana | Sai Bhajan | Sivasri Skandaprasad | Sai Kulwant Hall"],["rbTDxX_NIjk","Narayan Kavach ( in Hindi )  -  नारायण कवच हिंदी में /  Mantra Sarovar / मंत्र सरोवर"],["rqaNFUxDD7A","Shreeman Narayan Narayan Hari Hari-Dhun(श्रीमन नारायण नारायण हरी हरी)"],["Vniq1GYRoMc","Aigiri Nandini (Mahisasurmardini Stotram) Maithili Thakur  महिषासुर मर्दिनी स्तोत्र MaithiliLyrics"],["LGPv0JAuW-U","Evening mantras..........for positive energy"],["ttr2949wD1A","Karpur gauram with Lyrics song  || Karpur Aarti with Lyric #karpurgauramkarunavtaram #karpurgauram"],["w0QSefGio_0","सीया राम मय सब जग जानी | सिद्ध चौपाई  | रामचरितमानस | Siya Ram May Sab Jag Jani | Siddh_Choupaiyan |"],["mZN2WCYCAW0","Ram Lakhan Janki Jay Bolo Hanuman Ki | Hemant Chauhan | Shree Ram Bhajan | Ram Audio"],["nZzNWmVMWkE","Bhole ki jai jai  | Maharishi Saurav | Art of Happiest Living | 2016"],["rGny1YTYSug","⚠️ NOT FOR WEAK HEARTS – HANUMAN NAAD | EXTREME BAJRANG BALI VIBRATION"],["qTLfShacSLA","MAN || MERA || MANDIR || SHIV || MERI || PUJA Shiv Aaradhana Singer: Anuradha Paudwal"],["GK2XHVhCwOM","Shiva Tandav Strotam - Dharmadas Budhathoki | Shree Pashupati Nath Aarati"],["aXefI-26fIw","Sukhkarta Dukhharta"],["bNOSfKnq7so","राधा रानी भव्य महा-आरती - Aarti Bhanudulari Ki | Jagadguru Kripalu Ji Maharaj Bhajan"],["V7rS0DdmEts","Vishwakarma Puja | Vishwakarma Ji Ki Aarti | Vishwakarma Aarti | श्री विश्वकर्मा जी की आरती"],["oofKB5ayrDA","BANSURI KO DHUN MITHO( बसुरिको धुन मीठो कृष्ण कालेको) Nepali Bhajan By Ashok Pandey"],["Uu20BJCWZPQ","Siddh Choupaiyan"],["NL2pyiyn-jM","Saraswathi Namastubhyam - Armonian"],["URoRSBBZFgg","10 अवतार की कथा || Real story of Vishnu 10 Avtaar"],["PvdeDNeCiQc","Krishnashtakam - Bhaje Vrajaika Mandanam | Krishna Songs | Shri Krishna Ashtakam | Bhakti Song"],["SfeJgPub6Rw","Bhajman Narayan Keertan By Kumar Vishu I Full Audio Song I Art track"],["R1e18sRg8R8","श्रीमन् नारायण नारायण...| Sankirtan | Bhajan | Pujya Bhaishri"],["xcoSZhmjVJE","मंगल भवन अमंगल हारी |श्री राजन जी महाराज |Mangal Bhawan Amangal Hari | Rajan Ji Maharaj | Full Video"],["ab0BPqgb5ak","Shreeman Narayan Narayan Jaap || नारायण नारायण जाप || 1 Hour || Dhun || Non-Stop || नारायण धुन"],["7mFPItw8j4c","हाथी घोड़ा पालकी जय कन्हैया लाल की | Jai Kanhaiya Lal Ki Lyrical | Kumar Vishu | Janmashtami Song"],["U7C6WbwDfJY","|| श्रीभगवतीस्तोत्रम् || l जय भगवती देवी नमो वरदे। Durga स्तोत्र l With Lyrics In HINDI"],["Q4Kv22MjUZc","वेद पाठ।  स्वस्तिवाचन पाठ। पूजा के मांगलिक मंत्र । Bhadra sukt paath Bhadrasukt manglik Mantra"],["pIiKaIoN3-Q","Ramcharitmanas - Ramayan Siddh Chaupaiyan"],["uV7NiOzrYXw","भगवान् श्री हरी विष्णुजी का मंत्र - जगज्जालपालं चलत्कण्ठमालं | श्री विष्णु महामंत्र | Vishnu Mantra"],["OjAlYxMsTgI","Shri Krishna Stuti | Lord Shri Krishna Mantra by Kamlesh Upadhyay"],["OGKIAbxIfeA","विश्वकर्मा जयंती स्पेशल : श्री विश्वकर्मा चालीसा | Vishwakarma Chalisa | Vishwakarma Jayanti Special"],["-TqsbVhgwuA","Shiva Shiva Shiva (Raga Adana)"],["JTtABxknyGA","नारायण कवच | श्री प्रेमानंद गोविंद शरण जी महाराज | हिंदी | Naman Shivam"],["qhPQoPd8LGY","गुरु मात पिता गुरु बंधु सखा तेरे चरणों में स्वामी मेरे कोटि प्रणाम - Guru Maat Pita | Guru Bhajan"],["rZ5gN1QVSNE","ॐ नमो भगवते वासुदेवाय ||Om Namo Bhagawate Basudewaya|| New Nepali Bhajan Song By Ashok Pandey."],["ccJGoLl66gA","Kati Ramro Tyo Vrindaban | कति राम्रो त्यो वृन्दावन | 4K Lyrical Krishna Bhajan"],["WPVeUUfrxCw","Shiva Aarti | Om Jai Shiv Omkara | Pujya Bhaishri Rameshbhai Oza"],["-W5eHIGDoPs","Devotional Hits 05 Govind Bolo Hari Gopal Bolo Kumar Vishu Bhajan Hindi Chanda - YouTube"],["GtDjQj8G6Bs","Indresh upadhyay🚩करारविन्दे न पदारविंदम |Govind Damodar Stotram Karar Vinde Na Padarvindam #lyrics"],["RA0bzWZRwkk","Bhavani Stuti (Lyrical Video) | Ashit Desai | Hema Desai | Durga Stuti | Devi Bhajan | Navratri 2026"],["ZmRtFPcTR8Y","Narayana Kavacha Stotra - Powerful Prayers For Protection With Lyrics | नारायण कवच"],["2tHM32AXrCU","Shri Ram Ram Ram"],["vYRYrgpT7OQ","Hare Rama Hare Krishna"],["dQiPmhJhKPU","Mahabharat all Songs"],["VdaL2N4nIpI","NARAYAN KAVACHAM - SANSKRIT TEXT (श्री नारायण कवचम्)"],["ZDq4y49OKnc","Om GAN GANPATAYE NAMO NAMAH 108 times Peaceful & Powerful Ganesh Mantra Chanting for POSITIVE VIBES"],["U00zFnL5DJI","Gai Ganga Tulasi - Bhajan || गाई गंगा तुलसी नेपाली भजन || by Thakur Tulachan"],["2WIe_uG9lSQ","Geet Govind with Lyrics | सम्पूर्ण गीत गोविंद | Premanand Ji Maharaj | Shree Record"],["y47ZbTbWbdo","नारायण कवच - Narayna Kawach / दुर्घटना डर त्रास संकट दुस्वप्न बाट सरिरकाे रक्षा गर्ने - Kuber Subedi"],["CjLIoerdVrA","Saraswati Vandana - Ravi Rudra Pitamah Vishnu Nutam | सरस्वती वंदना | Mata Ke Gane | Saraswati Songs"],["1HNx8vfSUyM","श्री नारायण कवच - Narayan Kavach - परम पूज्य डॉ श्यामसुंदर पाराशर जी महाराज - श्रीमद भागवत कथा"],["RbTR9QNRu5Q","Jai Jai Radha Raman Hari Bol   Rishi Nitya Pragya"],["q42lX_B__SY","शान्ति जगाऊ भक्त आरती जगाऊ || shanti jagau bhakta aarti jagau || Nepali popular bhajan"],["1fjlC12kwGc","Nepali Hanuman Chalisha By Raju Adhikari | kuber Subedi"],["lpfxf8_vcro","swasti vachan with lyrics #स्वस्तिवाचन । घर में सुख शांति के लिए नित्य सुने स्वस्तिवाचन पाठ #Swasti"],["c3It6BiZOJk","भजे भाष्यकारं | Yatiraj Stotram - Bhaje Bhashyakaram | Shri Ramanuja Swami Ji Bhajan | Full Strotam"],["1OC2N76i8Mk","ॐ नमोः भगवते वासुदेवाय | नेपाली भजन | हरि:शरणं🙏#nepalibhajanharu"],["d5-wa2MkKWw","Hey gopal radha krishn govind govind (Sankirtan) by P P Sant Shri Ramesh Bhai Oza JI"],["UpfuUYjB1rY","झलझल झल्कने घर पलपल हुदैछ झन् पर ||JhalJhal Jhalkane Ghara||New Nepali Bhajan Song By Ashok Pandey."],["Qnryl0xBQLQ","Guru Maat Pita Guru Bandhu Sakha | Guru Purnima Special  by Pamela Jain | Sai Baba Bhajan"],["4zmeIm1nU-A","Basuriko Dhun Sunera | बाँसुरीको धुन सुनेर | Raju Adhikari | Nepali Krishna Bhajan"],["_ENMCnEQOl8","Mangal geet | Geet Govind | Favourite geet of Jagannath Ji | Jagannath Mahaprabhu | Rath Yatra"],["ZztUdwAMW70","Govind Jai Jai [Full Song] Jai Bolo Shri Krishan Kanhaee"],["bSukF9pU30g","Hari Sharanam Hari Sharanam"],["sD3JZq2UNBs","Jay ambe Gouri/जय श्यामा गौरी/आरती विंध्यवासिनी(aarti) चामुंडा देवी हिमाचल प्रदेश"],["ufHG_AK5UU4","Shiv Bhajan - Dimik Dimik Damru Kar Baje - Suranjan Bhanja Choudhury"],["rL86NelQjw4","Jag janni jay मां की आरती विंध्यवासिनी"],["ioI1JMqa4XE","रेडियो नेपालमा विहान बज्ने आरती | Radio Nepal Morning Bhajan | शिव आरती | Shiva Aarati Radio Nepal."],["sdGBC47h0ss","Aisa Koi Hindu Nahi Full Video Rajan Ji Maharaj | Mangal Bhavan Amangal Hari | Aji Mangal Bhavan"],["2f80nd1kqTo","Mann Lagyo Mero Yaar Fakiri Mein"],["ANAeR3TCaRc","भज यतिराजं Bhaj Yatirajam | A Tribute to Sri Ramanujacharyaji | Swami Ramkrishnacharya Ji & Ensemble"],["9JYE89zVPDs","कष्ट और संकट नाशक नारायण कवच स्तोत्र | Sri Pundrik Goswami Ji"],["oOxqDTOL4sk","नारायण कवच Narayan Kavach with Lyrics - Vishnu Songs | Bhajan Songs | Bhakti Song | Vishnu Kavach"],["-f57O-D9ebo","nepali bhajan krishna gaye banaima  uploaded by sudarsan bhandari"],["ZpfdoY3X1_8","Jai Jai Bhagirath Nandini (Ganga Aarti) जय जय भगीरथ नंदिनी (गंगा आरती) Dashashwamedh Ghat | Varanasi"],["1dfCwTaI4I4","Hari Sundar Nand Mukunda |  हरि सुन्दर  नन्द मुकुंदा | Sankirtan | Pujya Bhaishri Rameshbhai Oza"],["6q25rQ0gLVs","भज गोविन्दम्। चर्पटपञ्जरिकास्तोत्रम् अर्थ सहित। जीवन की सच्चाई बयां करता ये स्तोत्र।"],["sgniT3zYZGE","Vakratunda Mahakaya 108 Times : Ganpati Utsav Ganesh Chaturthi Special"],["HMVMKSONyfE","श्री हनुमान चालीसा Hanuman Chalisa I GULSHAN KUMAR I HARIHARAN, Full HD Video, Shree Hanuman Chalisa"],["Q_xfS94yiLU","Hari bhajan ma lagyo mero manनेपाली भजन “हरिभजनमा लाग्यो मेरो मन आज वाँसुरीको धुन सुनेर”"],["2IAB1BfbSJg","तुलसी स्तोत्रम | Shri Tulsi Stotram With Lyrics | Goddess Sri Lakshmi Devi Songs | Devotional Songs"],["QJ6CvM2Yzrc","Vasudev Sutam Devam Kans Charunmardnam"],["uRfFRtxWccg","धन संपत्ति से परिपूर्ण करने वाला भगवान विश्वकर्मा का स्तोत्र - Vishwakarma Ashtakam | Vishwakarma"],["1FI0GtH7CMQ","है दुःख भंजन मारुति नंदन | HANUMAN JAYANTI SPECIAL | Pujya Bhaishri Rameshbhai Oza"],["LmnI3nDJv2o","गुरु मात पिता | Guru Maat Pita Guru Bandhu Sakha | Waheguru Bhajan | Waheguru Song | Bhakti Song"],["-jn0RNX5MQw","सरस्वती वंदना ||Ravi Rudra Pitamah Vishnu Nutam || With Karaoke || MGV DIGITAL"],["VCQDUyEtkgw","Adharam Madhuram (Slow + Reverb) |  Krishna Bhajan | Bhakti Song | Bhajan Song | Madhurashtakam Lofi"],["Oyfr3BMlEgA","Ya Kundendu Tushara Hara Dhavala - Saraswati Vandana | या कुंदेंदु तुषार हार धवला | सरस्वती वंदना"],["Za3GnC2d52M","AALWANDAR STOTRAM RATNAM"],["M1v41nG_8IY","नारायण नारायण , Narayan Narayan | 1008 Times jaap"],["f1hFif4_VsI","जग जननी जय जय l Jag Janani Jay Jay l Durga Maa Aarti l Madhvi Madhukar"],["pufV_SLrU14","Shri Ramanuj prapatti strotam -swami Ramkrishnacharayji"],["qTpcf20vHg0","दैनिक आरती एवं पुष्पाञ्जली | Daily Home Aarti & Pushpanjali by Kuber Subedi ||"],["mdkMVcWMf0U","संस्कृत गुरुकुलमा यसरी गरिन्छ प्रार्थना || सरस्वती वन्दना || Saraswati Vandana ||"],["m94Jw6zNOAY","श्री लक्ष्मी नारायण कवच | Shri Lakshmi Narayan Kavach"],["ndbmnoSwa2U","श्रितकमला मुख मण्डल (shrita kamala mukha mandala) nepali version with lyrics  by swayambhu"],["ShFoQasmf6M","Krishna Bhajan Ma Lagyo Mero Man - Nepali Bhajan"],["vp2Wp1mtb7o","ॐ असतो मा सद्गमय 🙏"],["Ry3EsrpLQyI","Learn Shiv Tandav Stotram | रावण रचित शिव तांडव स्तोत्रम् | Duet By Bhakti Vedantas"],["l_HczLvAvyY","दैनिक मंगल आरती | श्रितकमला मुखमण्डल | Shreeta Kamala Aarati / Geet Gobinda Aarati  By Kuber Subedi"],["wxUAXzsWVQE","नारायण कवच By ||  Ishwor Krishna Maharaj Ji"],["V_6pNzKGKao","मंगल आरती || By Ishwor Krishna Maharaj Ji"],["UY4TsZBuDq0","Saraswati Vandana - Ravi Rudra Pitamah Vishnu Nutam | सरस्वती वंदना | Devotional Song |Rajshri Soul"],["L7JftDonuLE","श्री तुलसी स्तोत्रम् l Tulsi Stotram l Madhvi Madhukar"],["UKrrQV-jUNg","जय जय सुरनायक जन सुखदायक"],["HjD0rqzvnHc","Narayan Kavach - Ankita Joshi - Shailesh Dani - Devotional Song - Mantra for Protection"],["iMfVSAWSXJc","386 - Mata Pita Guru Bandhu Sakha Hari | Radio Sai Bhajans"],["ffMBtBVdEaE","Dhun Bajyo"],["VN-FXr_GZFM","Jai Jai Bhagirath Nandini | Divine Illumination: Experiencing Ganga Aarti at Banaras Ghat"],["G2yFJnGDxuE","Jai Jai Jagannath- Shri Jagannath Sankirtan | जय जय जगन्नाथ | श्री जगन्नाथ संकीर्तन | Sudhir Vyas"],["sYhq2aBzFV8","आचार्य रामानुज की जीवनी | Acharya Ramanuja Life History | Acharya Ramanuja ki Kahaani"],["-J6eu0ivwIE","कसरि मनउ शिवलाई शिव मान्दै मान्दैनन्"],["jOmwi2cKGRk","गोपीगीत || Gopi Geet with Sanskrit Vocal Lyrics || कृष्णप्रेम प्राप्तिको दिव्य गीत || Kuber Subedi"],["zwCUMxPJaoc","रामानुजाचार्य चरित्र | इंद्रेश जी ने पहेलि बार अपनी परंपरा का पूरा चरित्र कहा | Indresh Ji Maharaj"],["GdrFcpxO0wc","या कुन्देन्दुतुषारहारधवला या शुभ्रवस्त्रावृता - सरस्वती स्तोत्रम् by Saru Guragain"],["qYXVE3Qwa1Q","Saraswati Stotram - Ravi Rudra Pitamaha Vishnu nutam | Dharmadas Budhathoki सरस्वती स्तोत्रम्"],["kGyDGpZADDs","श्रीमन्नारायण कीर्तन | Shriman Narayan Kirtan | नारायण धुन | Shriman Narayan Narayan | Sudhir Vyas"],["S6gDonPRYeM","Yatiraj Muni — Jai Jai Ramanuja | यतिराज मुनि — जय जय रामानुज | Ramanuja Bhajan"],["h7H-8ae4anQ","jaya ramanuja jaya ramanuaja /जय रामानुज जय रामानुज"],["_Emp1D_YMWw","Karma Timi Karma Gara 🙏 | Krishna Bhajan | Krishnaya Vasudevaya | Nepali Devotional Song"],["QL0FhG7krQI","Rishi Nityapragya | Bhole ki Jay..."],["XP-7QoE_7L0","हे कृष्ण यादव हे सखेति गोविन्द दामोदर माधवेति -  श्री राहुल चौधरी जी"],["ncrW7babI5E","RAM JAI JAI RAM | Sri Sri Gyan Vikas Kendra | 2020"],["qD-QWlsr3Jk","नारायण कवच | Narayan Kawach | कष्ट और संकट नाशक | आचार्य श्री पुंडरीक गोस्वामी जी महाराज |Sripundrik"],["Sr5EpTuiI-w","Jaya Jaya Deva Hare By Ramashraya Achyut /  जय जय देव हरे / रामाश्रेय अच्युत"],["THjSvIhgfQA","जय रामानुज जय रामानुज भजन आचार्य रामानुज नेपालको स्वरमा । jaya Ramanuja Bhajan By Ramanuj Nepal"],["s8XdZ4W6v-I","आउन कृष्ण बसिदेउ मनैमा | Jigyasu Hari Charan Das Nepali Krishna Bhajan 2083"],["7x4_NSzfFns","New Ekadashi Bhajan | Gai Ganga Tulasi गाई गंगा तुलसी | New Nepali  Bhajan By Raju Adhikari"],["AUuPAG5gJQI","Sita-Kamala Pran Pratishtha Aarati | Charali Nepal | SRD BHAKTi"],["jsV2hj_vl-Q","Saraswati Vandana"],["cG9dKQabQHA","Jaya Ramanuja Jaya Ramanuja"],["-MaAvk_rHNA","|| He krishna he shyam sundar || new nepali bhajan || krishna bhajan || Sanjeev bhurtel ||"],["eEdKnMe1-qk","Devi Pratibha Ji “हे कृष्ण! हे श्याम सुन्दर! मलाई पनि लैजाने मन गर” #devipratibha #devipratibhaji"],["Cr2v9xOnRnE","Sita Kamala Mukha Mandala Nepali Aarati|NepaliBhajanTV|"],["LJOqPm5Xwr4","JAYA JAYA BHAGIRATHA NANDINI"],["HJRik_tx2oo","Saraswati Vandana | सरस्वती वंदना | सरस्वती स्तोत्रं | Saraswati Stotram | Ravi Rudra Pitamah vishnu"],["2H6es6I9EhA","Narayan Bol | Bhajan | नारायण बोल By Swayambhu Rijal"],["wRr3ENCY4mk","श्रितकमला मुखमण्डल धृतकुण्डल ए  sritakamala Mukha Mandala dhritakundala ye by Harisharan upadhyaya"],["crPplKR-yl0","Padmini Ekadashi | Ekadashi Vrat Katha | एकादशी व्रत कथा | Padmini Ekadashi Vrat Ki Katha"],["I9HRxXfSw9w","Bolya bhavani ho nath ...."],["vGa2kJsjj4M","जय रामानुज शेष गुरु | Jaya Ramanuja Shesa Guru | jaya ramanuja jaya ramanuja Ramanuj Bhajan Nepali |"],["w-ZrefD_XHc","|| Rasmay Sankirtan || || रसमय संकीर्तन || Manish Bhaiya , मनीष भैया"],["HCBiXXnMu7I","भजन - नारायण नारायण | श्री राजेंद्र जी महाराज | Prabhu Narayan #narayan #shrikrishna"],["v7Q8mXRrwsQ","JAYA RAMANUJA JAYA RAMANUJA Nepali VAJAN"],["fD-TkSjajnA","Vanshi Vibhushit Kara Navneer Dabhath"],["T3Gnb-rb6J8","LIVE : ओम नमः शिवाय मैडिटेशन I Om Namha Shivaya I Shiv Mantra I Daly Mantra I Shiv Dhunv ॐ नमः शिवाय"],["KUyQhyPJU74","🔴Live - Shree Pashupatinath Sandhya Aarati - Kathmandu ,Nepal- 17-July-2026, Jay Sambho, Bholenath"],["Mp1SQbrTmto","Mangal Dhun | मङ्गल धुन | Sound of Nepal"]];
 (function(){
   var fab=document.getElementById('bhajanFab');
   var panel=document.getElementById('bhajanPanel');
   var video=document.getElementById('bhajanVideo');
   var list=document.getElementById('bhajanList');
+  var collList=document.getElementById('bhajanCollList');
+  var collSearch=document.getElementById('bhajanSearch');
   if(!fab||!panel||!video||!list)return;
   var current=-1;
+  var collCurrent=-1;          /* हाल बजिरहेको संग्रह ट्र्याकको क्रम (SANGRAH index); निश्चित ट्र्याक बज्दा -1 */
   var ytPlayer=null;
   /* ---------- एक पटकमा एउटा मात्र मिडिया: भजन र HTML5 भिडियो एकअर्कालाई रोक्ने + बाधा सकिएपछि आफैं फेरि बज्ने (auto-resume) ----------
      नियम: बाधाले आफैं रोकिएको (auto-paused) मिडिया मात्र फेरि बज्छ — प्रयोगकर्ताले आफैं pause गरेको कुरा कहिल्यै आफैं बज्दैन।
@@ -2270,6 +2294,7 @@ var BHAJANS=[
   var pausePending=false;      /* player तयार हुनुअघि नै pause भन्नुपरेको — तयार हुनेबित्तिकै लागू गर्ने */
   var autoPausedBy=null;
   var autoTrack=-1;
+  var autoColl=-1;             /* fallback (API नभएको) अवस्थामा रोकिएको स्रोत संग्रह ट्र्याक थियो भने त्यसको index — resume मा playCollection(autoColl) */
   var pendingVideo=null;
   var resumeTimer=null,resumeTries=0;
   var stopping=false;          /* stopBhajan चलिरहेको बेला आउने YT घटनाहरू बेवास्ता गर्ने */
@@ -2325,6 +2350,8 @@ var BHAJANS=[
   function resumeBhajan(){
     autoPausedBy=null;
     var tr=autoTrack;autoTrack=-1;
+    var cl=autoColl;autoColl=-1;
+    if(cl>=0){playCollection(cl);return;} /* API नभएको अवस्था: रोकिएको संग्रह ट्र्याक फेरि बजाउने */
     if(tr>=0){playBhajan(tr);return;} /* API नभएको अवस्था: रोकिएको ट्र्याक फेरि बजाउने */
     if(!bhajanWanted||bhajanUserPaused)return;
     cancelResumeRetry();
@@ -2349,7 +2376,7 @@ var BHAJANS=[
     if(stopping)return;
     if(ev.data===1){ /* PLAYING */
       bhajanUserPaused=false;
-      autoPausedBy=null;autoTrack=-1; /* भजन बजिरहेको छ — resume pending पूरा भयो */
+      autoPausedBy=null;autoTrack=-1;autoColl=-1; /* भजन बजिरहेको छ — resume pending पूरा भयो */
       cancelResumeRetry();
       if(pausePending){pausePending=false;ytPauseCmd();return;} /* तयार हुनुअघिको pause बाँकी थियो — अहिले लागू गर्ने */
       pauseAllVideos(); /* भजन बज्न थाले सबै HTML5 भिडियो रोक्ने */
@@ -2357,11 +2384,11 @@ var BHAJANS=[
       if(pauseByUs){pauseByUs=false;return;} /* हामीले नै रोकेको हो — autoPausedBy जस्ताको तस्तै, resume पर्खिरहन्छ */
       /* प्रयोगकर्ताले embed भित्रै आफैं pause गरेको: कहिल्यै आफैं नबजाउने; भजनले रोकेको भिडियो थियो भने त्यो चलाउने */
       bhajanUserPaused=true;
-      autoPausedBy=null;autoTrack=-1;
+      autoPausedBy=null;autoTrack=-1;autoColl=-1;
       cancelResumeRetry();
       resumePendingVideo();
     }else if(ev.data===0){ /* ENDED */
-      bhajanWanted=false;bhajanUserPaused=false;autoPausedBy=null;autoTrack=-1;
+      bhajanWanted=false;bhajanUserPaused=false;autoPausedBy=null;autoTrack=-1;autoColl=-1;
       cancelResumeRetry();
       resumePendingVideo(); /* ट्र्याक सकियो — भजनले रोकेको भिडियो थियो भने फेरि चलाउने */
     }
@@ -2376,16 +2403,16 @@ var BHAJANS=[
     if(ytPlayer){
       if(bhajanActive()||autoPausedBy){
         /* pending पहिले राखिन्छ, pause पछि — जुनसुकै अवस्थामा पनि resume को बाटो खुला रहन्छ */
-        autoPausedBy=t;autoTrack=-1;
+        autoPausedBy=t;autoTrack=-1;autoColl=-1;
         ytPauseCmd();
       }
     }
-    else if(current>=0&&bhajanWanted){
-      /* API तयार छैन fallback: iframe हटाएर भजन रोक्ने — तर कुन ट्र्याक थियो सम्झेर राख्ने, भिडियो सकिए त्यही ट्र्याक फेरि बज्ने।
-         pending मानहरू stopBhajan पछि राख्नुपर्छ, किनकि stopBhajan ले ती सफा गर्छ। */
-      var trk=current;
+    else if((current>=0||collCurrent>=0)&&bhajanWanted){
+      /* API तयार छैन fallback: iframe हटाएर भजन रोक्ने — तर कुन स्रोत (निश्चित ट्र्याक वा संग्रह ट्र्याक) थियो सम्झेर राख्ने, भिडियो सकिए त्यही स्रोत फेरि बज्ने।
+         pending मानहरू stopBhajan पछि राख्नुपर्छ, किनकि stopBhajan ले ती सफा गर्छ। निश्चित र संग्रह ट्र्याक एकैपटक सक्रिय हुँदैनन्, त्यसैले दुवै index जस्ताको तस्तै राख्दा पुग्छ — एउटा सधैं -1 हुन्छ। */
+      var trk=current;var cll=collCurrent;
       stopBhajan(false);
-      autoPausedBy=t;autoTrack=trk;
+      autoPausedBy=t;autoTrack=trk;autoColl=cll;
     }
   },true);
   /* भिडियो pause/end हुँदा: त्यो भिडियोले नै भजन रोकेको थियो भने मात्र भजन फेरि बजाउने।
@@ -2411,14 +2438,42 @@ var BHAJANS=[
     b.addEventListener('click',function(){playBhajan(i);});
     list.appendChild(b);
   });
+  /* संग्रहका पङ्क्तिहरू SANGRAH बाटै बन्छन् — क्रम लोकप्रियता अनुसारको हो, क्रम संख्या (rank) नेपाली अंकमा।
+     खोजले पङ्क्ति लुकाउने मात्र हो (display:none), क्रम संख्या कहिल्यै फेरिँदैन। */
+  var collRows=[];
+  if(collList){
+    SANGRAH.forEach(function(tr,i){
+      var b=document.createElement('button');
+      b.type='button';
+      b.className='bp-coll';
+      var rk=document.createElement('span');
+      rk.className='rk';rk.setAttribute('aria-hidden','true');rk.textContent=toNep(i+1);
+      var tt=document.createElement('span');
+      tt.className='tt';tt.textContent=tr[1];
+      b.appendChild(rk);b.appendChild(tt);
+      b.setAttribute('aria-label',tr[1]+' बजाउनुहोस्');
+      b.addEventListener('click',function(){playCollection(i);});
+      collList.appendChild(b);
+      collRows.push(b);
+    });
+  }
+  if(collSearch){
+    collSearch.addEventListener('input',function(){
+      var q=collSearch.value.trim().toLowerCase();
+      for(var i=0;i<collRows.length;i++){
+        collRows[i].style.display=(!q||SANGRAH[i][1].toLowerCase().indexOf(q)>=0)?'':'none';
+      }
+    });
+  }
   function markOn(){
     var rows=list.querySelectorAll('.bp-track');
     for(var i=0;i<rows.length;i++)rows[i].classList.toggle('on',i===current);
+    for(var j=0;j<collRows.length;j++)collRows[j].classList.toggle('on',j===collCurrent);
   }
   function playBhajan(i){
-    current=i;
+    current=i;collCurrent=-1;
     bhajanWanted=true;bhajanUserPaused=false;ytState=-1;ytReady=false;pauseByUs=false;pausePending=false;
-    autoPausedBy=null;autoTrack=-1;cancelResumeRetry(); /* नयाँ ट्र्याक छानियो: पुरानो pending रद्द */
+    autoPausedBy=null;autoTrack=-1;autoColl=-1;cancelResumeRetry(); /* नयाँ ट्र्याक छानियो: पुरानो pending रद्द */
     pauseAllVideos(); /* ट्र्याक छान्दा बजिरहेको भिडियो रोक्ने — त्यो भिडियो pendingVideo बन्छ, यो ट्र्याक रोकिए/सकिए फेरि चल्छ */
     if(ytPlayer&&ytPlayer.destroy){try{ytPlayer.destroy();}catch(e){}}
     ytPlayer=null;
@@ -2429,14 +2484,31 @@ var BHAJANS=[
     fab.textContent='🎶';
     markOn();
   }
+  /* संग्रह ट्र्याक: निश्चित ट्र्याककै उही एउटै player/iframe र उही embed आकार — SANGRAH को videoId मात्र
+     load हुन्छ। अवस्था-यन्त्र (pause/resume) निश्चित ट्र्याककै जस्तो चल्छ, किनकि त्यो bhajanWanted/ytState
+     मा मात्र निर्भर छ; फरक भनेको सक्रिय index collCurrent मा रहन्छ, current मा होइन। */
+  function playCollection(ci){
+    collCurrent=ci;current=-1;
+    bhajanWanted=true;bhajanUserPaused=false;ytState=-1;ytReady=false;pauseByUs=false;pausePending=false;
+    autoPausedBy=null;autoTrack=-1;autoColl=-1;cancelResumeRetry(); /* नयाँ स्रोत छानियो: पुरानो pending रद्द */
+    pauseAllVideos(); /* संग्रह ट्र्याक छान्दा बजिरहेको भिडियो रोक्ने — त्यो भिडियो pendingVideo बन्छ, यो ट्र्याक रोकिए/सकिए फेरि चल्छ */
+    if(ytPlayer&&ytPlayer.destroy){try{ytPlayer.destroy();}catch(e){}}
+    ytPlayer=null;
+    video.classList.add('hasvid');
+    video.innerHTML='<iframe id="bhajanYtFrame" src="https://www.youtube.com/embed/'+SANGRAH[ci][0]+'?rel=0&autoplay=1&enablejsapi=1" title="'+SANGRAH[ci][1]+' — YouTube प्लेयर" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>';
+    ytBind();
+    fab.classList.add('playing');
+    fab.textContent='🎶';
+    markOn();
+  }
   function stopBhajan(resumeVid){
     stopping=true;
     if(ytPlayer&&ytPlayer.stopVideo){try{ytPlayer.stopVideo();}catch(e){}}
     if(ytPlayer&&ytPlayer.destroy){try{ytPlayer.destroy();}catch(e){}}
     ytPlayer=null;
-    current=-1;
+    current=-1;collCurrent=-1;
     bhajanWanted=false;bhajanUserPaused=false;ytState=-1;ytReady=false;pauseByUs=false;pausePending=false;
-    autoPausedBy=null;autoTrack=-1;cancelResumeRetry();
+    autoPausedBy=null;autoTrack=-1;autoColl=-1;cancelResumeRetry();
     video.classList.remove('hasvid');
     video.innerHTML='<span>तलको सूचीबाट एउटा भजन/मन्त्र छान्नुहोस् ▶</span>';
     fab.classList.remove('playing');
