@@ -290,13 +290,6 @@ section.block>.sub{color:var(--ink2);margin:0 0 16px}
 .linkcard b{display:block;font-size:.98rem}
 .linkcard span{font-size:.85rem;color:var(--ink2);word-break:break-all}
 .linkcard:hover{border-color:var(--brand)}
-.ps-card{border:1px solid var(--line);border-radius:10px;background:var(--surface2);padding:14px 16px;margin-top:12px}
-.ps-card h3{margin:0 0 6px;font-size:1.05rem}
-.ps-card p{font-size:.94rem;line-height:1.65;margin:6px 0}
-.ps-card .lbl{font-weight:700;color:var(--brand2)}
-.ps-st{display:inline-block;padding:3px 12px;border-radius:999px;font-size:.8rem;font-weight:700;background:var(--accent-soft);border:1px solid var(--accent);color:var(--ink);vertical-align:middle}
-.ps-st.ok{border-color:#2e7d32;color:#2e7d32;background:transparent}
-.ps-note{font-size:.9rem;color:var(--ink2);margin:12px 0 0}
 .vidgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:14px}
 @media(min-width:640px){.vidgrid{grid-template-columns:repeat(3,1fr)}}
 .vidcard{margin:0}
@@ -447,11 +440,6 @@ body.mp-on{padding-bottom:86px}
   body.mp-on .bhajan-fab{bottom:92px}
   body.mp-on .bhajan-panel{bottom:170px}
 }
-/* ===== 🧭 Floating scroll-navigation (P12) — 🎵 fab को ठीक माथि stacked; दिशा page midpoint अनुसार (माथिल्लो आधा ↓ तल, तल्लो आधा ↑ माथि); mini-player (body.mp-on) देखिँदा fab सँगै माथि सर्छ ===== */
-.scroll-nav-fab{position:fixed;right:16px;bottom:calc(152px + env(safe-area-inset-bottom));width:46px;height:46px;min-height:46px;border-radius:50%;border:2px solid rgba(255,255,255,.6);background:var(--brand2);color:#fff;font-size:1.25rem;line-height:1;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.3);z-index:79;display:flex;align-items:center;justify-content:center;padding:0;transition:bottom .25s ease}
-@media(min-width:860px){.scroll-nav-fab{bottom:92px}}
-@media(max-width:859px){body.mp-on .scroll-nav-fab{bottom:calc(224px + env(safe-area-inset-bottom))}}
-@media(min-width:860px){body.mp-on .scroll-nav-fab{bottom:160px}}
 /* ===== हेरिएको progress — thumbnail को तल्लो किनारामा YouTube जस्तै रातो पट्टी ===== */
 .thwrap{position:relative;flex:none;display:block;line-height:0}
 .wbar{position:absolute;left:0;right:0;bottom:0;height:4px;background:rgba(0,0,0,.35);border-bottom-left-radius:8px;border-bottom-right-radius:8px;display:none;overflow:hidden}
@@ -536,7 +524,7 @@ html[data-font="large"] body{font-size:18px}
 .btn.danger{background:var(--red);border-color:var(--red);color:#fff}
 .btn.danger-ghost{background:transparent;border:1.5px solid var(--red);color:var(--red)}
 @media print{
-  .topbar,.hero,.ticker,.bottomnav,.searchbox,.tiles,.toast,.rcm-band,.hl-strip,footer,.btnrow,.bhajan-fab,.bhajan-panel,.mini-bar,.scroll-nav-fab{display:none!important}
+  .topbar,.hero,.ticker,.bottomnav,.searchbox,.tiles,.toast,.rcm-band,.hl-strip,footer,.btnrow,.bhajan-fab,.bhajan-panel,.mini-bar{display:none!important}
   body{background:#fff!important;color:#000!important}
   .card,.svc,.folder{box-shadow:none!important;break-inside:avoid}
   .appfmt{background:#fff!important;color:#000!important;border-color:#999!important}
@@ -569,11 +557,6 @@ html[data-font="large"] body{font-size:18px}
 .mapchip:hover{border-color:var(--brand);color:var(--brand)}
 .mapchip.on{background:var(--brand);border-color:var(--brand);color:#fff}
 .mapchip:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
-.settlechips{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
-.settlechip{background:var(--surface2);border:1px solid var(--line);padding:6px 13px;border-radius:999px;font:inherit;font-size:.88rem;font-weight:600;color:var(--ink);cursor:pointer;min-height:38px}
-.settlechip:hover{border-color:var(--brand);color:var(--brand)}
-.settlechip.on{background:var(--brand);border-color:var(--brand);color:#fff}
-.settlechip:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
 .cls-list{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:12px;background:var(--surface);box-shadow:var(--shadow);overflow:hidden}
 .contact-mini{display:flex;flex-wrap:wrap;gap:10px}
 .contact-mini .cm{flex:1 1 220px;border:1px solid var(--line);border-radius:10px;background:var(--surface2);padding:10px 12px}
@@ -668,6 +651,14 @@ try{var __th=localStorage.getItem('ward12Theme');if(__th){document.documentEleme
     <div class="rcm-scroll">
 
       <article class="rcm-card">
+        <div class="rcm-badges"><span class="rcm-type">🎥 भिडियो</span><span class="rcm-date">📅 २१ मंसिर २०८३</span></div>
+        <div class="rcm-embed"><iframe class="vid" src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F2251590775401876&show_text=false&width=560" loading="lazy" title="RCM Television — श्रीरामको अयोध्या आगमनको खुसीयालीमा मनाइएको दीपोत्सव (भिडियो)" sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox" referrerpolicy="no-referrer" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" allowfullscreen></iframe></div>
+        <p class="rcm-cap"><b>श्रीरामको अयोध्या आगमनको खुसीयालीमा मनाइएको दीपोत्सव</b> — महायज्ञ परिसरमा भक्तजनहरूबीच उत्सवमय माहोल।</p>
+        <p class="rcm-src">स्रोत: RCM Television (कबिर पन्त) — समुदाय स्रोत</p>
+        <a class="rcm-link" href="https://www.facebook.com/reel/2251590775401876/" target="_blank" rel="noopener">मूल पोस्ट हेर्नुहोस् ↗</a>
+      </article>
+
+      <article class="rcm-card">
         <div class="rcm-badges"><span class="rcm-type live">🔴 लाइभ</span><span class="rcm-date">📅 २० मंसिर २०८३</span></div>
         <div class="rcm-embed"><iframe class="vid" src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2F100068714046650%2Fvideos%2F2082102105842316%2F&show_text=false&width=560" loading="lazy" title="RCM Television — महायज्ञ Day 8 — श्रृङ्गारिक महाआरती (चौथो प्रत्यक्ष प्रसारण)" sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox" referrerpolicy="no-referrer" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" allowfullscreen></iframe></div>
         <p class="rcm-cap"><b>महायज्ञ Day 8 — श्रृङ्गारिक महाआरती (चौथो प्रत्यक्ष प्रसारण)</b> — Day 8 : शुक्लाफाँटा –१२ कालागौडी श्री डिलासैनी भगवती मन्दिरमा सञ्चालनरत श्रीराम कथा, चण्डी पाठ तथा धन–धान्याञ्चल ज्ञान महायज्ञ -श्रृङ्गारिक महाआरती</p>
@@ -707,18 +698,10 @@ try{var __th=localStorage.getItem('ward12Theme');if(__th){document.documentEleme
         <a class="rcm-link" href="https://www.facebook.com/reel/1876689846685899/" target="_blank" rel="noopener">मूल पोस्ट हेर्नुहोस् ↗</a>
       </article>
 
-      <article class="rcm-card">
-        <div class="rcm-badges"><span class="rcm-type live">🔴 लाइभ</span><span class="rcm-date">📅 २० मंसिर २०८३</span></div>
-        <div class="rcm-embed"><iframe class="vid" src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2F100068714046650%2Fvideos%2F1169194215467496%2F&show_text=false&width=560" loading="lazy" title="RCM Television — महायज्ञ Day 8 — श्रृङ्गारिक महाआरती (प्रत्यक्ष प्रसारण)" sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox" referrerpolicy="no-referrer" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" allowfullscreen></iframe></div>
-        <p class="rcm-cap"><b>महायज्ञ Day 8 — श्रृङ्गारिक महाआरती (प्रत्यक्ष प्रसारण)</b> — Day 8 : शुक्लाफाँटा –१२ कालागौडी श्री डिलासैनी भगवती मन्दिरमा सञ्चालनरत श्रीराम कथा, चण्डी पाठ तथा धन–धान्याञ्चल ज्ञान महायज्ञ -श्रृङ्गारिक महाआरती</p>
-        <p class="rcm-src">स्रोत: RCM Television (कबिर पन्त) — समुदाय स्रोत</p>
-        <a class="rcm-link" href="https://www.facebook.com/100068714046650/videos/1169194215467496" target="_blank" rel="noopener">मूल पोस्ट हेर्नुहोस् ↗</a>
-      </article>
-
     </div>
     <div class="rcm-foot">
       <a class="btn rcm-btn" href="https://www.facebook.com/profile.php?id=100068714046650" target="_blank" rel="noopener">सबै हेर्नुहोस् — RCM Television पेज ↗</a>
-      <p class="rcm-note">🕒 संकलन: २० मंसिर २०८३ (2026-12-06) · भिडियो/फोटो नखुलेमा “मूल पोस्ट हेर्नुहोस्” थिच्नुहोस्।</p>
+      <p class="rcm-note">🕒 संकलन: २१ मंसिर २०८३ (2026-12-07) · भिडियो/फोटो नखुलेमा “मूल पोस्ट हेर्नुहोस्” थिच्नुहोस्।</p>
     </div>
   </div>
 </section>
@@ -748,12 +731,11 @@ try{var __th=localStorage.getItem('ward12Theme');if(__th){document.documentEleme
     <a class="tile" href="#agri" data-k="कृषि पशुपालन बाली सिँचाइ किसान agri farming"><span class="ic" aria-hidden="true">🌾</span><b>कृषि तथा पशुपालन</b><span>बाली, सिँचाइ र सम्पर्क</span></a>
     <a class="tile" href="#health" data-k="जनस्वास्थ्य खोप स्वास्थ्य चौकी एम्बुलेन्स health vaccine"><span class="ic" aria-hidden="true">🏥</span><b>जनस्वास्थ्य</b><span>खोप तालिका र स्वास्थ्य सम्पर्क</span></a>
     <a class="tile" href="#prices" data-k="तरकारी मूल्य भाउ कालिमती बजार prices vegetables kalimati"><span class="ic" aria-hidden="true">🥬</span><b>तरकारी मूल्य</b><span>कालिमती सन्दर्भ मूल्य</span></a>
-    <a class="tile" href="#study" data-k="अध्ययन कक्षा SEE BLE नर्सरी कक्षा १ २ ३ ४ ५ ६ ७ ८ ९ १० ११ १२ bachelor master भिडियो study class videos"><span class="ic" aria-hidden="true">📚</span><b>अध्ययन कक्षा</b><span>नर्सरीदेखि स्नातकोत्तरसम्मका भिडियो</span></a>
+    <a class="tile" href="#study" data-k="अध्ययन कक्षा SEE BLE कक्षा ५ ८ १० भिडियो study class videos"><span class="ic" aria-hidden="true">📚</span><b>अध्ययन कक्षा</b><span>कक्षा ५, ८ र १० का भिडियो</span></a>
     <a class="tile" href="#sports" data-k="खेलकुद सामग्री खेल sports materials"><span class="ic" aria-hidden="true">🏏</span><b>खेलकुद सामग्री</b><span>वडाको खेल सामग्री सूची</span></a>
     <a class="tile" href="#melamilap" data-k="टोल द्वन्द्व समाधान कमिटी मेलमिलाप conflict mediation"><span class="ic" aria-hidden="true">🤝</span><b>द्वन्द्व समाधान कमिटी</b><span>टोलस्तरको मेलमिलाप</span></a>
     <a class="tile" href="#youth" data-k="युवा स्वयंसेवक दल volunteer youth"><span class="ic" aria-hidden="true">🙋</span><b>युवा स्वयंसेवक दल</b><span>सेवामा जोडिनुहोस्</span></a>
     <a class="tile" href="#chautari" data-k="नागरिक चौतारी छलफल सुझाव chautari forum"><span class="ic" aria-hidden="true">💬</span><b>नागरिक चौतारी</b><span>तपाईंका प्रश्न र विचार</span></a>
-    <a class="tile" href="#samasya" data-k="हाम्रा समस्या समाधान बाढी पुल सडक कटान samasya problems"><span class="ic" aria-hidden="true">⚠️</span><b>हाम्रा समस्या र समाधान</b><span>विगत, वर्तमान र सम्भावित समस्या</span></a>
   </nav>
   <p id="noResult" class="hidden" style="color:var(--ink2)">माफ गर्नुहोस्, खोजसँग मिल्ने खण्ड भेटिएन। अर्को शब्द प्रयास गर्नुहोस्।</p>
 
@@ -791,9 +773,8 @@ try{var __th=localStorage.getItem('ward12Theme');if(__th){document.documentEleme
       <div class="card">
         <h3 style="margin-top:0">अनलाइन निवेदन (ढाँचा)</h3>
         <form id="appForm">
-          <div style="margin-bottom:12px"><label for="aType">निवेदनको प्रकार *</label><select id="aType"><option value="sifaris">सिफारिस माग निवेदन</option><option value="gunaso">गुनासो</option><option value="rti">सूचना माग (RTI)</option><option value="sahayog">सहयोग / अनुदान अनुरोध</option><option value="samasya">बाटो / पानी / बिजुली समस्या गुनासो</option><option value="anya">अन्य</option></select><p style="font-size:.86rem;color:var(--ink2);margin:6px 0 0">प्रकार छान्नुहोस् — त्यसको मानक ढाँचा विषय र व्यहोरामा स्वतः भरिन्छ; आफ्नो विवरण मिलाएर सच्याउनुहोस्।</p></div>
           <div class="row c2">
-            <div><label for="aAddr">सम्बोधन</label><select id="aAddr"><option>वडाध्यक्ष</option><option>वडा सचिव</option><option>सूचना अधिकारी</option></select></div>
+            <div><label for="aAddr">सम्बोधन</label><select id="aAddr"><option>वडाध्यक्ष</option><option>वडा सचिव</option></select></div>
             <div><label for="aSubject">विषय *</label><input id="aSubject" required placeholder="जस्तै: नागरिकता सिफारिस सम्बन्धमा" /></div>
           </div>
           <div style="margin-top:12px"><label for="aBody">निवेदनको व्यहोरा *</label><textarea id="aBody" rows="4" required placeholder="आफ्नो कुरा स्पष्ट लेख्नुहोस्…"></textarea></div>
@@ -977,10 +958,9 @@ try{var __th=localStorage.getItem('ward12Theme');if(__th){document.documentEleme
         <button type="button" class="mapchip" data-mapsrc="https://maps.google.com/maps?q=Shuklaphanta%20National%20Park%2C%20Kanchanpur&amp;z=11&amp;output=embed">🦌 राष्ट्रिय निकुञ्ज</button>
       </div>
       <iframe id="gmapFrame" class="gmap-frame" src="https://maps.google.com/maps?q=28.82,80.41&amp;z=13&amp;output=embed" title="Google Maps — देखतभुली–कालागौडी क्षेत्रको नक्सा" loading="lazy"></iframe>
-      <p style="font-size:.9rem;color:var(--ink2);margin:10px 0 0">यो नक्सा Google Maps को हो — नक्सामा देखिने ठाउँ, बाटो र नामहरू Google Maps कै तथ्याङ्क अनुसार छन्, र माथिका बटन थिच्दा सम्बन्धित ठाउँ Google Maps ले नै खोजेर देखाउँछ। तलका १७ टोलका बटन थिच्दा नक्सा त्यही टोलमा जान्छ — तर देखाइने स्थान Google Maps कै तथ्याङ्क र खोज अनुसार हो; टोलहरूको ठ्याक्कै निर्देशांक हामीले आधिकारिक रूपमा प्रमाणित गरेका छैनौं। नक्साको केन्द्र साविक देखतभुली गा.वि.स.को प्रकाशित निर्देशांक (28.82°N, 80.41°E) मा छ — वडा १२ साविक देखतभुलीका वडा ४ र ६ मिलेर बनेको हो।</p>
+      <p style="font-size:.9rem;color:var(--ink2);margin:10px 0 0">यो नक्सा Google Maps को हो — नक्सामा देखिने ठाउँ, बाटो र नामहरू Google Maps कै तथ्याङ्क अनुसार छन्, र माथिका बटन थिच्दा सम्बन्धित ठाउँ Google Maps ले नै खोजेर देखाउँछ। हाम्रा १७ टोलका छुट्टै निर्देशांक आधिकारिक रूपमा प्रमाणित छैनन् — त्यसैले तलको सूचीमा टोलहरू नाममात्र छन्, नक्सामा छुट्टाछुट्टै चिन्ह (marker) राखिएको छैन। नक्साको केन्द्र साविक देखतभुली गा.वि.स.को प्रकाशित निर्देशांक (28.82°N, 80.41°E) मा छ — वडा १२ साविक देखतभुलीका वडा ४ र ६ मिलेर बनेको हो।</p>
       <h3 style="margin:16px 0 8px"><span aria-hidden="true">🏘️</span> वडा १२ का १७ टोल / बस्तीहरू</h3>
-      <p style="font-size:.9rem;color:var(--ink2);margin:0 0 8px">कुनै टोलको बटन थिच्नुहोस् — माथिको नक्सा त्यही टोलमा जान्छ (Google Maps ले आफैं खोजेर देखाउँछ)।</p>
-      <div class="settlechips" role="group" aria-label="टोल छानेर नक्सामा हेर्नुहोस्"><button type="button" class="settlechip" data-mapsrc="https://maps.google.com/maps?q=Kalagaudi%2C%20Shuklaphanta%2C%20Kanchanpur&amp;z=14&amp;output=embed" aria-label="नक्सामा कालागौडी हेर्नुहोस्">📍 कालागौडी</button><button type="button" class="settlechip" data-mapsrc="https://maps.google.com/maps?q=Aamghat%2C%20Shuklaphanta%2C%20Kanchanpur&amp;z=14&amp;output=embed" aria-label="नक्सामा आमघाट हेर्नुहोस्">📍 आमघाट</button><button type="button" class="settlechip" data-mapsrc="https://maps.google.com/maps?q=Marghatiya%2C%20Shuklaphanta%2C%20Kanchanpur&amp;z=14&amp;output=embed" aria-label="नक्सामा मरघटिया हेर्नुहोस्">📍 मरघटिया</button><button type="button" class="settlechip" data-mapsrc="https://maps.google.com/maps?q=Marghatiya%20Shivir%2C%20Shuklaphanta%2C%20Kanchanpur&amp;z=14&amp;output=embed" aria-label="नक्सामा मरघटिया शिविर हेर्नुहोस्">📍 मरघटिया शिविर</button><button type="button" class="settlechip" data-mapsrc="https://maps.google.com/maps?q=Tilki%2C%20Shuklaphanta%2C%20Kanchanpur&amp;z=14&amp;output=embed" aria-label="नक्सामा तिलकी हेर्नुहोस्">📍 तिलकी</button><button type="button" class="settlechip" data-mapsrc="https://maps.google.com/maps?q=Chandapur%2C%20Shuklaphanta%2C%20Kanchanpur&amp;z=14&amp;output=embed" aria-label="नक्सामा चन्दापुर हेर्नुहोस्">📍 चन्दापुर</button><button type="button" class="settlechip" data-mapsrc="https://maps.google.com/maps?q=Duwaha%2C%20Shuklaphanta%2C%20Kanchanpur&amp;z=14&amp;output=embed" aria-label="नक्सामा दुवाहा हेर्नुहोस्">📍 दुवाहा</button><button type="button" class="settlechip" data-mapsrc="https://maps.google.com/maps?q=Ekantakuna%2C%20Shuklaphanta%2C%20Kanchanpur&amp;z=14&amp;output=embed" aria-label="नक्सामा एकान्तकुना हेर्नुहोस्">📍 एकान्तकुना</button><button type="button" class="settlechip" data-mapsrc="https://maps.google.com/maps?q=Shantitol%2C%20Shuklaphanta%2C%20Kanchanpur&amp;z=14&amp;output=embed" aria-label="नक्सामा शान्तिटोल हेर्नुहोस्">📍 शान्तिटोल</button><button type="button" class="settlechip" data-mapsrc="https://maps.google.com/maps?q=Jaijala%2C%20Shuklaphanta%2C%20Kanchanpur&amp;z=14&amp;output=embed" aria-label="नक्सामा जैजाला हेर्नुहोस्">📍 जैजाला</button><button type="button" class="settlechip" data-mapsrc="https://maps.google.com/maps?q=Damalpatti%2C%20Shuklaphanta%2C%20Kanchanpur&amp;z=14&amp;output=embed" aria-label="नक्सामा दमलपट्टी हेर्नुहोस्">📍 दमलपट्टी</button><button type="button" class="settlechip" data-mapsrc="https://maps.google.com/maps?q=Khalla%20Kalagaudi%2C%20Shuklaphanta%2C%20Kanchanpur&amp;z=14&amp;output=embed" aria-label="नक्सामा खल्ला कालागौडी हेर्नुहोस्">📍 खल्ला कालागौडी</button><button type="button" class="settlechip" data-mapsrc="https://maps.google.com/maps?q=Khalla%2C%20Shuklaphanta%2C%20Kanchanpur&amp;z=14&amp;output=embed" aria-label="नक्सामा खल्ला हेर्नुहोस्">📍 खल्ला</button><button type="button" class="settlechip" data-mapsrc="https://maps.google.com/maps?q=Khalla%20Shivir%2C%20Shuklaphanta%2C%20Kanchanpur&amp;z=14&amp;output=embed" aria-label="नक्सामा खल्ला शिविर हेर्नुहोस्">📍 खल्ला शिविर</button><button type="button" class="settlechip" data-mapsrc="https://maps.google.com/maps?q=Basantapur%2C%20Shuklaphanta%2C%20Kanchanpur&amp;z=14&amp;output=embed" aria-label="नक्सामा वसन्तपुर हेर्नुहोस्">📍 वसन्तपुर</button><button type="button" class="settlechip" data-mapsrc="https://maps.google.com/maps?q=Kunda%20Tol%2C%20Shuklaphanta%2C%20Kanchanpur&amp;z=14&amp;output=embed" aria-label="नक्सामा कुण्डा टोल हेर्नुहोस्">📍 कुण्डा टोल</button><button type="button" class="settlechip" data-mapsrc="https://maps.google.com/maps?q=Baishakha%20Shivir%2C%20Shuklaphanta%2C%20Kanchanpur&amp;z=14&amp;output=embed" aria-label="नक्सामा वैशाखा शिविर हेर्नुहोस्">📍 वैशाखा शिविर</button></div>
+      <div class="tagrow"><span class="tag">कालागौडी</span><span class="tag">आमघाट</span><span class="tag">मरघटिया</span><span class="tag">मरघटिया शिविर</span><span class="tag">तिलकी</span><span class="tag">चन्दापुर</span><span class="tag">दुवाहा</span><span class="tag">एकान्तकुना</span><span class="tag">शान्तिटोल</span><span class="tag">जैजाला</span><span class="tag">दमलपट्टी</span><span class="tag">खल्ला कालागौडी</span><span class="tag">खल्ला</span><span class="tag">खल्ला शिविर</span><span class="tag">वसन्तपुर</span><span class="tag">कुण्डा टोल</span><span class="tag">वैशाखा शिविर</span></div>
     </div>
   </section>
   <script>
@@ -988,7 +968,7 @@ try{var __th=localStorage.getItem('ward12Theme');if(__th){document.documentEleme
   (function(){
     var frame=document.getElementById('gmapFrame');
     if(!frame) return;
-    var chips=document.querySelectorAll('.mapchip[data-mapsrc], .settlechip[data-mapsrc]');
+    var chips=document.querySelectorAll('.mapchip[data-mapsrc]');
     chips.forEach(function(chip){
       chip.addEventListener('click',function(){
         chips.forEach(function(c){c.classList.remove('on');});
@@ -1078,66 +1058,6 @@ try{var __th=localStorage.getItem('ward12Theme');if(__th){document.documentEleme
         </ul>
       </div>
     </div>
-
-    <details class="folder" id="fldAgriCrops">
-      <summary><span>🌾 मुख्य बाली र बाली पात्रो</span><span class="n">धान · गहुँ · उखु · तोरी · दाल</span></summary>
-      <div class="fbody">
-        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Planting_Paddy_Nepal.jpg/500px-Planting_Paddy_Nepal.jpg" alt="नेपालमा धान रोपाइँ हुँदै" loading="lazy" style="max-width:100%;border-radius:10px;margin-top:12px"><p style="font-size:.82rem;color:var(--ink2);margin:4px 0 0">तस्बिर: Wikimedia Commons (CC BY-SA 3.0)</p>
-        <ul style="margin:0;padding-left:20px;font-size:.95rem;line-height:1.65">
-          <li><b>धान</b> — तराईको मुख्य वर्षे बाली। सामान्यतया असार–साउनमा रोपाइँ र कात्तिक–मंसिरमा भित्र्याइन्छ। स्याली–वनहरा फाँटमा धान नै मुख्य बाली हो।</li>
-          <li><b>गहुँ</b> — हिउँदे बाली; कात्तिक–मंसिरमा छर्ने र चैत–वैशाखमा काट्ने गरिन्छ। उन्नत जातको बिउका लागि वडा कार्यालयको सूचना (तल) हेर्नुहोस्।</li>
-        </ul>
-        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Packing_Wheat_-_Outside_Lumbini_-_Terai_-_Nepal_%2813846057544%29.jpg/500px-Packing_Wheat_-_Outside_Lumbini_-_Terai_-_Nepal_%2813846057544%29.jpg" alt="तराईमा गहुँ बोरामा हालिँदै" loading="lazy" style="max-width:100%;border-radius:10px;margin-top:12px"><p style="font-size:.82rem;color:var(--ink2);margin:4px 0 0">तस्बिर: Wikimedia Commons (CC BY-SA 2.0)</p>
-        <ul style="margin:0;padding-left:20px;font-size:.95rem;line-height:1.65">
-          <li><b>उखु</b> — कञ्चनपुरसहित सुदूरपश्चिम तराईको प्रमुख नगदे बाली। वसन्त (माघ–चैत) वा शरद (असोज–कात्तिक) मा रोपिन्छ र करिब १०–१२ महिनापछि काटिन्छ।</li>
-        </ul>
-        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Sugarcane_field_in_Kot_Addu.jpg/500px-Sugarcane_field_in_Kot_Addu.jpg" alt="उखुबारी" loading="lazy" style="max-width:100%;border-radius:10px;margin-top:12px"><p style="font-size:.82rem;color:var(--ink2);margin:4px 0 0">तस्बिर: Wikimedia Commons (CC0)</p>
-        <ul style="margin:0;padding-left:20px;font-size:.95rem;line-height:1.65">
-          <li><b>तोरी</b> — हिउँदे तेलहन बाली; असोज–कात्तिकमा छरिन्छ, माघ–फागुनमा भित्र्याइन्छ।</li>
-          <li><b>दाल (मसुरो आदि)</b> — हिउँदमा लगाइने दलहन बाली; जरामा गाँठो (नोड्युल) ले माटोमा नाइट्रोजन थप्ने भएकाले बाली चक्रमा यसको विशेष महत्त्व छ।</li>
-        </ul>
-        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Lens_culinaris_sl13.jpg/500px-Lens_culinaris_sl13.jpg" alt="मसुरोको बोट" loading="lazy" style="max-width:100%;border-radius:10px;margin-top:12px"><p style="font-size:.82rem;color:var(--ink2);margin:4px 0 0">तस्बिर: Wikimedia Commons (CC BY-SA 4.0)</p>
-        <p style="font-size:.88rem;color:var(--ink2);margin:10px 0 0">स्रोत: कृषि विभाग (doa.gov.np) र राष्ट्रिय कृषि अनुसन्धान परिषद् (NARC) का प्रकाशित बाली पात्रो/प्रविधि सामग्रीमा आधारित सामान्य जानकारी — आफ्नो खेतको माटो र मौसमअनुसार नगरपालिका कृषि शाखा वा कृषि ज्ञान केन्द्र कञ्चनपुरका प्राविधिकसँग सल्लाह लिनुहोस्।</p>
-      </div>
-    </details>
-    <details class="folder" id="fldAgriIrrig">
-      <summary><span>💧 सिँचाइ — नदी, कुलो र लिफ्ट आयोजना</span><span class="n">स्याली · वनहरा · आमघाट</span></summary>
-      <div class="fbody">
-        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Sikta_Irrigation_Canal_during_construction_2013.jpg/500px-Sikta_Irrigation_Canal_during_construction_2013.jpg" alt="नेपालको एक सिँचाइ नहर निर्माण हुँदै" loading="lazy" style="max-width:100%;border-radius:10px;margin-top:12px"><p style="font-size:.82rem;color:var(--ink2);margin:4px 0 0">तस्बिर: Wikimedia Commons (CC BY-SA 4.0) — प्रतिनिधिमूलक तस्बिर (सिक्टा सिँचाइ आयोजना)</p>
-        <ul style="margin:0;padding-left:20px;font-size:.95rem;line-height:1.65">
-          <li><b>स्याली र वनहरा नदी</b> वडा १२ को सिँचाइका मुख्य स्रोत हुन् — कुलो र बाँधमार्फत खेतसम्म पानी पुर्‍याइन्छ।</li>
-          <li><b>आमघाट लिफ्ट सिँचाइ आयोजना:</b> करिब रु ७२ लाख लागतमा २०७२ बि.सं. मा करिब ६४ हेक्टर जमिनमा सिँचाइ पुर्‍याउने लक्ष्यसहित निर्माण भएको यो आयोजना लामो समयदेखि सञ्चालनमा आउन सकेको छैन; सञ्चालनमा ल्याउन किसानहरूले माग गरिरहेका छन्। पछिल्लो अवस्था वडा कार्यालयमा बुझ्नुहोस्।</li>
-          <li>बर्खामा नदी कटानले कुलो र खेत दुवै जोखिममा पर्छन् — कटान देखिएमा वडा कार्यालयमा तुरुन्त जानकारी गराउनुहोस्।</li>
-          <li>सिँचाइ सुविधा विस्तार, कुलो मर्मत र पानी वितरणसम्बन्धी कार्यक्रमहरू जलस्रोत तथा सिँचाइ विभाग र स्थानीय तहका वार्षिक योजनामार्फत आउँछन् — सूचना पाटी नियमित हेर्नुहोस्।</li>
-        </ul>
-        <p style="font-size:.88rem;color:var(--ink2);margin:10px 0 0">स्रोत: आमघाट आयोजनाको विवरण — यसै पोर्टलमा पहिले संकलित स्थानीय अभिलेख; सामान्य सिँचाइ जानकारी — जलस्रोत तथा सिँचाइ विभागका प्रकाशनहरू।</p>
-      </div>
-    </details>
-    <details class="folder" id="fldAgriLive">
-      <summary><span>🐐 पशुपालन</span><span class="n">गाई–भैँसी · बाख्रा · कुखुरा</span></summary>
-      <div class="fbody">
-        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Goats_Dulalthok.jpg/500px-Goats_Dulalthok.jpg" alt="नेपालमा बाख्रापालन" loading="lazy" style="max-width:100%;border-radius:10px;margin-top:12px"><p style="font-size:.82rem;color:var(--ink2);margin:4px 0 0">तस्बिर: Wikimedia Commons (CC BY-SA 3.0)</p>
-        <ul style="margin:0;padding-left:20px;font-size:.95rem;line-height:1.65">
-          <li><b>गाई–भैँसी</b> — दूध र गोबर मलका लागि अधिकांश घरधुरीले पाल्ने गर्छन्। खोप (खोरेट, चर्मरोग आदि) र कृत्रिम गर्भाधान सेवाका लागि नगरपालिका पशु विकास शाखा / पशु सेवा केन्द्र, झलारीमा सम्पर्क गर्नुहोस् (सम्पर्क तल)।</li>
-          <li><b>बाख्रापालन</b> — थोरै लगानीमा आम्दानी हुने भएकाले वडामा लोकप्रिय छ; जात सुधार र खोपबारे पशु प्राविधिकको सल्लाह लिनुहोस्।</li>
-          <li><b>कुखुरापालन</b> — अण्डा र मासुका लागि घरेलु तथा साना व्यावसायिक फर्महरू छन्; रानीखेत लगायतका खोप तालिका पशु सेवा केन्द्रबाट बुझ्नुहोस्।</li>
-          <li>पशु बिरामी परे वा असामान्य मृत्यु भएमा ढिला नगरी पशु प्राविधिकलाई खबर गर्नुहोस् — संक्रामक रोग फैलनबाट रोक्न यो नै पहिलो कदम हो।</li>
-        </ul>
-        <p style="font-size:.88rem;color:var(--ink2);margin:10px 0 0">स्रोत: पशु सेवा विभाग (dls.gov.np) का प्रकाशित किसान जानकारी सामग्रीमा आधारित सामान्य मार्गदर्शन।</p>
-      </div>
-    </details>
-    <details class="folder" id="fldAgriGuide">
-      <summary><span>🧭 किसान मार्गदर्शन</span><span class="n">मल/बीउ · बाली बिमा · किसान सूचीकरण · अनुदान</span></summary>
-      <div class="fbody">
-        <ul style="margin:0;padding-left:20px;font-size:.95rem;line-height:1.65">
-          <li><b>रसायनिक मल र बीउ:</b> अनुदानको रसायनिक मल सहकारी संस्थामार्फत वितरण हुन्छ — वडाको “मलको काटा वितरण” सूचना हेर्नुहोस्। उन्नत बीउका लागि वडा कार्यालयमा माग दर्ता गराउने सूचना पनि यही खण्डमा छ। मल हाल्दा माटो परीक्षणको सिफारिसअनुसार मात्रा मिलाउनुहोस्; बढी मलले माटो बिगार्छ र खर्च मात्र बढाउँछ।</li>
-          <li><b>बाली तथा पशुधन बिमा:</b> सरकारले कृषि तथा पशुधन बिमाको प्रिमियममा <b>८० प्रतिशतसम्म अनुदान</b> दिने व्यवस्था गरेको छ। बिमा गर्न नजिकको बिमा कम्पनी/अभिकर्ता वा कृषि शाखामा बुझ्नुहोस् — बाली लगाउनुअघि नै बिमा गराउँदा बाढी, खडेरी र रोगबाट हुने नोक्सानीको क्षतिपूर्ति दाबी गर्न सजिलो हुन्छ।</li>
-          <li><b>किसान सूचीकरण / परिचयपत्र:</b> कृषि तथा पशुपन्छी विकास मन्त्रालयको <b>किसान सूचीकरण प्रणाली</b> (farmer.moald.gov.np) मा दर्ता भएपछि वडा/नगरपालिकाको प्रमाणीकरणबाट किसान नम्बर पाइन्छ। सरकारी कृषि कार्यक्रम र अनुदानका लागि यो नम्बर मागिन थालिएको छ — दर्ता गर्न वडा कार्यालय वा नगरपालिका कृषि शाखामा सम्पर्क गर्नुहोस्।</li>
-          <li><b>अनुदान र कार्यक्रम:</b> प्रधानमन्त्री कृषि आधुनिकीकरण परियोजना (PMAMP), कृषि ज्ञान केन्द्र कञ्चनपुर र नगरपालिकाका वार्षिक कार्यक्रममार्फत बीउ, यन्त्र, तालिम र प्रविधिमा सहयोग आउँछ। कुन कार्यक्रम कहिले खुल्छ भन्ने सूचना पाटी र कृषि शाखाबाट थाहा पाइन्छ — अनुदानका लागि “पैसा पहिले बुझाउनुपर्छ” भन्ने अनधिकृत व्यक्तिबाट सावधान रहनुहोस्।</li>
-        </ul>
-        <p style="font-size:.88rem;color:var(--ink2);margin:10px 0 0">स्रोत: कृषि तथा पशुपन्छी विकास मन्त्रालय — किसान सूचीकरण प्रणाली (farmer.moald.gov.np); नेपाल सरकारको बजेट वक्तव्यमा उल्लिखित बिमा प्रिमियम अनुदान व्यवस्था; कृषि विभाग (doa.gov.np)। कार्यक्रमअनुसार सर्त फरक पर्न सक्छ — अन्तिम पुष्टि सम्बन्धित कार्यालयबाटै लिनुहोस्।</p>
-      </div>
-    </details>
     <div class="card" style="margin-top:14px">
       <h3 style="margin-top:0"><span aria-hidden="true">📢</span> किसानका लागि वडाका सूचनाहरू</h3>
       <p style="font-size:.95rem;margin:0 0 8px">यी सूचनाहरू वडा कार्यालयले प्रकाशित गरेका हुन् — पूरा विवरण <a href="#suchana"><b>सूचना पाटी</b></a> खण्डमा छ:</p>
@@ -1182,169 +1102,6 @@ try{var __th=localStorage.getItem('ward12Theme');if(__th){document.documentEleme
         <p style="font-size:.9rem;color:var(--ink2);margin:8px 0 0">गर्भवती जाँच, सुत्केरी सेवा र बाल स्वास्थ्यबारे पहिले आफ्नो टोलकी महिला स्वास्थ्य स्वयंसेविका (FCHV) सँग सल्लाह लिनुहोस् — उहाँहरूले नै सही संस्था र समय बताइदिनुहुन्छ।</p>
       </div>
     </div>
-    <p class="sub" style="margin-top:18px">जीवनका हरेक चरणका लागि आधिकारिक स्रोतमा आधारित स्वास्थ्य जानकारी — तलका फोल्डरहरू खोल्नुहोस्। हरेक फोल्डरको अन्त्यमा त्यसको स्रोत दिइएको छ।</p>
-
-    <details class="folder" id="fldHealthPreg">
-      <summary><span>🤰 गर्भावस्था र नवजात शिशु</span><span class="n">गर्भजाँच, Td खोप, सुरक्षित सुत्केरी, नवजात हेरचाह</span></summary>
-      <div class="fbody">
-        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Health_worker_pregnant_woman_in_IDP.jpg/500px-Health_worker_pregnant_woman_in_IDP.jpg" alt="स्वास्थ्यकर्मीबाट गर्भवती महिलाको जाँच" loading="lazy" style="max-width:100%;border-radius:10px;margin-top:12px">
-        <p style="font-size:.82rem;color:var(--ink2);margin:4px 0 0">तस्बिर: Wikimedia Commons (CC BY-SA 4.0)</p>
-        <ul style="margin:12px 0 0;padding-left:20px;font-size:.95rem;line-height:1.65">
-          <li><b>नियमित गर्भजाँच:</b> गर्भ रहेको थाहा पाउनासाथ नजिकको स्वास्थ्य संस्थामा गएर गर्भजाँच सुरु गर्नुहोस् र संस्थाले बोलाएको हरेक पटक जानुहोस्। विश्व स्वास्थ्य संगठन (WHO) ले गर्भावस्थाभरि कम्तीमा <b>८ पटक</b> स्वास्थ्य सम्पर्क (जाँच) सिफारिस गर्छ।</li>
-          <li><b>Td खोप:</b> गर्भवती आमाले राष्ट्रिय खोप तालिकाअनुसार Td खोप लगाउनुपर्छ — पहिलो गर्भावस्थामा १ महिनाको अन्तरमा २ मात्रा, त्यसपछिका गर्भावस्थामा १ मात्रा। यसले आमा र नवजात शिशुलाई धनुष्टंकार (टिटानस) र डिप्थेरियाबाट जोगाउँछ।</li>
-          <li><b>आइरन चक्की र पोषण:</b> स्वास्थ्य संस्थाबाट निःशुल्क पाइने आइरन/फोलिक एसिड चक्की नियमित रूपमा खानुहोस्; हरियो सागसब्जी, दाल, गेडागुडी, अण्डा र दूधजस्ता पोषिला खाना खानुहोस्।</li>
-          <li><b>सुरक्षित सुत्केरी:</b> सुत्केरी स्वास्थ्य संस्थामै गराउनुहोस् — नजिकको <b>पिपलाडी स्वास्थ्य चौकी (वडा नं. ४) मा प्रसूति केन्द्र</b> छ। सुत्केरी हुने सम्भावित मिति र बाटो/यातायातको योजना पहिल्यै बनाइराख्नुहोस्।</li>
-          <li><b>खतराका संकेत:</b> धेरै रगत बग्ने, टाउको धेरै दुख्ने/आँखा धमिलो हुने, हातखुट्टा/मुख सुन्निने, पेट धेरै दुख्ने वा बच्चा नचल्ने भए तुरुन्त स्वास्थ्य संस्था जानुहोस् वा एम्बुलेन्स <a href="tel:102"><b>102</b></a> मा फोन गर्नुहोस्।</li>
-          <li><b>नवजात शिशु:</b> जन्मनासाथ शिशुलाई न्यानो राख्नुहोस्, पहिलो घण्टाभित्रै स्तनपान सुरु गर्नुहोस्, र जन्ममा <b>BCG खोप</b> लगाउनुहोस् (तलको बालबालिका फोल्डरमा पूरा खोप तालिका छ)।</li>
-        </ul>
-        <p style="font-size:.88rem;color:var(--ink2);margin:10px 0 0">स्रोत: परिवार कल्याण महाशाखा (FWD), स्वास्थ्य सेवा विभाग — राष्ट्रिय खोप तालिका तथा सुरक्षित मातृत्व कार्यक्रम; विश्व स्वास्थ्य संगठन (WHO) — गर्भजाँच सिफारिस।</p>
-      </div>
-    </details>
-
-    <details class="folder" id="fldHealthChild">
-      <summary><span>💉 बालबालिका — पूरा राष्ट्रिय खोप तालिका</span><span class="n">जन्मदेखि १० वर्षसम्म · सबै खोप निःशुल्क</span></summary>
-      <div class="fbody">
-        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Vaccinations_at_the_District_Public_Health_Office%2C_Immunization_Clinic%2C_Pokhara%2C_Nepal._%2810680998474%29.jpg/500px-Vaccinations_at_the_District_Public_Health_Office%2C_Immunization_Clinic%2C_Pokhara%2C_Nepal._%2810680998474%29.jpg" alt="पोखराको खोप केन्द्रमा बालबालिकालाई खोप लगाइँदै" loading="lazy" style="max-width:100%;border-radius:10px;margin-top:12px">
-        <p style="font-size:.82rem;color:var(--ink2);margin:4px 0 0">तस्बिर: जिल्ला जनस्वास्थ्य कार्यालयको खोप केन्द्र, पोखरा — Wikimedia Commons (CC BY 2.0)</p>
-        <p style="font-size:.95rem;margin:12px 0 0">नेपाल सरकारको <b>राष्ट्रिय खोप कार्यक्रम</b> अन्तर्गत तलका सबै खोप सरकारी स्वास्थ्य संस्थामा <b>निःशुल्क</b> पाइन्छन्। बच्चा पूर्ण खोपयुक्त हुन जन्ममा, ६, १० र १४ हप्तामा, तथा ९, १२ र १५ महिनामा गरी कम्तीमा ७ पटक खोप केन्द्र जानुपर्छ।</p>
-        <table class="price-table" style="margin-top:12px">
-          <thead><tr><th>खोप</th><th>कहिले दिने</th><th>मात्रा</th><th>कसरी दिने</th><th>कुन रोगबाट जोगाउँछ</th></tr></thead>
-          <tbody>
-            <tr><td><b>BCG</b></td><td>जन्ममा</td><td>१ मात्रा (०.०५ मि.लि.)</td><td>छालाभित्र (बायाँ पाखुरा)</td><td>क्षयरोग (टिबी)</td></tr>
-            <tr><td><b>पेन्टाभ्यालेन्ट</b> (DPT–HepB–Hib)</td><td>६, १० र १४ हप्ता</td><td>३ मात्रा (०.५ मि.लि.)</td><td>मांसपेशीमा (तिघ्रा)</td><td>डिप्थेरिया, लहरे खोकी, धनुष्टंकार, हेपाटाइटिस बी, हिब (निमोनिया/मेनिन्जाइटिस)</td></tr>
-            <tr><td><b>OPV</b> (पोलियो थोपा)</td><td>६, १० र १४ हप्ता</td><td>३ मात्रा (२ थोपा)</td><td>मुखबाट</td><td>पोलियो</td></tr>
-            <tr><td><b>रोटाभाइरस</b></td><td>६ र १० हप्ता</td><td>२ मात्रा</td><td>मुखबाट</td><td>रोटाभाइरसले हुने झाडापखाला</td></tr>
-            <tr><td><b>PCV</b> (न्युमोकोकल)</td><td>६, १० हप्ता र ९ महिना</td><td>३ मात्रा (०.५ मि.लि.)</td><td>मांसपेशीमा</td><td>न्युमोकोकल रोग (निमोनिया, मेनिन्जाइटिस, कानको संक्रमण)</td></tr>
-            <tr><td><b>fIPV</b> (पोलियो सुई, आंशिक मात्रा)</td><td>१४ हप्ता र ९ महिना</td><td>२ मात्रा (०.१ मि.लि.)</td><td>छालाभित्र</td><td>पोलियो</td></tr>
-            <tr><td><b>MR</b> (दादुरा–रुबेला)</td><td>९ र १५ महिना</td><td>२ मात्रा (०.५ मि.लि.)</td><td>छालामुनि</td><td>दादुरा र रुबेला</td></tr>
-            <tr><td><b>JE</b> (जापानी इन्सेफलाइटिस)</td><td>१२ महिना</td><td>१ मात्रा (०.५ मि.लि.)</td><td>छालामुनि</td><td>जापानी इन्सेफलाइटिस</td></tr>
-            <tr><td><b>TCV</b> (टाइफाइड)</td><td>१५ महिना</td><td>१ मात्रा (०.५ मि.लि.)</td><td>मांसपेशीमा</td><td>टाइफाइड ज्वरो</td></tr>
-            <tr><td><b>HPV</b> (छात्राहरूका लागि मात्र)</td><td>कक्षा ६ / १० वर्षको उमेर</td><td>१ मात्रा (०.५ मि.लि.)</td><td>मांसपेशीमा (पाखुरा)</td><td>पाठेघरको मुखको क्यान्सर</td></tr>
-          </tbody>
-        </table>
-        <ul style="margin:12px 0 0;padding-left:20px;font-size:.95rem;line-height:1.65">
-          <li><b>भिटामिन ए:</b> ६ महिनादेखि ५ वर्षसम्मका सबै बालबालिकालाई राष्ट्रिय भिटामिन ए कार्यक्रमअन्तर्गत वर्षमा २ पटक भिटामिन ए क्याप्सुल खुवाइन्छ — अभियानको मिति आफ्नो टोलकी महिला स्वास्थ्य स्वयंसेविकासँग सोध्नुहोस्।</li>
-          <li><b>छुटेको खोप:</b> कुनै मात्रा छुटेको भए ढिलो भए पनि नजिकको स्वास्थ्य संस्थामा गएर बाँकी मात्रा पूरा गर्न सकिन्छ — खोप कार्ड सधैं साथमा लैजानुहोस् र सुरक्षित राख्नुहोस्।</li>
-          <li><b>खोपपछि:</b> हल्का ज्वरो वा सुई लगाएको ठाउँमा दुखाइ सामान्य हो; धेरै ज्वरो, सुन्निने वा असामान्य लक्षण देखिए तुरुन्त स्वास्थ्य संस्था जानुहोस्।</li>
-        </ul>
-        <p style="margin:12px 0 0"><a href="https://www.youtube.com/watch?v=Bcbyf-Tg2uk" target="_blank" rel="noopener">▶ भिडियो: राष्ट्रिय खोप तालिका बुझाउने भिडियो (Pharma Info Nepal, YouTube) ↗</a></p>
-        <p style="font-size:.88rem;color:var(--ink2);margin:10px 0 0">स्रोत: राष्ट्रिय खोप कार्यक्रम, परिवार कल्याण महाशाखा (FWD), स्वास्थ्य सेवा विभाग, स्वास्थ्य तथा जनसंख्या मन्त्रालय, नेपाल सरकार — राष्ट्रिय खोप तालिका (HPV खोप २०८१/८२ देखि नियमित कार्यक्रममा समावेश)।</p>
-      </div>
-    </details>
-
-    <details class="folder" id="fldHealthMother">
-      <summary><span>👩‍🍼 आमा स्वास्थ्य</span><span class="n">स्तनपान, सुत्केरीपछिको हेरचाह, परिवार नियोजन</span></summary>
-      <div class="fbody">
-        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Mother_breastfeeding_child.jpg/500px-Mother_breastfeeding_child.jpg" alt="बच्चालाई स्तनपान गराउँदै आमा" loading="lazy" style="max-width:100%;border-radius:10px;margin-top:12px">
-        <p style="font-size:.82rem;color:var(--ink2);margin:4px 0 0">तस्बिर: Wikimedia Commons (CC BY 4.0)</p>
-        <ul style="margin:12px 0 0;padding-left:20px;font-size:.95rem;line-height:1.65">
-          <li><b>स्तनपान:</b> शिशुलाई पहिलो <b>६ महिनासम्म आमाको दूध मात्र</b> खुवाउनुहोस् — पानीसमेत अरू केही चाहिँदैन। ६ महिनापछि थप (पूरक) खानासँगै <b>२ वर्ष वा त्योभन्दा बढीसम्म</b> स्तनपान जारी राख्नुहोस्। आमाको पहिलो बाक्लो पहेँलो दूध (कोलोस्ट्रम) शिशुको पहिलो “खोप” जस्तै हो — नफाल्नुहोस्।</li>
-          <li><b>सुत्केरीपछिको जाँच:</b> सुत्केरी भएपछि स्वास्थ्य संस्थाले बोलाएको समयमा आमा र शिशु दुवैको जाँच गराउनुहोस्; धेरै रगत बग्ने, ज्वरो आउने वा पेट दुख्ने भए तुरुन्त संस्था जानुहोस्।</li>
-          <li><b>आमाको पोषण र आराम:</b> सुत्केरी आमालाई थप एक छाक पोषिलो खाना र पर्याप्त आराम चाहिन्छ; आइरन चक्की संस्थाले दिएअनुसार खानुहोस्।</li>
-          <li><b>परिवार नियोजन:</b> बच्चाबीचको अन्तर र परिवार नियोजनका अस्थायी तथा स्थायी विधिहरूबारे नजिकको स्वास्थ्य संस्था र महिला स्वास्थ्य स्वयंसेविकासँग निःशुल्क परामर्श पाइन्छ — आफूलाई मिल्ने विधि छान्नुहोस्।</li>
-        </ul>
-        <p style="font-size:.88rem;color:var(--ink2);margin:10px 0 0">स्रोत: परिवार कल्याण महाशाखा (FWD) — सुरक्षित मातृत्व तथा नवजात कार्यक्रम; विश्व स्वास्थ्य संगठन (WHO) — स्तनपान सिफारिस।</p>
-      </div>
-    </details>
-
-    <details class="folder" id="fldHealthTeen">
-      <summary><span>🎒 विद्यार्थी / किशोरकिशोरी</span><span class="n">HPV खोप, विद्यालय स्वास्थ्य, स्वस्थ बानी</span></summary>
-      <div class="fbody">
-        <ul style="margin:12px 0 0;padding-left:20px;font-size:.95rem;line-height:1.65">
-          <li><b>HPV खोप:</b> कक्षा ६ मा पढ्ने छात्राहरू (र विद्यालय नजाने १० वर्षका किशोरीहरू) लाई पाठेघरको मुखको क्यान्सरबाट जोगाउने HPV खोप राष्ट्रिय खोप कार्यक्रमअन्तर्गत निःशुल्क दिइन्छ — विद्यालयमार्फत हुने खोप कार्यक्रममा छुट्नु हुँदैन।</li>
-          <li><b>आँखा र दाँत:</b> पढाइमा गाह्रो हुने, टाउको दुख्ने वा आँखा चिलाउने भए आँखा जाँच गराउनुहोस्; दिनमा दुई पटक दाँत माझ्ने बानी बसाल्नुहोस्।</li>
-          <li><b>स्वस्थ बानी:</b> धूम्रपान, सुर्ती र मदिराबाट टाढा रहनुहोस्; नियमित खेलकुद/व्यायाम र पर्याप्त निद्रा (किशोरलाई करिब ८–१० घण्टा) स्वास्थ्यका लागि आवश्यक छ।</li>
-          <li><b>मनको कुरा:</b> तनाव, डर वा उदासी लामो समय रहिरहे विश्वस्त व्यक्ति, शिक्षक वा स्वास्थ्यकर्मीसँग कुरा गर्नुहोस् — तलको <b>मानसिक स्वास्थ्य</b> फोल्डरमा मद्दतको नम्बर छ।</li>
-        </ul>
-        <p style="font-size:.88rem;color:var(--ink2);margin:10px 0 0">स्रोत: परिवार कल्याण महाशाखा (FWD) — राष्ट्रिय खोप कार्यक्रम (HPV); राष्ट्रिय स्वास्थ्य शिक्षा, सूचना तथा सञ्चार केन्द्र (NHEICC) — किशोरकिशोरी स्वास्थ्य सामग्री।</p>
-      </div>
-    </details>
-
-    <details class="folder" id="fldHealthAdult">
-      <summary><span>🧑 वयस्क स्वास्थ्य</span><span class="n">रक्तचाप, मधुमेह, स्वस्थ जीवनशैली</span></summary>
-      <div class="fbody">
-        <ul style="margin:12px 0 0;padding-left:20px;font-size:.95rem;line-height:1.65">
-          <li><b>नियमित जाँच:</b> उच्च रक्तचाप र मधुमेहजस्ता नसर्ने रोगहरू सुरुमा लक्षण नदेखिन सक्छन् — वयस्कले नियमित रूपमा नजिकको स्वास्थ्य संस्थामा रक्तचाप र चिनी (मधुमेह) जाँच गराउनुहोस्।</li>
-          <li><b>नुन कम:</b> WHO का अनुसार वयस्कले दिनमा <b>५ ग्रामभन्दा कम</b> नुन खानुपर्छ — यसले रक्तचाप नियन्त्रणमा मद्दत गर्छ। खानामा सधैं <b>आयोडिनयुक्त नुन</b> (दुई बालबालिका छाप भएको) प्रयोग गर्नुहोस्।</li>
-          <li><b>शारीरिक गतिविधि:</b> WHO ले वयस्कका लागि हप्तामा कम्तीमा <b>१५० मिनेट</b> मध्यम खालको शारीरिक गतिविधि (छिटो हिँडाइ, खेतबारीको काम, साइकल) सिफारिस गर्छ।</li>
-          <li><b>धूम्रपान/मदिरा:</b> चुरोट, बिँडी, सुर्ती र मदिराले मुटु, फोक्सो र कलेजोका गम्भीर रोग निम्त्याउँछ — छाड्ने निर्णय नै सबैभन्दा ठूलो उपचार हो; सहयोगका लागि स्वास्थ्यकर्मीसँग सल्लाह लिनुहोस्।</li>
-          <li><b>औषधि:</b> डाक्टर/स्वास्थ्यकर्मीको सल्लाहबिना एन्टिबायोटिक वा अरू औषधि आफैं किनेर नखानुहोस्; तोकिएको औषधि पूरा मात्रा र अवधिसम्म खानुहोस्।</li>
-        </ul>
-        <p style="font-size:.88rem;color:var(--ink2);margin:10px 0 0">स्रोत: विश्व स्वास्थ्य संगठन (WHO) — स्वस्थ आहार तथा शारीरिक गतिविधि मार्गदर्शन; NHEICC — नसर्ने रोगसम्बन्धी सचेतना सामग्री।</p>
-      </div>
-    </details>
-
-    <details class="folder" id="fldHealthElder">
-      <summary><span>👴 वृद्धावस्था</span><span class="n">ज्येष्ठ नागरिकको स्वस्थ र सक्रिय जीवन</span></summary>
-      <div class="fbody">
-        <ul style="margin:12px 0 0;padding-left:20px;font-size:.95rem;line-height:1.65">
-          <li><b>नियमित जाँच:</b> रक्तचाप, मधुमेह, आँखा (मोतियाबिन्दु) र कानको जाँच नियमित गराउनुहोस् — धेरैजसो समस्या समयमै थाहा पाए उपचार सजिलो हुन्छ।</li>
-          <li><b>सक्रिय जीवन:</b> उमेरअनुसारको हिँडडुल, हल्का व्यायाम र घरायसी काममा सहभागिताले शरीर र मन दुवै स्वस्थ राख्छ।</li>
-          <li><b>लड्नबाट बच्ने:</b> घरमा चिप्लो भुइँ, अँध्यारो बाटो र फैलिएका सामानले लड्ने जोखिम बढाउँछ — बत्ती र समाउने ठाउँको व्यवस्था गर्नुहोस्; हिँड्न गाह्रो भए लट्ठी/सहारा प्रयोग गर्नुहोस्।</li>
-          <li><b>औषधि व्यवस्थापन:</b> धेरै औषधि खानेले औषधिको सूची बनाइराख्नुहोस् र जाँचमा जाँदा साथै लैजानुहोस्; अरूको औषधि नखानुहोस्।</li>
-          <li><b>साथ र सम्मान:</b> परिवार र समुदायसँगको नियमित भेटघाट र कुराकानीले एक्लोपन र उदासी घटाउँछ।</li>
-        </ul>
-        <p style="font-size:.88rem;color:var(--ink2);margin:10px 0 0">स्रोत: विश्व स्वास्थ्य संगठन (WHO) — स्वस्थ वृद्धावस्था (Healthy Ageing) मार्गदर्शन।</p>
-      </div>
-    </details>
-
-    <details class="folder" id="fldHealthFood">
-      <summary><span>🥗 पोषण / खाना</span><span class="n">सन्तुलित खाना, बाल पोषण, आयोडिन नुन</span></summary>
-      <div class="fbody">
-        <ul style="margin:12px 0 0;padding-left:20px;font-size:.95rem;line-height:1.65">
-          <li><b>विविध खाना:</b> हरेक छाकमा अन्न, दाल/गेडागुडी, हरियो सागसब्जी र सम्भव भए दूध, दही, अण्डा वा मासु मिलाएर खानुहोस् — थाली जति रंगीन, पोषण त्यति राम्रो।</li>
-          <li><b>बाल पोषण:</b> ६ महिना पुगेपछि स्तनपानसँगै नरम पूरक खाना (सर्वोत्तम पिठो, लिटो, दालको झोल, केरा आदि) सुरु गर्नुहोस् र बिस्तारै मात्रा र विविधता बढाउनुहोस्। बच्चाको तौल/वृद्धि नियमित रूपमा स्वास्थ्य संस्थामा नाप्नुहोस् (वृद्धि अनुगमन)।</li>
-          <li><b>आयोडिन नुन:</b> सधैं दुई बालबालिका छाप भएको आयोडिनयुक्त नुन प्रयोग गर्नुहोस् र नुनलाई बिर्को लागेको भाँडामा, चुल्होबाट टाढा राख्नुहोस् — आयोडिनले बालबालिकाको मस्तिष्क विकासमा मद्दत गर्छ।</li>
-          <li><b>चिनी/चिल्लो कम:</b> गुलियो पेय, प्याकेटका खाजा र धेरै चिल्लो खानेकुरा कम गर्नुहोस् — यसले मोटोपन, मधुमेह र मुटुरोगको जोखिम घटाउँछ।</li>
-          <li><b>खाना सुरक्षा:</b> खाना राम्ररी पकाउनुहोस्, बासी/खुला राखिएको खाना नखानुहोस्, र तरकारी/फलफूल सफा पानीले धोएर खानुहोस्।</li>
-        </ul>
-        <p style="font-size:.88rem;color:var(--ink2);margin:10px 0 0">स्रोत: परिवार कल्याण महाशाखा (FWD) — पोषण कार्यक्रम; विश्व स्वास्थ्य संगठन (WHO) — स्वस्थ आहार तथ्यपत्र; NHEICC — पोषण सचेतना सामग्री।</p>
-      </div>
-    </details>
-
-    <details class="folder" id="fldHealthWash">
-      <summary><span>🧼 सरसफाइ र सफा पानी</span><span class="n">हात धुने, सुरक्षित पानी, चर्पी</span></summary>
-      <div class="fbody">
-        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Washing_hands_with_soap_%281%29.jpg/500px-Washing_hands_with_soap_%281%29.jpg" alt="साबुन पानीले हात धोइरहेको" loading="lazy" style="max-width:100%;border-radius:10px;margin-top:12px">
-        <p style="font-size:.82rem;color:var(--ink2);margin:4px 0 0">तस्बिर: Wikimedia Commons (CC BY-SA 4.0)</p>
-        <ul style="margin:12px 0 0;padding-left:20px;font-size:.95rem;line-height:1.65">
-          <li><b>हात धुने:</b> खाना खानुअघि र खुवाउनुअघि, चर्पी गएपछि, बच्चाको दिसा सफा गरेपछि र बाहिरबाट आएपछि <b>साबुन पानीले कम्तीमा २० सेकेन्ड</b> हात धुनुहोस् — झाडापखाला र निमोनियाबाट बच्ने सबैभन्दा सजिलो उपाय यही हो।</li>
-          <li><b>सफा पानी:</b> पिउने पानी उमालेर, फिल्टर गरेर वा शुद्धीकरण गरेर मात्र पिउनुहोस्; पानी सफा बिर्को भएको भाँडामा राख्नुहोस् र डाडु/गिलासले निकाल्नुहोस्, हात डुबाएर होइन।</li>
-          <li><b>चर्पी प्रयोग:</b> सधैं चर्पी नै प्रयोग गर्नुहोस् र बच्चाको दिसा पनि चर्पीमै फाल्नुहोस्; चर्पी नियमित सफा राख्नुहोस्।</li>
-          <li><b>झाडापखाला भए:</b> जीवनजल (ORS) घोल बनाएर खुवाउनुहोस् र स्वास्थ्य संस्थामा जानुहोस् — विशेषगरी बालबालिका र वृद्धमा पानीको कमी (निर्जलीकरण) खतरनाक हुन्छ।</li>
-        </ul>
-        <p style="margin:12px 0 0"><a href="https://www.youtube.com/watch?v=8WkfQHaJXPw" target="_blank" rel="noopener">▶ भिडियो: हात धुने तरिका (NHEICC — राष्ट्रिय स्वास्थ्य शिक्षा, सूचना तथा सञ्चार केन्द्र, YouTube) ↗</a></p>
-        <p style="font-size:.88rem;color:var(--ink2);margin:10px 0 0">स्रोत: राष्ट्रिय स्वास्थ्य शिक्षा, सूचना तथा सञ्चार केन्द्र (NHEICC); विश्व स्वास्थ्य संगठन (WHO) — हात सरसफाइ मार्गदर्शन।</p>
-      </div>
-    </details>
-
-    <details class="folder" id="fldHealthMind">
-      <summary><span>🧠 मानसिक स्वास्थ्य</span><span class="n">तनाव, उदासी र मद्दत कहाँ पाइन्छ</span></summary>
-      <div class="fbody">
-        <ul style="margin:12px 0 0;padding-left:20px;font-size:.95rem;line-height:1.65">
-          <li><b>मानसिक स्वास्थ्य पनि स्वास्थ्य हो:</b> लामो समयसम्म उदासी, चिन्ता, निद्रा नलाग्ने वा रुचि हराउने हुनु रोगको लक्षण हुन सक्छ — यो कमजोरी होइन, र यसको उपचार/परामर्श उपलब्ध छ।</li>
-          <li><b>आफ्नो हेरचाह:</b> नियमित निद्रा, शारीरिक गतिविधि, विश्वस्त व्यक्तिसँग कुराकानी र मदिरा/लागूपदार्थबाट टाढा रहनुले मन स्वस्थ राख्न मद्दत गर्छ।</li>
-          <li><b>मद्दत खोज्नुहोस्:</b> नजिकको स्वास्थ्य संस्थामा मानसिक स्वास्थ्यबारे पनि परामर्श पाइन्छ — कुरा गर्न नहिचकिचाउनुहोस्।</li>
-          <li><b>📞 राष्ट्रिय आत्महत्या रोकथाम हेल्पलाइन: <a href="tel:1166">1166</a></b> — आफूलाई वा आफ्ना नजिककालाई आत्महत्याको सोच आइरहेको छ भने तुरुन्त फोन गर्नुहोस्। यो सेवा मानसिक अस्पताल, लगनखेलबाट स्वास्थ्य तथा जनसंख्या मन्त्रालय र WHO को सहयोगमा सञ्चालित छ; नेपाल टेलिकमबाट कल निःशुल्क छ।</li>
-        </ul>
-        <p style="font-size:.88rem;color:var(--ink2);margin:10px 0 0">स्रोत: विश्व स्वास्थ्य संगठन (WHO) नेपाल — राष्ट्रिय आत्महत्या रोकथाम हेल्पलाइन ११६६; स्वास्थ्य तथा जनसंख्या मन्त्रालय — राष्ट्रिय मानसिक स्वास्थ्य रणनीति।</p>
-      </div>
-    </details>
-
-    <details class="folder" id="fldHealthPalliative">
-      <summary><span>🕊️ जीवनको अन्तिम चरणको हेरचाह</span><span class="n">दुखाइ व्यवस्थापन, सान्त्वना र सम्मानजनक हेरचाह</span></summary>
-      <div class="fbody">
-        <ul style="margin:12px 0 0;padding-left:20px;font-size:.95rem;line-height:1.65">
-          <li><b>उपशामक हेरचाह (Palliative care):</b> निको नहुने गम्भीर रोगमा पनि दुखाइ र अन्य कष्ट घटाएर जीवनको गुणस्तर राम्रो बनाउन सकिन्छ — यो हेरचाह बिरामीसँगै परिवारका लागि पनि हो।</li>
-          <li><b>दुखाइ व्यवस्थापन:</b> दुखाइ सहनु पर्दैन — स्वास्थ्य संस्थामा गएर दुखाइ कम गर्ने औषधि र उपायबारे स्वास्थ्यकर्मीसँग सल्लाह लिनुहोस्; औषधि तोकिएको मात्रा र समयमा दिनुहोस्।</li>
-          <li><b>घरको हेरचाह:</b> बिरामीलाई सफा र आरामदायी वातावरण, मुखको सरसफाइ, सजिलो हुने आसन परिवर्तन, र खान सक्ने अवस्थामा थोरै-थोरै पोषिलो खाना/पानी दिनुहोस्।</li>
-          <li><b>साथ र सम्मान:</b> बिरामीको कुरा सुन्नु, साथमा बस्नु र उहाँको इच्छाको सम्मान गर्नु नै ठूलो हेरचाह हो। परिवारका सदस्यले पनि आफ्नो थकान/दुःखबारे अरूसँग कुरा गर्नुहोस् र पालो मिलाएर हेरचाह गर्नुहोस्।</li>
-          <li><b>कहिले संस्था जाने:</b> दुखाइ नियन्त्रण नभए, सास फेर्न गाह्रो भए, धेरै रगत बगे वा बिरामी बेहोस भए तुरुन्त स्वास्थ्य संस्था लैजानुहोस् वा एम्बुलेन्स <a href="tel:102"><b>102</b></a> मा फोन गर्नुहोस्।</li>
-        </ul>
-        <p style="font-size:.88rem;color:var(--ink2);margin:10px 0 0">स्रोत: विश्व स्वास्थ्य संगठन (WHO) — उपशामक हेरचाह (Palliative Care) तथ्यपत्र।</p>
-      </div>
-    </details>
-
     <div class="card" style="margin-top:14px">
       <h3 style="margin-top:0"><span aria-hidden="true">📞</span> स्वास्थ्य शाखा — सम्पर्क (नगरपालिका)</h3>
       <div class="contact-mini">
@@ -1357,11 +1114,8 @@ try{var __th=localStorage.getItem('ward12Theme');if(__th){document.documentEleme
   <!-- ============ खाद्य तथा तरकारी मूल्य ============ -->
   <section class="block" id="prices">
     <h2><span aria-hidden="true">🥬</span> खाद्य तथा तरकारी मूल्य</h2>
-    <p class="sub">तरकारी तथा फलफूलको थोक मूल्यको सन्दर्भका लागि — तलको फोल्डर खोलेर मूल्य सूची हेर्नुहोस्।</p>
-    <details class="folder" id="fldPrices">
-      <summary><span>🥬 कालिमती तरकारी तथा फलफूल मूल्य सूची</span><span class="n">२५ सामग्री · सन्दर्भ मूल्य — कालिमती बजार, मङ्सिर २०, २०८३</span></summary>
-      <div class="fbody">
-    <table class="price-table" style="margin-top:14px">
+    <p class="sub"><b>सन्दर्भ मूल्य — कालिमती बजार, मङ्सिर २०, २०८३</b> — तरकारी तथा फलफूलको थोक मूल्यको सन्दर्भका लागि।</p>
+    <table class="price-table">
       <thead><tr><th>सामग्री</th><th>एकाइ</th><th class="n">न्यूनतम</th><th class="n">अधिकतम</th><th class="n">औसत</th></tr></thead>
       <tbody>
           <tr><td>गोलभेडा ठूलो (नेपाली)</td><td>के.जी.</td><td class="n">रू ६०</td><td class="n">रू ७०</td><td class="n">रू ६५</td></tr>
@@ -1394,14 +1148,12 @@ try{var __th=localStorage.getItem('ward12Theme');if(__th){document.documentEleme
     </table>
     <p style="font-size:.9rem;color:var(--ink2);margin:10px 0 0">यी काठमाडौं कालिमती बजारका थोक (होलसेल) सन्दर्भ मूल्य हुन्; कालागौडी/स्थानीय बजारको खुद्रा मूल्य फरक पर्न सक्छ।</p>
     <p style="font-size:.9rem;margin:6px 0 0">स्रोत: <a href="https://kalimatimarket.gov.np/price" target="_blank" rel="noopener">कालीमाटी फलफूल तथा तरकारी बजार विकास समिति — दैनिक थोक मूल्य ↗</a> (2026-12-06)।</p>
-      </div>
-    </details>
   </section>
 
   <!-- ============ अध्ययन कक्षा ============ -->
   <section class="block" id="study">
-    <h2><span aria-hidden="true">📚</span> अध्ययन कक्षा — नर्सरीदेखि स्नातकोत्तरसम्म</h2>
-    <p class="sub">नर्सरीदेखि स्नातकोत्तर (Master) सम्म — हरेक तहका विद्यार्थीका लागि छानिएका शैक्षिक भिडियोहरू तहअनुसारका फोल्डरमा राखिएका छन्। भिडियोमा थिच्नुहोस्, यहीँ पेजमै चल्छ। सबै भिडियोका लिङ्कहरू जाँच (verify) गरेर मात्र राखिएका छन्।</p>
+    <h2><span aria-hidden="true">📚</span> कक्षा ५, ८ र १० — अध्ययन कक्षा</h2>
+    <p class="sub">SEE (कक्षा १०), BLE (कक्षा ८) र कक्षा ५ का विद्यार्थीका लागि छानिएका शैक्षिक भिडियोहरू — विषयअनुसार फोल्डरमा राखिएका छन्। भिडियोमा थिच्नुहोस्, यहीँ पेजमै चल्छ।</p>
     <div class="sg-video" id="studyVideo"><span>तलको सूचीबाट एउटा अध्ययन भिडियो छान्नुहोस् ▶</span></div>
     <div id="studyFolders" style="margin-top:14px"></div>
     <p class="sg-note">भिडियोहरू YouTube का शैक्षिक च्यानलहरूका सार्वजनिक भिडियो हुन्। अध्ययन भिडियो बज्दा बजिरहेको भजन वा अरू भिडियो आफैं रोकिन्छ, र यो रोकिँदा त्यो फेरि बज्छ — पेजको मिडिया नियम सबैमा एउटै छ।</p>
@@ -1409,7 +1161,7 @@ try{var __th=localStorage.getItem('ward12Theme');if(__th){document.documentEleme
 
   <!-- ============ खेलकुद सामग्रीहरू ============ -->
   <section class="block" id="sports">
-    <h2><span aria-hidden="true">🏏</span> खेलकुद</h2>
+    <h2><span aria-hidden="true">🏏</span> खेलकुद सामग्रीहरू</h2>
     <p class="sub">वडा कार्यालयसँग उपलब्ध खेलकुद सामग्रीहरूको सूची — कुन सामग्री, कति थान र कसरी लिने भन्ने विवरण यहीँ आउनेछ।</p>
     <details class="folder" id="fldSports">
       <summary><span>🏏 खेल सामग्री सूची</span><span class="n">पुष्टि हुन बाँकी</span></summary>
@@ -1418,73 +1170,6 @@ try{var __th=localStorage.getItem('ward12Theme');if(__th){document.documentEleme
         <p style="font-size:.9rem;color:var(--ink2);margin:0">खेल सामग्रीबारे अहिले नै बुझ्नुपरे वडा कार्यालयमा सम्पर्क गर्नुहोस् — अध्यक्ष: <a href="tel:+9779865721098"><b>9865721098</b></a> · नगरपालिका: <a href="tel:+97799540010"><b>099-540010</b></a>।</p>
       </div>
     </details>
-    <p class="sub" style="margin-top:18px">खेल सामग्री सूची (माथि) सँगै — गाउँदेखि राष्ट्रिय स्तरसम्म खेलिने मुख्य खेलहरूको परिचय, इतिहास र भिडियोहरू:</p>
-    <div class="sg-video" id="sportsVideo"><span>तलको फोल्डरबाट एउटा खेल भिडियो छान्नुहोस् ▶</span></div>
-    <div id="sportsFolders" style="margin-top:14px">
-    <details class="folder" id="fldSportFootball">
-      <summary><span>⚽ फुटबल</span><span class="n">नेपालको लोकप्रिय खेल</span></summary>
-      <div class="fbody">
-        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Football_match_at_Dasharath_Rangashala_stadium.jpg/500px-Football_match_at_Dasharath_Rangashala_stadium.jpg" alt="दशरथ रंगशालामा फुटबल खेल" loading="lazy" style="max-width:100%;border-radius:10px;margin-top:12px"><p style="font-size:.82rem;color:var(--ink2);margin:4px 0 0">तस्बिर: Wikimedia Commons (CC BY-SA 3.0)</p>
-        <p style="font-size:.95rem;line-height:1.65">फुटबल नेपालमा राणा काल (वि.सं. १९७८ तिर) भित्रिएको मानिन्छ। वि.सं. २००८ मा अखिल नेपाल फुटबल संघ (ANFA) स्थापना भयो; नेपाल सन् १९७२ मा FIFA सँग आबद्ध भयो। गाउँ–टोलका खुला चौरमा सबैभन्दा धेरै खेलिने खेल यही हो — एउटा बल भए पुग्छ। राष्ट्रिय टोली “गोर्खाली” उपनामले चिनिन्छ।</p>
-        <div class="cls-list"><button type="button" class="cls-btn" data-sport="k1i5-aCUAOw"><span class="cls-ic" aria-hidden="true">▶</span><span><b>Meet the “Himalayan Messi” — FIFA को नेपाली फुटबल वृत्तचित्र</b><span>YouTube भिडियो — यहीँ पेजको साझा प्लेयरमा चल्छ</span></span></button></div>
-        <p style="font-size:.88rem;color:var(--ink2);margin:10px 0 0">स्रोत: ANFA / FIFA प्रकाशन र “Football in Nepal” सन्दर्भ सामग्री।</p>
-      </div>
-    </details>
-    <details class="folder" id="fldSportCricket">
-      <summary><span>🏏 क्रिकेट</span><span class="n">ODI मान्यतासम्मको यात्रा</span></summary>
-      <div class="fbody">
-        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/TU_cricket_Ground.jpeg/500px-TU_cricket_Ground.jpeg" alt="कीर्तिपुरस्थित त्रिवि अन्तर्राष्ट्रिय क्रिकेट मैदान" loading="lazy" style="max-width:100%;border-radius:10px;margin-top:12px"><p style="font-size:.82rem;color:var(--ink2);margin:4px 0 0">तस्बिर: Wikimedia Commons (CC BY-SA 4.0)</p>
-        <p style="font-size:.95rem;line-height:1.65">नेपाल क्रिकेट संघ (CAN) सन् १९४६ मा स्थापना भएको हो। नेपालले सन् २०१४ मा पहिलो पटक T20 विश्वकप खेल्यो र <b>१५ मार्च २०१८</b> मा पपुवा न्युगिनीलाई हराउँदै पहिलो पटक <b>एकदिवसीय अन्तर्राष्ट्रिय (ODI) मान्यता</b> पायो। कीर्तिपुरको त्रिवि मैदान नेपाली क्रिकेटको घर हो। गाउँघरमा टेनिस बल क्रिकेट युवामाझ निकै लोकप्रिय छ।</p>
-        <div class="cls-list"><button type="button" class="cls-btn" data-sport="03SWqvfK6g0"><span class="cls-ic" aria-hidden="true">▶</span><span><b>पारस खड्का र नेपाली क्रिकेटको उठान — वृत्तचित्र (Misguided Nepal)</b><span>YouTube भिडियो — यहीँ पेजको साझा प्लेयरमा चल्छ</span></span></button></div>
-        <p style="font-size:.88rem;color:var(--ink2);margin:10px 0 0">स्रोत: ICC / CAN अभिलेख र नेपाल राष्ट्रिय क्रिकेट टोलीको सन्दर्भ सामग्री।</p>
-      </div>
-    </details>
-    <details class="folder" id="fldSportVolley">
-      <summary><span>🏐 भलिबल — राष्ट्रिय खेल</span><span class="n">सन् २०१७ मा घोषणा</span></summary>
-      <div class="fbody">
-        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Volleyball_match_-_shakehands_before_the_match.jpg/500px-Volleyball_match_-_shakehands_before_the_match.jpg" alt="भलिबल खेलअघि हात मिलाउँदै खेलाडी" loading="lazy" style="max-width:100%;border-radius:10px;margin-top:12px"><p style="font-size:.82rem;color:var(--ink2);margin:4px 0 0">तस्बिर: Wikimedia Commons (CC BY-SA 3.0)</p>
-        <p style="font-size:.95rem;line-height:1.65"><b>२२ मे २०१७ (८ जेठ २०७४)</b> मा नेपाल सरकारले भलिबललाई <b>नेपालको राष्ट्रिय खेल</b> घोषणा गर्‍यो। पहाड–तराई सबैतिर थोरै ठाउँ र एउटा जालीमै खेल्न सकिने भएकाले यो गाउँ–टोलमा उत्तिकै लोकप्रिय छ। नेपाली महिला टोलीले सन् २०२४ मा CAVA महिला नेसन्स लिगमा भारतलाई पहिलो पटक हराएर इतिहास रचेको थियो।</p>
-        <div class="cls-list"><button type="button" class="cls-btn" data-sport="cggXkB4NBUg"><span class="cls-ic" aria-hidden="true">▶</span><span><b>दशौँ राष्ट्रिय खेलकुद २०८३ — भलिबल विशेष रिपोर्ट</b><span>YouTube भिडियो — यहीँ पेजको साझा प्लेयरमा चल्छ</span></span></button></div>
-        <p style="font-size:.88rem;color:var(--ink2);margin:10px 0 0">स्रोत: नेपाल सरकारको निर्णयसम्बन्धी समाचार (मन्त्रिपरिषद्, २०७४ जेठ) र नेपाल भलिबल संघ।</p>
-      </div>
-    </details>
-    <details class="folder" id="fldSportKabaddi">
-      <summary><span>🤼 कबड्डी</span><span class="n">परम्परागत ताकत र चालको खेल</span></summary>
-      <div class="fbody">
-        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/A_Kabaddi_match_at_2006_Asian_Games.jpg/500px-A_Kabaddi_match_at_2006_Asian_Games.jpg" alt="एसियाली खेलकुदमा कबड्डी खेल" loading="lazy" style="max-width:100%;border-radius:10px;margin-top:12px"><p style="font-size:.82rem;color:var(--ink2);margin:4px 0 0">तस्बिर: Wikimedia Commons (CC BY 2.0)</p>
-        <p style="font-size:.95rem;line-height:1.65">कबड्डी दक्षिण एसियाको पुरानो खेल हो — “कबड्डी–कबड्डी” भन्दै विपक्षी घेरामा छिर्ने र फर्कने यसको मूल नियम हो। कुनै सामग्री नचाहिने भएकाले गाउँका चौरमा पुस्तौँदेखि खेलिँदै आएको छ; भलिबल राष्ट्रिय खेल घोषित हुनुअघि कबड्डी र डण्डी बियोलाई नै व्यवहारमा राष्ट्रिय खेल मानिन्थ्यो। नेपालमा पनि राष्ट्रिय प्रतियोगिताहरूमा कबड्डी समावेश छ।</p>
-        <p style="font-size:.88rem;color:var(--ink2);margin:10px 0 0">स्रोत: “Sport in Nepal” सन्दर्भ सामग्री र एसियाली खेलकुद अभिलेख।</p>
-      </div>
-    </details>
-    <details class="folder" id="fldSportAthletics">
-      <summary><span>🏃 एथलेटिक्स (दौड)</span><span class="n">सबै खेलको आधार</span></summary>
-      <div class="fbody">
-        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Marathon_runners_near_the_end_of_the_race_-_geograph.org.uk_-_6142899.jpg/500px-Marathon_runners_near_the_end_of_the_race_-_geograph.org.uk_-_6142899.jpg" alt="म्याराथन दौडका धावकहरू" loading="lazy" style="max-width:100%;border-radius:10px;margin-top:12px"><p style="font-size:.82rem;color:var(--ink2);margin:4px 0 0">तस्बिर: Wikimedia Commons (CC BY-SA 2.0)</p>
-        <p style="font-size:.95rem;line-height:1.65">दौड, उफ्रने र फ्याँक्ने विधाहरू मिलेर एथलेटिक्स बन्छ — यो ओलम्पिकको मुख्य खेल समूह हो। विद्यालयस्तरका खेलकुदमा दौड नै सबैभन्दा पहिले र धेरै खेलिने विधा हो। नियमित दौडले मुटु र फोक्सो बलियो बनाउँछ; बिहानको दौडबाट सुरु गर्नु युवाका लागि सजिलो र निःशुल्क व्यायाम हो।</p>
-        <p style="font-size:.88rem;color:var(--ink2);margin:10px 0 0">स्रोत: राष्ट्रिय खेलकुद परिषद् र “Sport in Nepal” सन्दर्भ सामग्री।</p>
-      </div>
-    </details>
-    <details class="folder" id="fldSportTraditional">
-      <summary><span>🪵 परम्परागत खेल — डण्डी बियो र बाघचाल</span><span class="n">हाम्रै गाउँका खेल</span></summary>
-      <div class="fbody">
-        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Dandi_%26_Biyo.JPG/500px-Dandi_%26_Biyo.JPG" alt="डण्डी र बियो" loading="lazy" style="max-width:100%;border-radius:10px;margin-top:12px"><p style="font-size:.82rem;color:var(--ink2);margin:4px 0 0">तस्बिर: Wikimedia Commons (CC BY-SA 3.0)</p>
-        <p style="font-size:.95rem;line-height:1.65"><b>डण्डी बियो</b> — छोटो काठ (बियो) लाई लामो डण्डीले हिर्काएर टाढा पुर्‍याउने खेल; नेपालमा पुस्तौँदेखि खेलिँदै आएको र एक समय व्यवहारिक राष्ट्रिय खेल मानिएको खेल हो। <b>बाघचाल</b> — चार बाघ र बीस बाख्राबीचको चाल–प्रतिचालको बोर्ड खेल, नेपालकै मौलिक खेलका रूपमा चिनिन्छ। यी खेलहरूले बालबालिकालाई मोबाइलभन्दा बाहिर, साथीभाइसँग खेल्ने बानी बसाउँछन्।</p>
-        <p style="font-size:.88rem;color:var(--ink2);margin:10px 0 0">स्रोत: “Sport in Nepal” र डण्डी बियोसम्बन्धी सन्दर्भ सामग्री।</p>
-      </div>
-    </details>
-    </div>
-    <script>
-    (function(){
-      var wrap=document.getElementById('sportsFolders');if(!wrap)return;
-      wrap.addEventListener('click',function(ev){
-        var b=ev.target.closest?ev.target.closest('[data-sport]'):null;if(!b)return;
-        var id=b.getAttribute('data-sport');
-        var tt=b.querySelector('b')?b.querySelector('b').textContent:'खेल भिडियो';
-        if(window.__playSport){window.__playSport(id,tt);}
-        else{var sv=document.getElementById('sportsVideo');if(sv){sv.classList.add('hasvid');sv.innerHTML='<iframe src="https://www.youtube.com/embed/'+id+'?rel=0&autoplay=1" title="खेल भिडियो" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>';}}
-      });
-    })();
-    </script>
   </section>
 
   <!-- ============ टोल द्वन्द्व समाधान कमिटी ============ -->
@@ -1502,22 +1187,6 @@ try{var __th=localStorage.getItem('ward12Theme');if(__th){document.documentEleme
       <p style="font-size:.95rem;margin:0">विवादबारे कुरा गर्न <b>वडा कार्यालय</b>मा सम्पर्क गर्नुहोस्, वा माथिको <a href="#nibedan"><b>गुनासो तथा सुझाव</b></a> खण्डबाट आफ्नो कुरा तयार गरेर बुझाउनुहोस् — अध्यक्ष: <a href="tel:+9779865721098"><b>9865721098</b></a>।</p>
       <p style="font-size:.9rem;color:var(--ink2);margin:10px 0 0">सदस्य सूची वडा कार्यालयबाट पुष्टि हुन बाँकी छ।</p>
     </div>
-    <details class="folder" id="fldMelaProcess">
-      <summary><span>⚖️ मेलमिलाप कसरी हुन्छ? — चरणबद्ध प्रक्रिया</span><span class="n">विवाददेखि सहमतिसम्म</span></summary>
-      <div class="fbody">
-        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Panchayat_%28village_council%29_meeting_in_Goa._16.jpg/500px-Panchayat_%28village_council%29_meeting_in_Goa._16.jpg" alt="गाउँ सभामा छलफल हुँदै" loading="lazy" style="max-width:100%;border-radius:10px;margin-top:12px"><p style="font-size:.82rem;color:var(--ink2);margin:4px 0 0">तस्बिर: Wikimedia Commons (CC BY-SA 4.0) — प्रतिनिधिमूलक तस्बिर (गाउँ परिषद् बैठक); यो वडा १२ कै तस्बिर होइन</p>
-        <ol style="margin:0;padding-left:20px;font-size:.95rem;line-height:1.65">
-          <li><b>विवाद दर्ता:</b> पीडित पक्षले वडा कार्यालय / मेलमिलाप केन्द्रमा आफ्नो कुरा लिखित वा मौखिक रूपमा राख्छ।</li>
-          <li><b>अर्को पक्षलाई बोलावट:</b> दुवै पक्षलाई छलफलको मिति र ठाउँबारे जानकारी दिइन्छ।</li>
-          <li><b>सुनुवाइ र छलफल:</b> मेलमिलापकर्ताले दुवै पक्षको कुरा धैर्यपूर्वक सुन्छन् — कसैको पक्ष नलिई, आरोप–प्रत्यारोपभन्दा समाधानमा केन्द्रित गरिन्छ।</li>
-          <li><b>सहमति:</b> दुवै पक्ष मान्ने समाधान निस्किएमा <b>सहमति पत्र</b>मा लेखेर दुवैले हस्ताक्षर गर्छन्।</li>
-          <li><b>कार्यान्वयन र अनुगमन:</b> सहमतिअनुसार काम भए–नभएको कमिटी/वडाले हेर्छ।</li>
-          <li><b>नमिलेमा:</b> सहमति नभए वा विवाद कानुनी प्रकृतिको (गम्भीर फौजदारी) भए मुद्दा सम्बन्धित निकाय/अदालततर्फ जान्छ — मेलमिलापले कसैको कानुनी अधिकार रोक्दैन।</li>
-        </ol>
-        <p style="font-size:.95rem;line-height:1.65">नेपालमा मेलमिलापको कानुनी आधार <b>मेलमिलाप सम्बन्धी ऐन, २०६८</b> हो, र स्थानीय सरकार सञ्चालन ऐन, २०७४ ले हरेक वडामा मेलमिलाप केन्द्र रहने व्यवस्था गरेको छ। जग्गाको साँध, बाटो, पानी, ऋण–लेनदेन जस्ता साना विवाद गाउँमै मिल्दा समय, खर्च र सम्बन्ध — तीनै बचत हुन्छ।</p>
-        <p style="font-size:.88rem;color:var(--ink2);margin:10px 0 0">स्रोत: मेलमिलाप सम्बन्धी ऐन, २०६८ र स्थानीय सरकार सञ्चालन ऐन, २०७४ को व्यवस्था।</p>
-      </div>
-    </details>
   </section>
 
   <!-- ============ युवा स्वयंसेवक दल ============ -->
@@ -1535,20 +1204,6 @@ try{var __th=localStorage.getItem('ward12Theme');if(__th){document.documentEleme
       <p style="font-size:.95rem;margin:0">स्वयंसेवक बन्न चाहने युवाले <b>वडा कार्यालय</b>मा नाम टिपाउनुहोस्, वा <a href="#nibedan"><b>गुनासो तथा सुझाव</b></a> खण्डबाट “सुझाव” का रूपमा आफ्नो इच्छा लेखेर बुझाउनुहोस् — अध्यक्ष: <a href="tel:+9779865721098"><b>9865721098</b></a>।</p>
       <p style="font-size:.9rem;color:var(--ink2);margin:10px 0 0">सदस्य सूची वडा कार्यालयबाट पुष्टि हुन बाँकी छ।</p>
     </div>
-    <details class="folder" id="fldYouthJoin">
-      <summary><span>🙋 स्वयंसेवक बन्ने तरिका र कामका क्षेत्र</span><span class="n">चरण र जिम्मेवारी</span></summary>
-      <div class="fbody">
-        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Volunteers_clean_up_Trinity_River_%2852242468817%29.jpg/500px-Volunteers_clean_up_Trinity_River_%2852242468817%29.jpg" alt="नदी किनार सरसफाइ गर्दै स्वयंसेवकहरू" loading="lazy" style="max-width:100%;border-radius:10px;margin-top:12px"><p style="font-size:.82rem;color:var(--ink2);margin:4px 0 0">तस्बिर: Wikimedia Commons (Public domain) — प्रतिनिधिमूलक तस्बिर; यो वडा १२ कै तस्बिर होइन</p>
-        <ol style="margin:0;padding-left:20px;font-size:.95rem;line-height:1.65">
-          <li><b>नाम टिपाउनुहोस्:</b> वडा कार्यालयमा गएर वा अध्यक्षलाई फोन गरेर स्वयंसेवक बन्ने इच्छा जनाउनुहोस्।</li>
-          <li><b>आफ्नो रुचि/सीप भन्नुहोस्:</b> उद्धार, सरसफाइ, स्वास्थ्य शिविर, खेलकुद, सूचना प्रचार — जहाँ आफू उपयोगी हुनुहुन्छ, त्यही क्षेत्र रोज्नुहोस्।</li>
-          <li><b>आह्वान आउँदा उपस्थित हुनुहोस्:</b> विपद् वा कार्यक्रमको बेला दलको आह्वानमा समयमै पुग्नु नै स्वयंसेवकको पहिलो जिम्मेवारी हो।</li>
-          <li><b>नियम पालना:</b> कामको बेला टोली नेताको निर्देशन मान्ने, सुरक्षामा ध्यान दिने र सेवाग्राहीसँग सम्मानजनक व्यवहार गर्ने।</li>
-        </ol>
-        <p style="font-size:.95rem;line-height:1.65">स्वयंसेवा तलबको काम होइन — तर यसले नेतृत्व, टोलीमा काम गर्ने बानी र गाउँको विश्वास दिन्छ, जुन पढाइ र रोजगारी दुवैमा काम लाग्छ। बाढीको बेला स्याली–वनहरा किनारका बासिन्दालाई सुरक्षित ठाउँमा सार्नेदेखि वृक्षरोपण र सरसफाइसम्म — वडा १२ मा स्वयंसेवकको भूमिका ठूलो छ।</p>
-        <p style="font-size:.88rem;color:var(--ink2);margin:10px 0 0">स्रोत: स्वयंसेवाको सामान्य अभ्यास; वडास्तरको व्यवस्था वडा कार्यालयबाट पुष्टि हुन बाँकी छ (माथि हेर्नुहोस्)।</p>
-      </div>
-    </details>
   </section>
 
   <!-- ============ नागरिक चौतारी ============ -->
@@ -1566,233 +1221,6 @@ try{var __th=localStorage.getItem('ward12Theme');if(__th){document.documentEleme
       <p style="font-size:.95rem;margin:0">हाल कुनै छानिएको विषय छैन।</p>
       <p style="font-size:.9rem;color:var(--ink2);margin:8px 0 0">नयाँ विषय छानिएपछि यहीँ देखिनेछ।</p>
     </div>
-    <details class="folder" id="fldChautariHow">
-      <summary><span>💬 चौतारी कसरी चल्छ? — उद्देश्य र प्रक्रिया</span><span class="n">सुनुवाइदेखि योजनासम्म</span></summary>
-      <div class="fbody">
-        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Gram_sabha_meeting_at_Mendha_Lekha.jpg/500px-Gram_sabha_meeting_at_Mendha_Lekha.jpg" alt="ग्राम सभामा सहभागी बासिन्दाहरू" loading="lazy" style="max-width:100%;border-radius:10px;margin-top:12px"><p style="font-size:.82rem;color:var(--ink2);margin:4px 0 0">तस्बिर: Wikimedia Commons (CC BY-SA 4.0) — प्रतिनिधिमूलक तस्बिर; यो वडा १२ कै तस्बिर होइन</p>
-        <ul style="margin:0;padding-left:20px;font-size:.95rem;line-height:1.65">
-          <li><b>उद्देश्य:</b> वडाका योजना, बजेट र सेवाबारे बासिन्दाले प्रत्यक्ष प्रश्न सोध्ने र सुझाव दिने खुला थलो — जनप्रतिनिधि र नागरिकबीचको दूरी घटाउने।</li>
-          <li><b>विषय कसरी छानिन्छ:</b> धेरै बासिन्दाबाट उठेका साझा विषय (बाटो, पानी, बत्ती, विद्यालय, स्वास्थ्य) लाई प्राथमिकता दिइन्छ। आफ्नो विषय माथिको प्रक्रियाबाट पठाउनुहोस्।</li>
-          <li><b>छलफलमा के हुन्छ:</b> विषय प्रस्तुत हुन्छ, सम्बन्धित पक्षले जवाफ दिन्छ, र निष्कर्ष — के गर्ने, कसले गर्ने, कहिलेसम्म गर्ने — टिपोट गरिन्छ।</li>
-          <li><b>सार्वजनिक सुनुवाइ:</b> स्थानीय तहले आफ्ना योजना र खर्चबारे नागरिकलाई जवाफ दिने यस्तै औपचारिक अभ्यासलाई सार्वजनिक सुनुवाइ भनिन्छ — चौतारी त्यही संस्कृतिको वडास्तरीय रूप हो।</li>
-          <li><b>तपाईंको भूमिका:</b> प्रश्न मात्र होइन, समाधानको सुझावसहित आउनुहोस् — चौतारी गुनासो पोख्ने ठाउँ मात्र होइन, गाउँको योजना बनाउने थलो पनि हो।</li>
-        </ul>
-        <p style="font-size:.88rem;color:var(--ink2);margin:10px 0 0">स्रोत: स्थानीय सरकार सञ्चालन ऐन, २०७४ मा आधारित सुशासन अभ्यास (सार्वजनिक सुनुवाइ/सामाजिक परीक्षण) को सामान्य परिचय। चौतारीको बैठक तालिका वडा कार्यालयले तय गरेपछि यहीँ राखिनेछ।</p>
-      </div>
-    </details>
-  </section>
-<!-- ============ हाम्रा समस्या र समाधान ============ -->
-  <section class="block" id="samasya">
-    <h2><span aria-hidden="true">⚠️</span> हाम्रा समस्या र समाधान</h2>
-    <p class="sub">वडा १२ सँग सम्बन्धित समस्याहरू सार्वजनिक स्रोतहरूबाट संकलन गरिएका हुन् र प्रत्येक प्रविष्टिमा त्यसको स्रोत उल्लेख गरिएको छ। आफ्नो टोलको नयाँ समस्या उठाउन चाहनुहुन्छ भने <a href="#nibedan"><b>गुनासो तथा सुझाव</b></a> खण्डबाट निवेदन तयार गरेर वडा कार्यालयमा बुझाउन सक्नुहुन्छ।</p>
-
-    <details class="folder" id="fldPsPast">
-    <summary><span>🕰️ विगतका समस्या</span><span class="n">५ वटा</span></summary>
-    <div class="fbody">
-      <div class="ps-card" data-ps="V1">
-      <h3>V1. वनहरा नदीको झोलुङ्गे पुल बाढीको उच्च जोखिममा र पछि क्षतिग्रस्त</h3>
-      <p><span class="lbl">समस्या के हो:</span> तिलकी–दमलपट्टी जोड्ने झोलुङ्गे पुल (करिब ३०० मिटर, रु २ करोडभन्दा बढी लागतमा बनेको भनेर सोही समाचारमा उल्लेख) वनहरा नदीको कटानले जोखिममा परेको थियो; पुलछेउको जग्गा कटान पुलसम्म पुग्न ३० मिटर मात्र बाँकी रहेको स्थानीयले बताएका थिए। पछिल्लो बाढीमा शुक्लाफाँटा–१२ दुवाहाको झोलुङ्गे पुल बगाएको र असोजको बाढीले २७ भन्दा बढी परिवार विस्थापित भएको छुट्टाछुट्टै समाचारमा उल्लेख छ।</p>
-      <p><span class="lbl">कहाँ:</span> वनहरा–दोदा संगम क्षेत्र, तिलकी / दमलपट्टी / दुवाहा</p>
-      <p><span class="lbl">कहिलेदेखि:</span> भदौ २०७८ को समाचारमा जोखिम रिपोर्ट; त्यसपछिका बर्खाहरूमा क्षति</p>
-      <p><span class="lbl">हालको अवस्था:</span> <span class="ps-st">समाधानको बाटोमा</span> उक्त आवागमन समस्याको दीर्घकालीन समाधानका रूपमा दुवाहा–दमलपट्टी–चित्रपुर पक्की पुल निर्माणाधीन छ (तल वर्तमान समस्याको C1 हेर्नुहोस्)। झोलुङ्गे पुलको ठाउँमा अस्थायी काठको पुलबाट आवतजावत भएको बाढीपीडितको समाचारमा उल्लेख छ।</p>
-      <p><span class="lbl">समाधान / के भइरहेको छ:</span> पक्की मोटरेबल पुल निर्माण (प्रविष्टि C1 हेर्नुहोस्)।</p>
-      <p style="margin-bottom:0"><span class="lbl">स्रोत:</span> <a href="https://www.nepalimala.com/2021/08/7226/" target="_blank" rel="noopener">समाचार — nepalimala.com ↗</a> · <a href="https://prasashan.com/2022/11/07/368863/" target="_blank" rel="noopener">समाचार — prasashan.com ↗</a></p>
-      </div>
-      <div class="ps-card" data-ps="V2">
-      <h3>V2. कालागौडी–जोनापुर कच्ची सडक (नगर चक्रपथ खण्ड)</h3>
-      <p><span class="lbl">समस्या के हो:</span> वडा १२ कालागौडीदेखि जोनापुरसम्मको चक्रपथ खण्ड लामो समय कच्ची/अपूर्ण रहँदा आवागमन कठिन थियो (यो खण्ड चक्रपथको पहिलो चरणका रूपमा चिनिन्थ्यो)।</p>
-      <p><span class="lbl">कहाँ:</span> कालागौडी (वडा १२) → जोनापुर</p>
-      <p><span class="lbl">हालको अवस्था:</span> <span class="ps-st ok">समाधान भएको (नगरपालिकाको दाबीअनुसार)</span> नगरपालिकाले पत्रकार सम्मेलनमा वडा १२ कालागौडीदेखि जोनापुरसम्म <b>५.९ किलोमिटर सडक कालोपत्रे गरिएको</b> जानकारी दिएको गोरखापत्रले लेखेको छ। सोही अवधिमा नगरभर ४.१४ किमी कालोपत्रे, ४० किमी ग्राभेल, ३३.८० किमी स्तरोन्नति र ३ किमी नाली निर्माण भएको पनि उल्लेख छ।</p>
-      <p style="margin-bottom:0"><span class="lbl">स्रोत:</span> <a href="https://gorkhapatraonline.com/news/155672" target="_blank" rel="noopener">समाचार (नगरपालिकाको पत्रकार सम्मेलनमा आधारित) — gorkhapatraonline.com ↗</a></p>
-      </div>
-      <div class="ps-card" data-ps="V3">
-      <h3>V3. प्रसूति सेवाका लागि टाढाको स्वास्थ्यचौकी धाउनुपर्ने बाध्यता</h3>
-      <p><span class="lbl">समस्या के हो:</span> बर्थिङ सेन्टर नहुँदा सुत्केरी महिलाले करिब ५ किलोमिटर टाढाको देखतभुली स्वास्थ्यचौकी पुग्नुपर्ने, बीचमा नदी तर्नुपर्ने र बर्खामा बाढीले नदी तर्न नसक्दा घर फर्काउनुपर्ने अवस्था रहेको समाचारमा स्थानीयको भनाइ छ।</p>
-      <p><span class="lbl">कहाँ:</span> लालझाडी–४ र शुक्लाफाँटा–१२ का बस्तीहरू (देखतभुली स्वास्थ्यचौकी सेवा क्षेत्र)</p>
-      <p><span class="lbl">हालको अवस्था:</span> <span class="ps-st">आंशिक समाधान</span></p>
-      <p><span class="lbl">समाधान / के भइरहेको छ:</span> संघीय सरकारको विशेष अनुदानमा लालझाडी–४ मा रु १ करोड लागतको दुईतले बर्थिङ सेन्टर निर्माण सुरु भएको र त्यसबाट लालझाडी–४ का १,००० घरधुरीसँगै <b>शुक्लाफाँटा–१२ का ४०० घरधुरी लाभान्वित हुने</b> समाचारमा उल्लेख छ (माघ २०७९)।</p>
-      <p style="margin-bottom:0"><span class="lbl">स्रोत:</span> <a href="https://www.nepalhealthnews.com/detail/49274" target="_blank" rel="noopener">समाचार — nepalhealthnews.com ↗</a></p>
-      </div>
-      <div class="ps-card" data-ps="V4">
-      <h3>V4. जेन–जी आन्दोलनमा वडा १२ कार्यालयमा आगजनी/तोडफोड</h3>
-      <p><span class="lbl">समस्या के हो:</span> कान्तिपुरका अनुसार कञ्चनपुरमा प्रदर्शनकारीले ३० वटा सरकारी कार्यालयमा आगजनी र तोडफोड गरे; शुक्लाफाँटा नगरपालिका कार्यालयसँगै <b>वडा १, ४, ५, ६, ७, ८, ९, १०, ११ र १२ का कार्यालय</b> पनि त्यसमा परे। कम्प्युटर र कागजात जलेपछि सेवा सञ्चालनमा अन्योल भएको समाचारमा उल्लेख छ (छिमेकी वडा ११ का अध्यक्षको भनाइसहित)।</p>
-      <p><span class="lbl">कहाँ:</span> वडा नं. १२ कार्यालय लगायत नगरपालिकाका कार्यालयहरू</p>
-      <p><span class="lbl">कहिले:</span> भदौ २०८२ (September 2025)</p>
-      <p><span class="lbl">हालको अवस्था:</span> <span class="ps-st">विगतको घटना</span> वडा १२ को सेवा कहिलेबाट पूर्ण रूपमा सुचारु भयो भन्ने छुट्टै सार्वजनिक पुष्टि यो खोजमा भेटिएन — त्यसैले “समाधान भइसक्यो” भनेर दाबी गरिएको छैन।</p>
-      <p style="margin-bottom:0"><span class="lbl">स्रोत:</span> <a href="https://ekantipur.com/sudurpaschim-pradesh/2025/09/11/202509111757609747.html" target="_blank" rel="noopener">समाचार — ekantipur.com ↗</a></p>
-      </div>
-      <div class="ps-card" data-ps="V5">
-      <h3>V5. वनहरा किनारमा जैविक तटबन्ध (विगतको न्यूनीकरण कार्य)</h3>
-      <p><span class="lbl">समस्या के हो:</span> वनहरा नदीको निरन्तर भूक्षय/कटान।</p>
-      <p><span class="lbl">कहाँ:</span> शुक्लाफाँटा–१२, वनहरा नदी किनार</p>
-      <p><span class="lbl">के भयो:</span> नेपाल रेडक्रस सोसाइटी कञ्चनपुरले मर्सिकोरको सहयोगमा सञ्चालन गरेको एमरेड परियोजनासँगको सहकार्यमा आ.व. २०७८/७९ मा शुक्लाफाँटा–१२ को वनहरा नदीमा <b>१०० मिटर जैविक तटबन्ध</b> निर्माण गरिएको समाचारमा उल्लेख छ (सोही अवधिमा जोनापुरको स्यालीमा पनि तटबन्ध बनेको थियो)।</p>
-      <p><span class="lbl">हालको अवस्था:</span> <span class="ps-st ok">न्यूनीकरण कार्य सम्पन्न</span> तर कटानको समस्या समग्रमा कायमै छ।</p>
-      <p style="margin-bottom:0"><span class="lbl">स्रोत:</span> <a href="https://www.dineshkhabar.com/article/70773" target="_blank" rel="noopener">समाचार — dineshkhabar.com ↗</a></p>
-      </div>
-    </div>
-    </details>
-
-    <details class="folder" id="fldPsCurrent">
-    <summary><span>🔴 वर्तमान समस्या</span><span class="n">१४ वटा</span></summary>
-    <div class="fbody">
-      <div class="ps-card" data-ps="C1">
-      <h3>C1. वनहरा नदी पक्की पुल — निर्माण ढिलाइपछि ९०% सम्पन्न</h3>
-      <p><span class="lbl">समस्या के हो:</span> झोलुङ्गे पुल क्षतिग्रस्त भएपछि तिलकी, दुवाहा, दमलपट्टिका बासिन्दाले शुल्क तिरेर अस्थायी पुल प्रयोग गर्नुपर्ने र बर्खामा जोखिम मोलेर नदी तर्नुपर्ने बाध्यता थियो; वर्षातमा नदी तर्न नसकेर कलुवापुर हुँदै धनगढी जानुपर्ने अवस्था स्थानीय दुग्ध व्यवसायीले बताएका छन्। <b>ठेक्का सम्झौता भएको दुई वर्षपछि मात्र निर्माण सुरु भएको</b> समाचारमा उल्लेख छ।</p>
-      <p><span class="lbl">कहाँ:</span> वनहरा नदी, दुवाहा–दमलपट्टी–चित्रपुर खण्ड, वडा १२</p>
-      <p><span class="lbl">लागत:</span> रु <b>२५ करोड ९६ लाख ३८ हजार ३४०</b></p>
-      <p><span class="lbl">हालको अवस्था:</span> <span class="ps-st">९०% निर्माण पूरा</span> कात्तिक १४ (२०८२) को रासस समाचारअनुसार <b>९० प्रतिशत निर्माण पूरा</b> भएको र पुल वरपर नदी नियन्त्रण/तटबन्धको आधा काम सकिएको छ। निर्माण अन्तिम चरणमा छ।</p>
-      <p><span class="lbl">आधिकारिक योजना:</span> आगामी मङ्सिर (२०८२) भित्र काम पूरा गर्ने लक्ष्य — महाकाली पुल आयोजनाका इन्जिनियर सन्तोष चन्दले बताएका (रासस समाचारअनुसार)।</p>
-      <p><span class="lbl">नोट:</span> यो प्रविष्टि कात्तिक १४, २०८२ को रासस समाचारमा आधारित छ। मङ्सिरको लक्ष्य पूरा भयो कि भएन र पुल सञ्चालनमा आयो कि आएन भन्ने पछिल्लो सार्वजनिक पुष्टि यो पुनःजाँच (मंसिर २०८३) सम्म भेटिएन, त्यसैले “पुल बनिसक्यो” भनेर दाबी गरिएको छैन।</p>
-      <p style="margin-bottom:0"><span class="lbl">स्रोत:</span> <a href="https://gorkhapatraonline.com/news/177619" target="_blank" rel="noopener">समाचार (रासस) — gorkhapatraonline.com ↗</a></p>
-      </div>
-      <div class="ps-card" data-ps="C2">
-      <h3>C2. आमघाट लिफ्ट सिँचाइ आयोजना एक दशकदेखि अलपत्र</h3>
-      <p><span class="lbl">समस्या के हो:</span> वनहरा नदीबाट पानी लिफ्ट गरी सिँचाइ गर्न रु ७२ लाखभन्दा बढी लागतमा बनेको आयोजना सञ्चालनमा नआउँदै अलपत्र परेको छ। आयोजना अध्यक्ष भीमसेन रानाका अनुसार निर्माण भएको वर्षकै बर्खामा बाढीले नदीले धार परिवर्तन गरेपछि नदी फर्काउन सकिएन र आयोजना कहिल्यै चल्न सकेन। प्रदेश र नगरपालिका कार्यालयमा बजेट माग्दै पटकपटक पुगे पनि सुनवाइ नभएको उनको भनाइ छ; अलपत्र परेपछि विद्युतीय मोटरलगायत सामग्री चोरी हुन थालेको र गत महिना चोरले लैजाँदै गरेको मोटर स्थानीयले बरामद गरेको समाचारमा उल्लेख छ।</p>
-      <p><span class="lbl">कहाँ:</span> आमघाट, शुक्लाफाँटा–१२ (वनहरा नदी किनार)</p>
-      <p><span class="lbl">कहिलेदेखि:</span> विसं २०७२ मा संघीय सरकार र एसियाली विकास बैंक (एडिबी) को संयुक्त लगानीमा सामुदायिक सिँचाइ आयोजना (सिआइपी) कार्यक्रमअन्तर्गत निर्माण; त्यसयता करिब एक दशकदेखि अलपत्र (प्रशासनको समाचार शीर्षक नै “एक दशकदेखि अलपत्र”)।</p>
-      <p><span class="lbl">हालको अवस्था:</span> <span class="ps-st">अलपत्र</span> ६४ हेक्टर जग्गामा सिँचाइ पुर्‍याउने उद्देश्य पूरा भएको छैन। आयोजनाअन्तर्गत पाँच केभिएको ट्रान्सफर्मर, थ्रिफेस लाइन, मोटर राख्ने घर र खेतसम्म पाइप लाइन बिछ्याइएको भए पनि सञ्चालन छैन।</p>
-      <p><span class="lbl">के भइरहेको छ / समाधान:</span> अध्यक्ष रानाका अनुसार नदीलाई फर्काए पनि अर्को बर्खामा पुरानै धारमा बग्ने भएकाले ‘रिभर बेस’ मा चलाउन सम्भव छैन; <b>वैकल्पिक उपायका रूपमा डिप बोरिङ गरे मात्र सञ्चालन सम्भव हुने</b> उनको भनाइ छ। वडाध्यक्ष नवलसिंह रानाले नदी फर्काउन ठूलो बजेट चाहिने र त्यो वडासँग नभएको बताउँदै नगर र प्रदेश सरकारसँग बजेटका लागि पहल गर्ने बताएका छन्। आयोजना चलेमा लालझाडीका २०० र शुक्लाफाँटाका २०० परिवार लाभान्वित हुने उनको भनाइ छ। (डिप बोरिङ आयोजना अध्यक्षको प्रस्ताव हो — स्वीकृत आधिकारिक योजना होइन।)</p>
-      <p style="margin-bottom:0"><span class="lbl">स्रोत:</span> <a href="https://prasashan.com/2025/07/26/686697/" target="_blank" rel="noopener">समाचार — prasashan.com ↗</a></p>
-      </div>
-      <div class="ps-card" data-ps="C3">
-      <h3>C3. स्याली नदी कटान — मरघटियामा १७ परिवार उच्च जोखिममा</h3>
-      <p><span class="lbl">समस्या के हो:</span> स्याली नदीले धान रोपेको जग्गा कटान गरी बगाउन थालेपछि १७ परिवार जोखिममा परेका छन्। हालसम्म आठ परिवारको झण्डै दुई बिघाभन्दा बढी जग्गा बगेर बगरमा परिणत भइसकेको छ; स्थानीय सोमलाल रानाको एक बिघा स्वामित्वको जग्गामध्ये आधा नदीले बगाइसकेको समाचारमा उल्लेख छ। यस्तै अवस्था रहे घरबाससमेत बगाउने खतरा रहेको र बस्ती नै उच्च जोखिममा रहेकाले परिवार जोगाउने चुनौती आएको स्थानीय क्षेत्रबहादुर चौधरीले बताएका छन्।</p>
-      <p><span class="lbl">कहाँ:</span> मरघटिया (समाचारमा “मरघटैया” लेखिएको), शुक्लाफाँटा–१२ — स्याली नदी किनार</p>
-      <p><span class="lbl">कहिलेदेखि:</span> वर्षेनी कटान हुँदै आएको; वडाध्यक्ष बाले रानाका अनुसार <b>तीन वर्षको अवधिमै १७ परिवारको झण्डै चार बिघा उब्जाउ जग्गा</b> नदीले बगाइसकेको छ।</p>
-      <p><span class="lbl">हालको अवस्था:</span> <span class="ps-st">जारी / उच्च जोखिम</span> गत आ.व. मा प्रदेश सरकारको बजेटमा रु १५ लाख खर्चेर बनाइएको तटबन्धसमेत बाढीले भत्काइदिएको छ; तटबन्ध सन्तोषजनक रूपमा नबनाइँदा दुई महिना नपुग्दै भत्किएको स्थानीयको भनाइ छ।</p>
-      <p><span class="lbl">के भइरहेको छ / समाधान:</span> भरपर्दो तटबन्ध निर्माण गरी बस्ती जोगाइदिन स्थानीयले सम्बन्धित निकायसँग माग गरेका छन् (स्थानीयको माग — स्रोतमा छुट्टै स्वीकृत योजना उल्लेख छैन; पछिल्लो तटबन्ध कार्यक्रमका लागि हेर्नुहोस् C4)।</p>
-      <p style="margin-bottom:0"><span class="lbl">स्रोत:</span> <a href="https://www.ajakoartha.com/story/58169" target="_blank" rel="noopener">समाचार — ajakoartha.com ↗</a></p>
-      </div>
-      <div class="ps-card" data-ps="C4">
-      <h3>C4. स्याली नदी तटबन्ध — रु ६९ लाख बजेट, वडा १२ मा १२५ मिटर निर्माण सुरु</h3>
-      <p><span class="lbl">समस्या के हो:</span> स्याली नदीले हरेक वर्ष बर्खामा बहाव बढ्दा किनारका बस्ती र खेतीयोग्य जग्गा कटान गर्ने समस्या दोहोरिँदै आएको छ; विशेष गरी वडा १, ५, ६ र १२ का विभिन्न टोल उच्च जोखिममा छन् (हेर्नुहोस् C3)।</p>
-      <p><span class="lbl">कहाँ:</span> स्याली नदी — शुक्लाफाँटा वडा १, ५, ६ र १२</p>
-      <p><span class="lbl">हालको अवस्था / के भइरहेको छ:</span> <span class="ps-st">निर्माण सुरु (आधिकारिक योजना कार्यान्वयनमा)</span> चालु आर्थिक वर्षको स्वीकृत <b>रु ६९ लाख</b> बजेटबाट चार वडामा जम्मा <b>४१० मिटर</b> तटबन्ध निर्माण सुरु भएको छ: वडा १ मा १२५ मिटर, <b>वडा १२ मा १२५ मिटर</b>, वडा ५ मा ८० मिटर र वडा ६ मा ८० मिटर। ठेक्का प्रक्रियाबाट निर्माण कम्पनी छनोट गरिएको र जिम्मा न्यू बम्बादेवी प्रा.लि. लाई दिइएको नगरपालिकाको पूर्वाधार विकास शाखा प्रमुख दीपक धामीले बताएका छन्।</p>
-      <p><span class="lbl">आधिकारिक योजना:</span> धामीका अनुसार <b>एक महिनाभित्र तटबन्ध निर्माण पूरा गर्ने लक्ष्य</b> छ; यसले कटान नियन्त्रणसँगै बस्ती र खेतीयोग्य जग्गा बचाउन मद्दत पुग्ने अपेक्षा गरिएको छ।</p>
-      <p style="margin-bottom:0"><span class="lbl">स्रोत:</span> <a href="https://hindi.ratopati.com/story/6188/embankments-to-be-constructed-at-four-places-on-the-syali-river-to-minimize-potential-damage" target="_blank" rel="noopener">समाचार (रासस, रातोपाटी हिन्दी संस्करण, 25 February 2026) — hindi.ratopati.com ↗</a></p>
-      </div>
-      <div class="ps-card" data-ps="C5">
-      <h3>C5. दूषित खानेपानी — वडा १२ का ८८० परिवार प्रभावित</h3>
-      <p><span class="lbl">समस्या के हो:</span> वडा १२ का <b>८८० परिवार</b> हेण्डपम्पमार्फत आउने दूषित पानी प्रयोग गर्न बाध्य छन्। पानीसँगै मिसिएर आउने पहेँलो पदार्थका कारण पेट दुख्ने, पत्थरी हुने र छालासम्बन्धी रोग देखा पर्ने गरेको वडासदस्य बलदेव भट्टले बताएका छन्; बूढापाका र बालबालिका बढी प्रभावित छन्। पहेँलो पदार्थ आइरन वा आर्सेनिक हुन सक्ने अनुमान गरिए पनि <b>विभिन्न निकायमा आग्रह गर्दा पनि हालसम्म पानीको चेकजाँच नै हुन नसकेको</b> स्थानीयको भनाइ छ; अर्को विकल्प नहुँदा सोही पानी प्रयोग गर्नुपरेको छ। कपडा धोए पूरै पहेँलो हुने र भाँडाकुडामा कालो दाग लाग्ने समस्या पनि वडाध्यक्ष बाले रानाले उल्लेख गरेका छन्।</p>
-      <p><span class="lbl">कहाँ:</span> दमलपट्टि, चित्रपुर, कालागौंडी, आन्ध्राजाला, तिलकपट्टिलगायत वडा १२ का क्षेत्रहरू (नामहरू स्रोतकै हिज्जेअनुसार); त्यस क्षेत्रमा ३०/३५ फिटमै हेण्डपम्पमा पानी आउने गरेको समाचारमा उल्लेख छ।</p>
-      <p><span class="lbl">कहिलेदेखि:</span> रासस समाचार, प्रकाशित मिति आइतबार, वैशाख २, २०७५।</p>
-      <p><span class="lbl">हालको अवस्था:</span> <span class="ps-st">समाधान अपुष्ट</span> शुद्ध पेयजलका लागि खानेपानी आयोजना निर्माण गर्न दबाब दिँदा पनि सुनवाइ नभएको सोही समाचारमा छ। त्यसपछि समस्या समाधान भयो भन्ने पछिल्लो सार्वजनिक पुष्टि यो पुनःजाँच (मंसिर २०८३) सम्म भेटिएन, त्यसैले समस्या सकिएको दाबी गरिएको छैन।</p>
-      <p><span class="lbl">💡 सुझाव (स्रोतमा आधिकारिक योजना उल्लेख छैन):</span> पहिलो कदमका रूपमा पानीको प्रयोगशाला परीक्षण (आइरन/आर्सेनिक यकिन गर्ने) र त्यसपछि खानेपानी आयोजना — यो सुझाव हो, आधिकारिक योजना होइन।</p>
-      <p style="margin-bottom:0"><span class="lbl">स्रोत:</span> <a href="https://www.nepalhealthnews.com/detail/8315" target="_blank" rel="noopener">समाचार (रासस) — nepalhealthnews.com ↗</a></p>
-      </div>
-      <div class="ps-card" data-ps="C6">
-      <h3>C6. वनहरा बाढीपछि एकान्त टोलका १५ परिवार सामुदायिक वनमा त्रिपालमुनि</h3>
-      <p><span class="lbl">समस्या के हो:</span> शुक्रबार राति वनहरा नदीमा आएको बाढीले घरभित्रको सामान पूरै बगाएपछि एकान्त टोलका <b>१५ परिवारको बासस्थान जनजागरण सामुदायिक वन</b> बनेको थियो — जङ्गलमा त्रिपाल टाँगेर बसेका उनीहरू समाचार छापिँदासम्म सामान्य अवस्थामा फर्किन सकेका थिएनन्। “घरका खम्बा मात्रै बाँकी छन्, घरभरि माटो नै माटो छ” भनी स्थानीय मेघु बोहराले बताएका छन्; हरिकृष्ण भट्टको १५ कट्ठा जग्गाको धानसँगै बदाम, मास र तिल बालुवाले पुरिएको र “२०६४ सालयता यस्तो बाढी कहिल्यै देखेनौँ” भन्ने उनको भनाइ छ।</p>
-      <p><span class="lbl">कहाँ:</span> एकान्त टोल, शुक्लाफाँटा–१२ (जनजागरण सामुदायिक वनमा विस्थापित)। (दायरा नोट: सोही बाढीले छिमेकी वडा ११ वनहरा शिविरका ३० परिवार सुकुमबासी पनि नजिकैको जङ्गलमा त्रिपालमुनि रात काटिरहेको समाचारमा उल्लेख छ।)</p>
-      <p><span class="lbl">कहिले:</span> असोज २०७९ को बाढी (खबरहब समाचार, अक्टोबर २०२२)।</p>
-      <p><span class="lbl">हालको अवस्था:</span> समाचारका बेला विस्थापित अवस्था कायमै थियो; नगर प्रमुख रणबहादुर महराले प्रभावितलाई सुरक्षित स्थानमा सारिएको र खाने–बस्ने व्यवस्था मिलाइएको जानकारी दिँदै राहत तथा क्षतिपूर्तिका लागि प्रदेश र संघ सरकारले सहयोग गर्नुपर्ने बताएका थिए। स्थायी पुनःस्थापना भयो कि भएन भन्ने पछिल्लो पुष्टि यस स्रोतमा छैन।</p>
-      <p style="margin-bottom:0"><span class="lbl">स्रोत:</span> <a href="https://khabarhub.com/2022/23/435895/" target="_blank" rel="noopener">समाचार — khabarhub.com ↗</a></p>
-      </div>
-      <div class="ps-card" data-ps="C7">
-      <h3>C7. बाढीपीडितको उम्मेदवारलाई ८ बुँदे कबुलियतनामा; बाढीले भत्काएका सडक अमर्मत</h3>
-      <p><span class="lbl">समस्या के हो:</span> वनहरा–दोदा नदीको बाढीबाट बर्सेनि पीडित परिवारले “वनहरा–दोदा नदी बाढीपीडित सङ्घर्ष समिति” गठन गरी चुनावी उम्मेदवारलाई आठ बुँदे कबुलियतनामामा हस्ताक्षर गराएर मात्र मत दिने निर्णय गरेका थिए। “विगतमा मौखिक प्रतिबद्धता सबैले गरे, चुनावपछि कोही फर्केनन्” भन्ने पीडित लक्ष्मण रानाको भनाइ छ। सोही समाचारअनुसार <b>बाढीले भत्काएका सडक त्यसबेलासम्म मर्मत नहुँदा</b> बासिन्दाले निकै सास्ती खेपेका थिए; गत असोजको बाढीबाट २७ भन्दा बढी परिवार विस्थापित भएका र झोलुङ्गे पुल भत्किएपछि अस्थायी काठको पुलबाट आवतजावत भइरहेको थियो (हेर्नुहोस् V1)।</p>
-      <p><span class="lbl">कहाँ:</span> वडा १२ का दोदा तटीय बस्तीहरू — कबुलियतनामामा तिल्की, दुवाहा, आमघाट, दम्मलपट्टी, अग्लिपट्टी, बडवैका (स्रोतकै हिज्जेअनुसार) उल्लेख छन्।</p>
-      <p><span class="lbl">कहिले:</span> मंसिर २०७९ को निर्वाचनअघि (प्रशासन समाचार, 7 November 2022)।</p>
-      <p><span class="lbl">कबुलियतनामाका मुख्य बुँदा (पीडित पक्षको माग):</span> महाकाली नदीको जस्तै गुरुयोजना बनाई बलियो ढुङ्गाको तटबन्ध निर्माण (तीन वर्षभित्र गर्न नसके जनप्रतिनिधि पदबाट राजीनामा); बाढीपीडित क्षेत्रलाई मन्त्रिपरिषद्बाट बाढीजन्य विपद् सङ्कट क्षेत्र घोषणा; वातावरणीय प्रभाव मूल्याङ्कन बिना र समुदायको सहमति बिना वनहरा–दोदामा बालुवा उठाउन नपाइने व्यवस्था; विजयी/पराजित उम्मेदवारले हरेक छ महिनामा बस्तीमा आएर गुनासो सुन्ने; हरेक समुदायमा कम्तीमा पाँच युवालाई सहुलियत कर्जा; अति विपन्न थारु युवालाई सीपमूलक तालिम; किसानलाई मल/प्राविधिक सेवा र कृषि उपज खरिदबिक्री केन्द्र।</p>
-      <p><span class="lbl">हालको अवस्था:</span> मागहरू पूरा भए/नभएको पछिल्लो सार्वजनिक लेखाजोखा यस स्रोतमा छैन; तटबन्ध र पुलतर्फका पछिल्ला कामका लागि C1 र C4 हेर्नुहोस्।</p>
-      <p style="margin-bottom:0"><span class="lbl">स्रोत:</span> <a href="https://prasashan.com/2022/11/07/368863/" target="_blank" rel="noopener">समाचार — prasashan.com ↗</a></p>
-      </div>
-      <div class="ps-card" data-ps="C8">
-      <h3>C8. जंगली हात्ती — मरघटिया र वैशाखा शिविरमा घर, अन्न र गहुँबालीमा क्षति</h3>
-      <p><span class="lbl">समस्या के हो:</span> शुक्लाफाँटा राष्ट्रिय निकुञ्जबाट बस्तीमा पसेको हात्तीको बथानले घर भत्काउनुका साथै अन्नपात र गहुँबाली नष्ट गर्न थालेपछि स्थानीय चिन्तित बनेका छन्। मरघटिया शिविरकी देवकी राना र उनका श्रीमान् दानसिंह राना राति हात्ती घरमै पसेपछि भागेर ज्यान जोगाएका थिए; हात्तीले घरमा भर्खरै भित्राएको दुई बोरा चामल, दश किलो मसुरको दाल र पाँच किलो हल्दी खाएर नष्ट पारेको देवकीको भनाइ छ। वैशाखा शिविरमा किसान विखलु चौधरीको दश कठ्ठा जग्गाको गहुँबाली नष्ट भएको र आठ जना किसानको झण्डै दुई बिघा गहुँ चार दिनमै सखाप भएको समाचारमा उल्लेख छ — हात्ती साँझ पर्नासाथ खेतमा पसी बिहानपख मात्र निकुञ्ज फर्किने गरेको छ।</p>
-      <p><span class="lbl">कहाँ:</span> मरघटिया शिविर र वैशाखा शिविर, शुक्लाफाँटा–१२ (निकुञ्जसँग सटिएका बस्ती)</p>
-      <p><span class="lbl">कहिलेदेखि:</span> हरेक वर्ष दोहोरिने समस्या; यो समाचार फेब्रुअरी २०२६ (माघ–फागुन २०८२) को हो — त्यसबेला “पछिल्ला दिनयता” क्षति भइरहेको थियो।</p>
-      <p><span class="lbl">हालको अवस्था:</span> <span class="ps-st">जारी</span> वडा कार्यालय र निकुञ्ज प्रशासनमा जानकारी गराइए पनि प्रभावकारी पहल नभएको स्थानीय अवज सिंह धामीको गुनासो छ; “रातभरि त्रासमै बस्नुपरेको छ” भन्ने उनको भनाइ छ। समयमै प्रभावकारी कदम नचालिए ठूलो मानवीय क्षति निम्तिन सक्ने जोखिम स्थानीयले औँल्याएका छन्।</p>
-      <p><span class="lbl">स्थानीयको माग (आधिकारिक योजना होइन):</span> हात्ती नियन्त्रणका लागि <b>विद्युतीय तारबार, सोलार बत्ती र सायरन जडान</b>; मानव–वन्यजन्तु द्वन्द्व न्यूनीकरणका लागि दीर्घकालीन योजना। बस्तीका अगुवा सुम्ला रानाले “संरक्षणसँगै सुरक्षाको भरपर्दो व्यवस्था हुनुपर्छ” भनेका छन्।</p>
-      <p style="margin-bottom:0"><span class="lbl">स्रोत:</span> <a href="https://khabarhub.com/2026/02/934756/" target="_blank" rel="noopener">समाचार (रासस) — khabarhub.com ↗</a></p>
-      </div>
-      <div class="ps-card" data-ps="C9">
-      <h3>C9. हात्ती आक्रमणबाट वडा १२ का दम्पतीको मृत्यु (कात्तिक २०७८)</h3>
-      <p><span class="lbl">समस्या के हो:</span> जंगली हात्तीले बुधबार <b>वडा नं. १२ का दम्पती ध्वजबहादुर कार्की र मथुरा कार्कीको ज्यान लिएपछि</b> यस क्षेत्रका बासिन्दा त्रसित भएका थिए। हात्तीले किसानका खेतमा छिरेर धानबाली, उखुलगायत नोक्सानी गर्नुका साथै मानवीय क्षति गर्न थालेपछि भगाउन सुरक्षाकर्मी परिचालन गरिएको समाचारमा उल्लेख छ। प्रत्येक वर्ष भारतको दुधुवा नेसनल पार्क हुँदै हात्तीको बथान यहाँ आइपुग्ने र पुरानो प्राकृतिक बाटो (करिडोर) मासिँदा बढी नोक्सानी हुने विज्ञहरूको भनाइ छ।</p>
-      <p><span class="lbl">कहाँ:</span> शुक्लाफाँटा नगरपालिका वडा १२ (दम्पतीको बसोबास वडा); हात्ती प्रभावित वडाहरू — १, २, ३, ४, ५, ८, ११ र १२।</p>
-      <p><span class="lbl">कहिले:</span> कात्तिक २०७८ (अनलाइनखबर समाचार, ४ कात्तिक)।</p>
-      <p><span class="lbl">त्यसबेला के भयो:</span> नगरप्रमुख दिलबहादुर ऐरका अनुसार प्रहरी, सशस्त्र प्रहरी र निकुञ्ज सुरक्षार्थ नेपाली सेनासहित सुरक्षा निकायका <b>२५ जनाको संयुक्त टोली</b> परिचालन गरिएको थियो; प्रमुख संरक्षण अधिकृत डिलबहादुर पुर्जामगरका अनुसार मध्यवर्ती क्षेत्रमा आगो बाल्ने व्यवस्था, स्थानीयलाई सजग बनाउने र इलेक्ट्रिक फेन्सिङ व्यवस्थित पार्ने काम भइरहेको थियो।</p>
-      <p><span class="lbl">नोट (स्रोत भिन्नता):</span> यस प्रविष्टिको मूल सूचीमा यो घटना “डिलासैनी टोल” र “रु १० लाख राहत” सँग जोडिएको थियो, तर <b>माथिको अनलाइनखबर समाचारमा टोलको नाम वा राहत रकम उल्लेख छैन</b> — त्यसैले ती दुई विवरण यहाँ पुष्टि भएको रूपमा लेखिएको छैन। समाचारले पुष्टि गर्ने कुरा: मृतक दम्पती वडा १२ का ध्वजबहादुर कार्की र मथुरा कार्की हुन्।</p>
-      <p style="margin-bottom:0"><span class="lbl">स्रोत:</span> <a href="https://www.onlinekhabar.com/2021/10/1028134/" target="_blank" rel="noopener">समाचार — onlinekhabar.com ↗</a></p>
-      </div>
-      <div class="ps-card" data-ps="C10">
-      <h3>C10. कलुवापुर–बेलौरी सडक खण्ड जीर्ण — पछि निर्माण पुनः सुरु (RCM Television)</h3>
-      <p><span class="lbl">समस्या के हो:</span> RCM Television को Reel मा कालागौडी–चानदेव जोड्ने सडक (कलुवापुर–बेलौरी खण्ड, कञ्चनपुर) वर्षौंदेखि जीर्ण रहेको, बर्खामा सडकभरि खाल्डामा पानी जमेर “पोखरी” बन्ने र आवागमन कठिन तथा जोखिमपूर्ण हुने देखाइएको छ; टिप्पणीहरूमा स्थानीयले जनप्रतिनिधिसँग तत्काल मर्मतको माग गरेका छन्।</p>
-      <p><span class="lbl">कहाँ:</span> कलुवापुर–बेलौरी सडक खण्ड (कालागौडी–चानदेव जोड्ने बाटो) — वडा १२ को मुख्य बाहिरी सम्पर्क मार्गमध्ये एक।</p>
-      <p><span class="lbl">हालको अवस्था:</span> <span class="ps-st">आंशिक प्रगति</span> पछिल्लो RCM Reel (1 December 2026) मा अधुरो निर्माण कार्य पुनः सुरु भएको, ग्रेडर र रोलरले काम गरिरहेको र सहज यात्राको अपेक्षा गरिएको देखाइएको छ; तर टिप्पणी गर्ने अधिकांश स्थानीयले ग्राभेल मात्र पर्याप्त नभएको भन्दै पूर्ण कालोपत्रेको माग र काम पूरा हुनेमा शंका व्यक्त गरेका छन्। काम सम्पन्न भएको पुष्टि छैन।</p>
-      <div class="rcm-embed"><iframe class="vid" src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F998394799649204%2F&show_text=false&width=560" loading="lazy" title="समुदायको आवाज — RCM Television Reel, 10 July 2026 — कलुवापुर–बेलौरी सडक खण्ड जीर्ण" sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox" referrerpolicy="no-referrer" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" allowfullscreen></iframe></div>
-      <div class="rcm-embed"><iframe class="vid" src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1172918261839973%2F&show_text=false&width=560" loading="lazy" title="समुदायको आवाज — RCM Television Reel, 1 December 2026 — निर्माण पुनः सुरु" sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox" referrerpolicy="no-referrer" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" allowfullscreen></iframe></div>
-      <p style="margin-bottom:0"><span class="lbl">स्रोत:</span> समुदायको आवाज — RCM Television · <a href="https://www.facebook.com/reel/998394799649204/" target="_blank" rel="noopener">सामुदायिक स्रोत (RCM Television Reel, 10 July 2026) — facebook.com ↗</a> · <a href="https://www.facebook.com/reel/1172918261839973/" target="_blank" rel="noopener">सामुदायिक स्रोत (RCM Television Reel, 1 December 2026) — facebook.com ↗</a></p>
-      </div>
-      <div class="ps-card" data-ps="C11">
-      <h3>C11. दुवाहा जाने बाटोमा सामान्य वर्षामै डुबान — कल्भर्ट छैन (RCM Television)</h3>
-      <p><span class="lbl">समस्या के हो:</span> RCM Television को फिल्ड रिपोर्टअनुसार शुक्लाफाँटा–१२ दुवाहा जाने बाटो सामान्य वर्षामा पनि डुबानमा पर्छ — वरपरका धानखेत र कच्ची सडक जलमग्न हुँदा आवागमन नै ठप्प हुन्छ। भिडियोमा स्थानीय र पदाधिकारीले डुबेको खण्ड निरीक्षण गरिरहेको देखिन्छ र <b>कल्भर्ट निर्माण नै समाधान</b> भएको अन-स्क्रिन माग राखिएको छ; टिप्पणीहरूमा पनि हल्का वर्षामै बाटो बन्द हुने गुनासो र कल्भर्ट बनाउन माग गरिएको छ।</p>
-      <p><span class="lbl">कहाँ:</span> दुवाहा जाने बाटो, शुक्लाफाँटा–१२</p>
-      <p><span class="lbl">कहिले:</span> RCM Television Reel, 23 July 2026 (साउन २०८३)।</p>
-      <p><span class="lbl">हालको अवस्था:</span> <span class="ps-st">असमाधान</span> स्रोतमा कल्भर्ट बनेको वा योजना स्वीकृत भएको उल्लेख छैन; माग स्थानीय/सामुदायिक तहबाट उठेको अवस्था हो।</p>
-      <p><span class="lbl">💡 सुझाव (आधिकारिक योजना होइन):</span> डुबान खण्डमा कल्भर्ट/नाली निर्माण — यो Reel मा उठेको स्थानीय माग हो, स्वीकृत योजना होइन।</p>
-      <div class="rcm-embed"><iframe class="vid" src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1519789099280767%2F&show_text=false&width=560" loading="lazy" title="समुदायको आवाज — RCM Television Reel, 23 July 2026 — दुवाहा जाने बाटोमा डुबान" sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox" referrerpolicy="no-referrer" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" allowfullscreen></iframe></div>
-      <p style="margin-bottom:0"><span class="lbl">स्रोत:</span> समुदायको आवाज — RCM Television · <a href="https://www.facebook.com/reel/1519789099280767/" target="_blank" rel="noopener">सामुदायिक स्रोत (RCM Television Reel) — facebook.com ↗</a></p>
-      </div>
-      <div class="ps-card" data-ps="C12">
-      <h3>C12. आरक्षपीडित पुनःस्थापना दुई दशकभन्दा बढीदेखि अधुरो</h3>
-      <p><span class="lbl">समस्या के हो:</span> शुक्लाफाँटा आरक्ष (हाल राष्ट्रिय निकुञ्ज) विस्तारका क्रममा २०५८ सालमा विस्थापित भएका परिवारको व्यवस्थापन/पुनःस्थापना दुई दशकभन्दा बढी बितिसक्दा पनि भएको छैन। ऐलानी जग्गामा बसोबास गरिरहेका २ हजार ३७३ परिवारमध्ये केहीलाई सट्टा जग्गा दिइए पनि बाँकी ढक्का, बेलडाँडी, तारापुरलगायतका शिविरमा छन्; उनीहरूको नागरिकता, बसोबासको ठेगाना, शिक्षा र स्वास्थ्यको पहुँच अझै सुनिश्चित छैन। शुक्लाफाँटा नगरपालिकाको ढक्का शिविरका ६ सयभन्दा बढी परिवार सडक, बिजुली, खानेपानीजस्ता आधारभूत सुविधाविहीन अवस्थामा छन्।</p>
-      <p><span class="lbl">कहाँ:</span> कञ्चनपुरका चार स्थानीय तह (शुक्लाफाँटा नगरपालिकासहित) — वडा १२ का शिविर बस्तीहरू (जस्तै मरघटिया/वैशाखा शिविर क्षेत्र) समेत यसै समस्यासँग जोडिएका छन्। (दायरा: यो नगरपालिका-व्यापी/बहु-पालिका समस्या हो।)</p>
-      <p><span class="lbl">कहिलेदेखि:</span> २०५८ सालको विस्थापनदेखि; त्यसयता <b>३३ वटा आयोग</b> बने — अगुवा कर्णबहादुर चन्दका अनुसार “३३ वटा आयोगको ढोका ढक्ढक्यायौँ, तर जीवन फेरिएन।”</p>
-      <p><span class="lbl">हालको अवस्था:</span> <span class="ps-st">अधुरो</span> सुरेन्द्र बम नेतृत्वको आयोगले प्रतिपरिवार १० कट्ठा जग्गा वा रु ६० लाख क्षतिपूर्तिको सिफारिस गरे पनि कार्यान्वयन भएन; ठाकुरप्रसाद शर्मा नेतृत्वको आयोगले १ हजार ४८० परिवारलाई पुनःस्थापनाको सिफारिस गरेको थियो भने हाल २ हजार ४८० भन्दा बढी परिवारले आफू आरक्षपीडित भएको दाबी गरिरहेका छन्। पछिल्लो आयोग उच्च अदालतका पूर्वन्यायाधीश जयानन्द पनेरुको नेतृत्वमा गठन गरिएको भए पनि विस्थापितलाई प्रत्यक्ष फाइदा देखिएको छैन भनी समाचारमा उल्लेख छ।</p>
-      <p><span class="lbl">पीडितका माग (आधिकारिक योजना होइन):</span> प्रतिपरिवार दश कट्ठा जग्गा, २०५८ देखि हालसम्म (२४ वर्ष) को क्षतिपूर्ति, खोसिएको सम्पत्तिको मुआब्जा, शिक्षा/स्वास्थ्य/विद्युत्/खानेपानीको ग्यारेन्टी।</p>
-      <p><span class="lbl">नोट (स्रोत भिन्नता):</span> मूल सूचीमा “२५ वर्षदेखि अधुरो” भनिएको थियो; रातोपाटी समाचारले “दुई दशक” भनेको छ र पीडितको मागमा “२४ वर्षको क्षतिपूर्ति” उल्लेख छ — त्यसैले यहाँ स्रोतअनुसारकै अवधि लेखिएको छ।</p>
-      <p style="margin-bottom:0"><span class="lbl">स्रोत:</span> <a href="https://www.ratopati.com/story/491077/shuklaphanta-reserve-victims-have-been-waiting-for-management-for-two-decades" target="_blank" rel="noopener">समाचार (रातोपाटी, प्रकाशित 2025-05-21) — ratopati.com ↗</a></p>
-      </div>
-      <div class="ps-card" data-ps="C13">
-      <h3>C13. सुकुमबासी व्यवस्थापन — नगरमा ३०२ निवेदन</h3>
-      <p><span class="lbl">समस्या के हो:</span> नगरपालिकामा सुकुमबासी व्यवस्थापन एउटा प्रमुख चुनौतीका रूपमा रहेको नगर प्रमुख रणबहादुर महराले गोरखापत्रसँगको कुराकानीमा बताएका छन् — “सुकुमवासी हौँ, व्यवस्थापन गर्नुपर्‍यो भनेर <b>३०२ जनाको निवेदन</b> परेको छ।” सोही कुराकानीमा उनले शुक्लाफाँटा आरक्षबाट हटाइएकाहरू पनि अलपत्र रहेको र उनीहरूको समस्या समाधानका लागि संघीय सरकारलाई दबाब दिइरहेको बताएका छन् (हेर्नुहोस् C12)।</p>
-      <p><span class="lbl">कहाँ:</span> शुक्लाफाँटा नगरपालिका-व्यापी (वडा १२ का शिविर/बगर किनारका बसोबाससमेत)।</p>
-      <p><span class="lbl">हालको अवस्था:</span> <span class="ps-st">प्रक्रियामा/अनिर्णीत</span> निवेदन परेको र संघीय सरकारलाई दबाब दिइरहेको भन्नेबाहेक व्यवस्थापन सम्पन्न भएको पुष्टि स्रोतमा छैन। नगर प्रमुखले बजेट अपर्याप्तताले अपेक्षाअनुसार काम गर्न नपाएको पनि सोही अन्तर्वार्तामा बताएका छन्।</p>
-      <p style="margin-bottom:0"><span class="lbl">स्रोत:</span> <a href="https://gorkhapatraonline.com/news/93951" target="_blank" rel="noopener">समाचार/अन्तर्वार्ता (गोरखापत्र) — gorkhapatraonline.com ↗</a></p>
-      </div>
-      <div class="ps-card" data-ps="C14">
-      <h3>C14. कालागौडी–लालझाडी वनहरा पुल/कल्भर्ट योजनामा रु १,००० मात्र बजेट</h3>
-      <p><span class="lbl">समस्या के हो:</span> सुदूरपश्चिम प्रदेश सरकारले आफ्नै घोषणा (रु २५ लाखभन्दा कमका योजना नराख्ने) विपरीत आ.व. २०८२/८३ को बजेटमा ९१ शीर्षकका योजनामा रु १,००० का दरले बजेट छुट्याएको अनलाइनखबरले लेखेको छ। रु १,००० बजेट पाउने योजनाहरूको सूचीमा <b>“कन्चनपुर शुक्लाफाँटा १२ कालागौडी र लालझाडी ४ मोटरघाट जोड्ने बनहरा नदि पुल / कल्भर्ट निर्माण”</b> पनि परेको छ — अर्थात् वडा १२ लाई लालझाडीसँग जोड्ने वनहरा पुल/कल्भर्टका लागि नाममात्रको बजेट।</p>
-      <p><span class="lbl">कहाँ:</span> वनहरा नदी — कालागौडी (शुक्लाफाँटा–१२) र मोटरघाट (लालझाडी–४) जोड्ने खण्ड।</p>
-      <p><span class="lbl">कहिले:</span> प्रदेश बजेट आ.व. २०८२/८३ (अनलाइनखबर समाचार, ५ असार २०८२)।</p>
-      <p><span class="lbl">हालको अवस्था:</span> <span class="ps-st">टोकन बजेट</span> आर्थिक मामिलामन्त्री बहादुरसिंह थापाले यस्ता साना रकमलाई “कम्प्युटरको प्राविधिक त्रुटि” भन्दै रु १० लाखभन्दा तलका योजना नराखिएको र ती कार्यान्वयन नहुने बताएका छन्; आर्थिक मामिला राज्यमन्त्री प्रकाशबहादुर बमले भने पछि रकमान्तर गर्न सजिलो होस् भनेर थोरै बजेट राखिएको हुन सक्ने बताएका छन्। दुवै भनाइ समाचारमै छन् — वडा १२ को उक्त पुल/कल्भर्टका लागि वास्तविक (पर्याप्त) बजेट विनियोजन भएको पुष्टि छैन।</p>
-      <p style="margin-bottom:0"><span class="lbl">स्रोत:</span> <a href="https://www.onlinekhabar.com/2025/06/1706353/" target="_blank" rel="noopener">समाचार — onlinekhabar.com ↗</a></p>
-      </div>
-      <p class="ps-note">नयाँ समस्याहरू सार्वजनिक रूपमा दस्तावेज भएपछि यहाँ थपिँदै जानेछन्।</p>
-    </div>
-    </details>
-
-    <details class="folder" id="fldPsFuture">
-    <summary><span>🔮 भविष्यमा आउन सक्ने सम्भावित समस्या</span><span class="n">४ वटा</span></summary>
-    <div class="fbody">
-      <div class="ps-card" data-ps="F1">
-      <h3>F1. (सम्भावित) मनसुनमा बाढी/डुबानको जोखिम हरेक वर्ष दोहोरिने</h3>
-      <p><span class="lbl">आधार:</span> वडा १२ का बस्तीहरू वनहरा, दोदा र स्याली नदी किनारमा छन् र बाढी/कटान/विस्थापनको इतिहास दोहोरिएको छ (हेर्नुहोस् V1, C3, C6, C7)। जिल्ला तहमा हरेक मनसुनअघि पूर्वतयारी गरिनुले नै जोखिम नियमित रहेको देखाउँछ: जिल्ला विपद् व्यवस्थापन समितिले ‘मनसुन पूर्व तयारी तथा विपद प्रतिकार्य योजना २०८२’ अद्यावधिक गरी साउन १ गतेदेखि लागू गरेको र सशस्त्र प्रहरी बल नं. ३५ गणले जिल्लाका ६ स्थानमा विपद् बेस क्याम्प खडा गरेकोमा <b>एउटा शुक्लाफाँटा–१२ कालागौडीमै</b> रहेको (प्रति क्याम्प १० जनशक्ति) गोरखापत्रले लेखेको छ। त्यसैगरी भारी वर्षाको पूर्वानुमानका बेला शुक्लाफाँटा नगरपालिकाले स्याली, सुनबरा, वनहरा र दोदा किनारका बासिन्दालाई विशेष सतर्कता अपनाउन सूचना जारी गरेको अर्को समाचारमा उल्लेख छ।</p>
-      <p><span class="lbl">सम्भावित असर:</span> <span class="ps-st">सम्भावित</span> तटबन्ध र पुलका काम (C1, C4) पूरा नहुन्जेल वा अपुग रहेसम्म आगामी मनसुनहरूमा पनि डुबान, कटान र अस्थायी विस्थापन दोहोरिन सक्ने — यो विगतको ढाँचा र आधिकारिक पूर्वतयारीमा आधारित <b>सम्भावित</b> मूल्याङ्कन हो, भएको घटना होइन।</p>
-      <p style="margin-bottom:0"><span class="lbl">स्रोत:</span> <a href="https://gorkhapatraonline.com/news/159913" target="_blank" rel="noopener">समाचार — gorkhapatraonline.com ↗</a> · <a href="https://gorkhapatraonline.com/news/224164" target="_blank" rel="noopener">समाचार — gorkhapatraonline.com ↗</a></p>
-      </div>
-      <div class="ps-card" data-ps="F2">
-      <h3>F2. (सम्भावित) तटबन्ध नपुगेका किनारमा स्याली कटान जारी रहने</h3>
-      <p><span class="lbl">आधार:</span> C4 को तटबन्ध कार्यक्रमले चार वडामा जम्मा ४१० मिटर (वडा १२ मा १२५ मिटर) मात्र समेट्छ, जबकि स्यालीको कटान त्यसभन्दा लामो किनारमा भइरहेको छ — मरघटियामै तीन वर्षमा झण्डै चार बिघा जग्गा बगेको (C3) र पहिले बनेको रु १५ लाखको तटबन्ध दुई महिनामै भत्किएको अनुभव छ।</p>
-      <p><span class="lbl">सम्भावित असर:</span> <span class="ps-st">सम्भावित</span> तटबन्ध नपुगेका खण्डहरूमा आगामी बर्खाहरूमा पनि जग्गा कटान र बस्तीतर्फ नदी सर्ने जोखिम कायम रहने — <b>सम्भावित</b> मूल्याङ्कन।</p>
-      <p><span class="lbl">💡 सुझाव (आधिकारिक योजना होइन):</span> बाँकी जोखिमयुक्त खण्डहरूको पहिचान गरी क्रमिक रूपमा तटबन्ध विस्तार — यो सुझाव हो, आधिकारिक योजना होइन।</p>
-      <p style="margin-bottom:0"><span class="lbl">स्रोत:</span> <a href="https://hindi.ratopati.com/story/6188/embankments-to-be-constructed-at-four-places-on-the-syali-river-to-minimize-potential-damage" target="_blank" rel="noopener">समाचार (रासस, रातोपाटी हिन्दी संस्करण) — hindi.ratopati.com ↗</a> · <a href="https://www.ajakoartha.com/story/58169" target="_blank" rel="noopener">समाचार — ajakoartha.com ↗</a></p>
-      </div>
-      <div class="ps-card" data-ps="F3">
-      <h3>F3. (सम्भावित) बाली पाक्ने बेला हात्ती क्षति दोहोरिने</h3>
-      <p><span class="lbl">आधार:</span> C8 कै समाचारमा स्थानीयले भनेका छन् — निकुञ्जसँग सटिएका मरघटिया र वैशाखा शिविरमा <b>हरेक वर्ष</b> हात्तीले बालीनाली र भौतिक संरचनामा क्षति पुर्‍याउने समस्या दोहोरिन्छ र <b>बाली पाक्ने समयमा हात्तीको आवतजावत झन् बढ्छ</b>। २०७८ मा मानवीय क्षति नै भइसकेको छ (C9)।</p>
-      <p><span class="lbl">सम्भावित असर:</span> <span class="ps-st">सम्भावित</span> विद्युतीय तारबार, सोलार बत्ती, सायरनजस्ता स्थानीयले मागेका उपाय प्रभावकारी रूपमा नजोडिएसम्म आगामी बाली मौसमहरूमा पनि क्षति — र मानवीय जोखिम — दोहोरिन सक्ने <b>सम्भावित</b> मूल्याङ्कन।</p>
-      <p style="margin-bottom:0"><span class="lbl">स्रोत:</span> <a href="https://khabarhub.com/2026/02/934756/" target="_blank" rel="noopener">समाचार (रासस) — khabarhub.com ↗</a></p>
-      </div>
-      <div class="ps-card" data-ps="F4">
-      <h3>F4. (सम्भावित) नदी किनार र जोखिम क्षेत्रको जग्गा/मापदण्ड विवाद</h3>
-      <p><span class="lbl">आधार:</span> वडा १२ का धेरै बस्ती नदी किनार, बगर र निकुञ्ज छेउमा छन् र तिनको बसोबासको कानुनी हैसियत नै अनिश्चित छ (हेर्नुहोस् C12, C13)। संघीय तहमा सरकारले ‘भूमिसम्बन्धी केही नेपाल ऐनलाई संशोधन गर्न बनेको विधेयक २०८३’ सार्वजनिक गरेको छ, जसमा नदी किनार, वन क्षेत्र, सडक मापदण्डभित्र वा अन्य जोखिमयुक्त स्थानमा बसोबास गरिरहेका भूमिहीन दलित र सुकुमवासीलाई <b>अन्यत्र बसोबासको व्यवस्था मिलाउनुपर्ने बाध्यकारी प्रावधान</b> र त्यस्ता जोखिमयुक्त जग्गा वितरण नगर्ने व्यवस्था प्रस्तावित छ (भदौ २०८३ मा रायका लागि सार्वजनिक; ऐन बनिसकेको छैन)। यस्तो व्यवस्था लागू भए वडा १२ का किनारबस्तीहरूको जग्गा/मापदण्ड र स्थानान्तरणबारे विवाद र अन्योल बढ्न सक्ने <b>सम्भावित</b> जोखिम छ।</p>
-      <p><span class="lbl">नोट (असत्यापित अंश):</span> <b>असत्यापित:</b> यस प्रविष्टिको मूल सूचीमा यो प्रविष्टि नगरपालिकाको “सरकारी/सार्वजनिक/सामुदायिक जग्गा संरक्षण कार्यविधि २०८३” (shuklaphantamun.gov.np को PDF) मा आधारित भनिएको थियो, जसले दोदासम्मको क्षेत्रलाई अति जोखिम क्षेत्र परिभाषित गरेको दाबी थियो। <b>यस पुनःजाँचमा उक्त PDF को ठ्याक्कै URL नगरपालिकाको वेबसाइट र वेब खोजबाट फेला पार्न/प्रमाणित गर्न सकिएन</b> — त्यसैले त्यो दाबी यहाँ पुष्टि भएको रूपमा लेखिएको छैन; माथिको आधार प्रमाणित संघीय विधेयकसम्बन्धी समाचारमा आधारित छ।</p>
-      <p style="margin-bottom:0"><span class="lbl">स्रोत:</span> <a href="https://www.onlinekhabar.com/2026/09/2011853/62-year-old-land-act-being-changed-to-relocate-risky-settlements" target="_blank" rel="noopener">समाचार — onlinekhabar.com ↗</a> · <span>(असत्यापित) नगरपालिकाको कार्यविधि PDF — shuklaphantamun.gov.np, ठ्याक्कै URL अप्रमाणित</span></p>
-      </div>
-    </div>
-    </details>
   </section>
 </main>
 
@@ -2940,28 +2368,6 @@ try{var __th=localStorage.getItem('ward12Theme');if(__th){document.documentEleme
 
 <!-- ============ 🎵 तैरिरहेको भजन प्लेयर — सबै दृश्यहरूबाहिर, त्यसैले खण्ड फेरिए पनि गीत बजिरहन्छ ============ -->
 <button class="bhajan-fab" id="bhajanFab" type="button" aria-label="भजन / मन्त्र प्लेयर खोल्नुहोस्" aria-expanded="false" aria-controls="bhajanPanel">🎵</button>
-<!-- ============ 🧭 Floating scroll-navigation बटन (P12) — सबै दृश्यहरूबाहिर; माथिल्लो आधामा ↓ (तल), तल्लो आधामा ↑ (माथि) ============ -->
-<button class="scroll-nav-fab" id="scrollNavFab" type="button" aria-label="तल जानुहोस्" title="तल जानुहोस्">↓</button>
-<script>
-(function(){
-  var btn=document.getElementById('scrollNavFab');if(!btn)return;
-  var down=true,ticking=false;
-  function maxScroll(){var d=document.documentElement;return Math.max(0,(d.scrollHeight||0)-((window.innerHeight)||d.clientHeight||0));}
-  function update(){
-    ticking=false;
-    var y=window.pageYOffset||document.documentElement.scrollTop||0;
-    down=y<(maxScroll()/2);
-    var arrow=down?'\u2193':'\u2191',label=down?'तल जानुहोस्':'माथि जानुहोस्';
-    if(btn.textContent!==arrow)btn.textContent=arrow;
-    if(btn.getAttribute('aria-label')!==label){btn.setAttribute('aria-label',label);btn.title=label;}
-  }
-  function onScroll(){if(!ticking){ticking=true;if(window.requestAnimationFrame)window.requestAnimationFrame(update);else update();}}
-  window.addEventListener('scroll',onScroll,{passive:true});
-  window.addEventListener('resize',onScroll);
-  btn.addEventListener('click',function(){window.scrollTo({top:down?maxScroll():0,behavior:'smooth'});});
-  update();
-})();
-</script>
 <div class="bhajan-panel hidden" id="bhajanPanel" role="dialog" aria-label="भजन / मन्त्र प्लेयर">
   <div class="bp-head"><b>🎵 भजन / मन्त्र सुन्नुहोस्</b><button class="bp-close" id="bhajanClose" type="button" aria-label="प्लेयर बन्द गर्नुहोस् (गीत बजिरहन्छ)">✕</button></div>
   <div class="bp-resume hidden" id="bpResumeBar"></div>
@@ -3120,15 +2526,15 @@ document.getElementById('tickerBtn').addEventListener('click',function(){
 /* ---------- Services (नागरिक बडापत्र) ---------- */
 var FEE="शुल्क र लाग्ने समय: कार्यालयमा बुझ्नुहोस् (सेवा अनुसार फरक हुन सक्छ)।";
 var SERVICES=[
- {t:"नागरिकता सिफारिस",docs:["अनुसूची-१ बमोजिमको आवेदन फाराममा वडाको सिफारिस (जिल्ला प्रशासन कार्यालय कञ्चनपुरको नागरिक वडापत्रअनुसार)","जन्म दर्ताको प्रमाणपत्र","बुबा र आमाको नागरिकताको प्रतिलिपि","हालसालै खिचिएको पासपोर्ट साइज फोटो","बसाइँसराइ भए बसाइँसराइ दर्ता प्रमाणपत्र"],steps:["आवश्यक कागजातसहित वडा कार्यालयमा निवेदन दिनुहोस्","कर्मचारीले कागजात जाँच गर्छन्","सिफारिस तयार भएपछि हस्ताक्षर/छापसहित प्राप्त गर्नुहोस्"]},
- {t:"नागरिकता प्रतिलिपि सिफारिस",docs:["अनुसूची-२ बमोजिमको आवेदन फाराममा वडाको सिफारिस (जिल्ला प्रशासन कार्यालयहरूको नागरिक वडापत्रअनुसार)","पुरानो नागरिकताको प्रतिलिपि वा नम्बर","हराएको भए प्रहरी मुचुल्का / सूचना","पासपोर्ट साइज फोटो"],steps:["प्रतिलिपिका लागि निवेदन दिनुहोस्","रेकर्ड जाँचपछि सिफारिस प्राप्त गर्नुहोस्"]},
+ {t:"नागरिकता सिफारिस",docs:["जन्म दर्ताको प्रमाणपत्र","बुबा र आमाको नागरिकताको प्रतिलिपि","हालसालै खिचिएको पासपोर्ट साइज फोटो","बसाइँसराइ भए बसाइँसराइ दर्ता प्रमाणपत्र"],steps:["आवश्यक कागजातसहित वडा कार्यालयमा निवेदन दिनुहोस्","कर्मचारीले कागजात जाँच गर्छन्","सिफारिस तयार भएपछि हस्ताक्षर/छापसहित प्राप्त गर्नुहोस्"]},
+ {t:"नागरिकता प्रतिलिपि सिफारिस",docs:["पुरानो नागरिकताको प्रतिलिपि वा नम्बर","हराएको भए प्रहरी मुचुल्का / सूचना","पासपोर्ट साइज फोटो"],steps:["प्रतिलिपिका लागि निवेदन दिनुहोस्","रेकर्ड जाँचपछि सिफारिस प्राप्त गर्नुहोस्"]},
  {t:"नाता प्रमाणित",docs:["निवेदकको नागरिकता प्रतिलिपि","नाता कायम हुने व्यक्तिहरूको नागरिकता / जन्म दर्ता","परिवारको विवरण खुल्ने कागजात"],steps:["नाता खुल्ने कागजातसहित निवेदन दिनुहोस्","जाँचपछि नाता प्रमाणित प्रमाणपत्र प्राप्त गर्नुहोस्"]},
  {t:"जन्म दर्ता",docs:["अस्पतालमा जन्मेको भए जन्म प्रमाणपत्र (Birth Notification)","घरमा जन्मेको भए स्वास्थ्य संस्था / महिला स्वास्थ्य स्वयंसेविकाको सिफारिस","बुबा र आमाको नागरिकता प्रतिलिपि","विवाह दर्ता प्रमाणपत्र"],steps:["जन्मेको ३५ दिनभित्र वडा कार्यालयमा फाराम भर्नुहोस्","कागजात जाँचपछि जन्म दर्ता प्रमाणपत्र प्राप्त गर्नुहोस्"]},
  {t:"मृत्यु दर्ता",docs:["मृतकको नागरिकता प्रतिलिपि","सूचना दिनेको नागरिकता प्रतिलिपि","अस्पतालमा मृत्यु भए मृत्यु प्रमाणपत्र"],steps:["मृत्यु भएको ३५ दिनभित्र वडा कार्यालयमा सूचना दिनुहोस्","जाँचपछि मृत्यु दर्ता प्रमाणपत्र प्राप्त गर्नुहोस्"]},
  {t:"विवाह दर्ता",docs:["दुलहा र दुलही दुवैको नागरिकता प्रतिलिपि","दुवैको जन्म दर्ता वा शैक्षिक प्रमाणपत्र","दुई जना साक्षीको नागरिकता प्रतिलिपि","पासपोर्ट साइज फोटो"],steps:["विवाह भएको ३५ दिनभित्र दुवै जना उपस्थित भई फाराम भर्नुहोस्","जाँचपछि विवाह दर्ता प्रमाणपत्र प्राप्त गर्नुहोस्"]},
  {t:"बसाइँसराइ दर्ता",docs:["परिवारका सबै सदस्यको नागरिकता / जन्म दर्ता प्रतिलिपि","आएको ठाउँको बसाइँसराइ प्रमाणपत्र","घरधनीको सहमति (भाडामा भए)"],steps:["पुरानो ठाउँबाट बसाइँसराइ प्रमाणपत्र लिएर आउनुहोस्","वडा कार्यालयमा दर्ता गरी नयाँ प्रमाणपत्र प्राप्त गर्नुहोस्"]},
- {t:"घरबाटो प्रमाणित",docs:["जग्गाधनी प्रमाणपुर्जा (लालपुर्जा) प्रतिलिपि","नागरिकता प्रतिलिपि","नक्सा पास / घरको विवरण","जग्गाको हालसालैको नापी नक्सा वा ट्रेस नक्सा (काठमाडौं महानगरपालिकाको नागरिक वडापत्रअनुसार)","चालु आर्थिक वर्षको मालपोत तिरेको रसिद"],steps:["कागजातसहित निवेदन दिनुहोस्","आवश्यक परे स्थलगत निरीक्षण हुन्छ","प्रमाणित पत्र प्राप्त गर्नुहोस्"]},
- {t:"चार किल्ला प्रमाणित",docs:["लालपुर्जा प्रतिलिपि","नागरिकता प्रतिलिपि","जग्गाको नक्सा (ब्लुप्रिन्ट)","मालपोत रसिद","सर्जमिन गरी बुझ्नुपर्ने भए साक्षी बस्ने ५ जनाको नागरिकता प्रतिलिपि (सूर्योदय नगरपालिकाको नागरिक वडापत्रअनुसार)"],steps:["निवेदन र कागजात बुझाउनुहोस्","नापी रेकर्डसँग जाँचपछि चार किल्ला प्रमाणित प्राप्त गर्नुहोस्"]},
+ {t:"घरबाटो प्रमाणित",docs:["जग्गाधनी प्रमाणपुर्जा (लालपुर्जा) प्रतिलिपि","नागरिकता प्रतिलिपि","नक्सा पास / घरको विवरण","चालु आर्थिक वर्षको मालपोत तिरेको रसिद"],steps:["कागजातसहित निवेदन दिनुहोस्","आवश्यक परे स्थलगत निरीक्षण हुन्छ","प्रमाणित पत्र प्राप्त गर्नुहोस्"]},
+ {t:"चार किल्ला प्रमाणित",docs:["लालपुर्जा प्रतिलिपि","नागरिकता प्रतिलिपि","जग्गाको नक्सा (ब्लुप्रिन्ट)","मालपोत रसिद"],steps:["निवेदन र कागजात बुझाउनुहोस्","नापी रेकर्डसँग जाँचपछि चार किल्ला प्रमाणित प्राप्त गर्नुहोस्"]},
  {t:"व्यवसाय दर्ता / सिफारिस",docs:["नागरिकता प्रतिलिपि","व्यवसाय रहने ठाउँको घरभाडा सम्झौता वा लालपुर्जा","पासपोर्ट साइज फोटो","अन्य निकायको इजाजत (आवश्यक भए)"],steps:["व्यवसायको विवरणसहित निवेदन दिनुहोस्","जाँचपछि दर्ता प्रमाणपत्र / सिफारिस प्राप्त गर्नुहोस्","प्रत्येक वर्ष नवीकरण गर्नुहोस्"]},
  {t:"सामाजिक सुरक्षा भत्ता",docs:["नागरिकता प्रतिलिपि","ज्येष्ठ नागरिक: उमेर खुलेको प्रमाण","एकल महिला / अपाङ्गता: सम्बन्धित परिचयपत्र","बैंक खाता विवरण","पासपोर्ट साइज फोटो"],steps:["लक्षित वर्गमा पर्ने प्रमाणसहित वडा कार्यालयमा फाराम भर्नुहोस्","सूचीकरणपछि बैंक खातामार्फत त्रैमासिक भत्ता प्राप्त गर्नुहोस्","प्रत्येक वर्ष नवीकरण गर्न नबिर्सनुहोस्"]},
  {t:"छात्रवृत्ति सिफारिस",docs:["विद्यार्थीको जन्म दर्ता / नागरिकता प्रतिलिपि","विद्यालयको सिफारिस पत्र","अभिभावकको नागरिकता प्रतिलिपि","आर्थिक अवस्था खुल्ने कागजात (आवश्यक भए)"],steps:["विद्यालयको पत्रसहित वडा कार्यालयमा निवेदन दिनुहोस्","जाँचपछि छात्रवृत्ति सिफारिस प्राप्त गर्नुहोस्"]}
@@ -3153,14 +2559,13 @@ SERVICES.forEach(function(s,i){
 
 
 /* ---------- विस्तृत सेवा सूची (नागरिक वडापत्र विस्तार) — छुट्टै समूहगत सूची; माथिका १२ सेवासँग नछोइएको ---------- */
-var NEW_SERVICES=[{"docs": ["निवेदन पत्र", "निवेदकको नागरिकता प्रमाणपत्रको प्रतिलिपि", "आवश्यक परे सर्जमिन मुचुल्का"], "group": "सिफारिस तथा प्रमाणित", "name": "जीवित रहेको सिफारिस", "steps": ["निवेदनसहित तोकिएका कागजातहरू वडा कार्यालयमा पेश गर्नुहोस्", "वडाध्यक्षबाट सम्बन्धित कर्मचारीलाई तोक आदेश हुन्छ", "निवेदन दर्ता हुन्छ", "तोकिएका कर्मचारीले आवश्यकता अनुसार सर्जमिन मुचुल्का / प्रतिवेदनसहित सिफारिस वा प्रमाणित तयार गर्छन्", "कार्यालयले तोकेको शुल्क बुझाउनुहोस् (शुल्क कार्यालयमा बुझ्नुहोस्)", "चलानी गरी प्रमाणपत्र / सिफारिस प्राप्त गर्नुहोस्"], "source": "आदर्श गाउँपालिकाको नागरिक वडापत्र (aadarshamun.gov.np) — वडा तर्फ"}, {"docs": ["निवेदन पत्र", "पति र पत्नी दुवैको नागरिकता प्रमाणपत्रको प्रतिलिपि", "विवाह दर्ता प्रमाणपत्रको प्रतिलिपि", "पति र पत्नी दुवै उपस्थित भई सनाखत गर्नुपर्ने", "बसाइँसराइ भई आएको हकमा बसाइँसराइ प्रमाणपत्रको प्रतिलिपि"], "group": "सिफारिस तथा प्रमाणित", "name": "विवाह प्रमाणित", "steps": ["निवेदन पत्रसहित माथिका कागजातहरू वडा कार्यालयमा पेश गर्नुहोस्", "पति र पत्नी दुवै जना कार्यालयमा उपस्थित भई सनाखत गर्नुहोस्", "कर्मचारीले विवाह दर्ता अभिलेखसँग कागजात जाँच गर्छन्", "आवश्यक परे सर्जमिन मुचुल्का तयार हुन्छ", "कार्यालयले तोकेको दस्तुर बुझाउनुहोस् (दस्तुर कार्यालयमा बुझ्नुहोस्)", "वडाध्यक्ष / वडा सचिवको हस्ताक्षर र छापसहित विवाह प्रमाणित पत्र प्राप्त गर्नुहोस्"], "source": "आदर्श गाउँपालिकाको नागरिक वडापत्र (aadarshamun.gov.np) — वडा तर्फ · प्रक्रिया: सूर्योदय नगरपालिका र सुनवल नगरपालिकाका नागरिक वडापत्रमा प्रकाशित वडा सेवाको मानक प्रक्रिया"}, {"docs": ["निवेदन पत्र", "नागरिकता प्रमाणपत्रको प्रतिलिपि र सनाखत", "संरक्षक वा अभिभावकले कार्यालयको रोहबरमा गरेको सनाखत पत्र"], "group": "सिफारिस तथा प्रमाणित", "name": "अविवाहित प्रमाणित", "steps": ["निवेदनसहित तोकिएका कागजातहरू वडा कार्यालयमा पेश गर्नुहोस्", "वडाध्यक्षबाट सम्बन्धित कर्मचारीलाई तोक आदेश हुन्छ", "निवेदन दर्ता हुन्छ", "तोकिएका कर्मचारीले आवश्यकता अनुसार सर्जमिन मुचुल्का / प्रतिवेदनसहित सिफारिस वा प्रमाणित तयार गर्छन्", "कार्यालयले तोकेको शुल्क बुझाउनुहोस् (शुल्क कार्यालयमा बुझ्नुहोस्)", "चलानी गरी प्रमाणपत्र / सिफारिस प्राप्त गर्नुहोस्"], "source": "आदर्श गाउँपालिकाको नागरिक वडापत्र (aadarshamun.gov.np) — वडा तर्फ"}, {"docs": ["निवेदन पत्र", "सम्बन्धित व्यक्तिको नागरिकता प्रमाणपत्रको प्रतिलिपि", "नाबालकको हकमा जन्म दर्ता प्रमाणपत्रको प्रतिलिपि", "बसाइँसराइ गरी आएको हकमा बसाइँसराइ दर्ता प्रमाणपत्रको प्रतिलिपि"], "group": "सिफारिस तथा प्रमाणित", "name": "जन्म मिति प्रमाणित", "steps": ["निवेदनसहित तोकिएका कागजातहरू वडा कार्यालयमा पेश गर्नुहोस्", "वडाध्यक्षबाट सम्बन्धित कर्मचारीलाई तोक आदेश हुन्छ", "निवेदन दर्ता हुन्छ", "तोकिएका कर्मचारीले आवश्यकता अनुसार सर्जमिन मुचुल्का / प्रतिवेदनसहित सिफारिस वा प्रमाणित तयार गर्छन्", "कार्यालयले तोकेको शुल्क बुझाउनुहोस् (शुल्क कार्यालयमा बुझ्नुहोस्)", "चलानी गरी प्रमाणपत्र / सिफारिस प्राप्त गर्नुहोस्"], "source": "आदर्श गाउँपालिकाको नागरिक वडापत्र (aadarshamun.gov.np) — वडा तर्फ"}, {"docs": ["निवेदन पत्र", "नागरिकता प्रमाणपत्रको प्रतिलिपि", "विषयसँग सम्बन्धित अन्य प्रमाण कागजातहरू"], "group": "सिफारिस तथा प्रमाणित", "name": "व्यक्तिगत विवरण प्रमाणित वा सिफारिस", "steps": ["निवेदनसहित तोकिएका कागजातहरू वडा कार्यालयमा पेश गर्नुहोस्", "वडाध्यक्षबाट सम्बन्धित कर्मचारीलाई तोक आदेश हुन्छ", "निवेदन दर्ता हुन्छ", "तोकिएका कर्मचारीले आवश्यकता अनुसार सर्जमिन मुचुल्का / प्रतिवेदनसहित सिफारिस वा प्रमाणित तयार गर्छन्", "कार्यालयले तोकेको शुल्क बुझाउनुहोस् (शुल्क कार्यालयमा बुझ्नुहोस्)", "चलानी गरी प्रमाणपत्र / सिफारिस प्राप्त गर्नुहोस्"], "source": "आदर्श गाउँपालिकाको नागरिक वडापत्र (aadarshamun.gov.np) — वडा तर्फ"}, {"docs": ["निवेदन पत्र", "नागरिकता प्रमाणपत्रको प्रतिलिपि", "बहालमा बसेको भए घरधनीको नागरिकता प्रमाणपत्रको प्रतिलिपि, घरबहाल सम्झौता पत्रको प्रतिलिपि र सर्जमिन मुचुल्का", "कर्मचारीको हकमा हाल कार्यरत रहेको कार्यालयको पत्र", "आफ्नै घर भए जग्गाधनी प्रमाणपुर्जा / घरधनीसँगको प्रमाण"], "group": "सिफारिस तथा प्रमाणित", "name": "स्थायी तथा अस्थायी बसोबास प्रमाणित", "steps": ["निवेदनसहित तोकिएका कागजातहरू वडा कार्यालयमा पेश गर्नुहोस्", "वडाध्यक्षबाट सम्बन्धित कर्मचारीलाई तोक आदेश हुन्छ", "निवेदन दर्ता हुन्छ", "तोकिएका कर्मचारीले आवश्यकता अनुसार सर्जमिन मुचुल्का / प्रतिवेदनसहित सिफारिस वा प्रमाणित तयार गर्छन्", "कार्यालयले तोकेको शुल्क बुझाउनुहोस् (शुल्क कार्यालयमा बुझ्नुहोस्)", "चलानी गरी प्रमाणपत्र / सिफारिस प्राप्त गर्नुहोस्"], "source": "आदर्श गाउँपालिकाको नागरिक वडापत्र (aadarshamun.gov.np) — वडा तर्फ (बसोबास प्रमाणित सिफारिस)"}, {"docs": ["निवेदन पत्र", "व्यक्तिगत संरक्षकको हकमा संरक्षक दिने र लिने दुवै व्यक्तिको नागरिकता प्रमाणपत्रको प्रतिलिपि", "संरक्षण पाउनेको नागरिकता / जन्म दर्ता वा परिचय खुल्ने कागजातको प्रतिलिपि", "नाता प्रमाणित प्रमाणपत्रको प्रतिलिपि", "संस्थागत संरक्षकको हकमा संस्थाको विधान वा नियमावलीको प्रतिलिपि", "आवश्यकता अनुसार सर्जमिन मुचुल्का"], "group": "सिफारिस तथा प्रमाणित", "name": "संरक्षक सिफारिस", "steps": ["निवेदनसहित तोकिएका कागजातहरू वडा कार्यालयमा पेश गर्नुहोस्", "वडाध्यक्षबाट सम्बन्धित कर्मचारीलाई तोक आदेश हुन्छ", "निवेदन दर्ता हुन्छ", "तोकिएका कर्मचारीले आवश्यकता अनुसार सर्जमिन मुचुल्का / प्रतिवेदनसहित सिफारिस वा प्रमाणित तयार गर्छन्", "कार्यालयले तोकेको शुल्क बुझाउनुहोस् (शुल्क कार्यालयमा बुझ्नुहोस्)", "चलानी गरी प्रमाणपत्र / सिफारिस प्राप्त गर्नुहोस्"], "source": "आदर्श गाउँपालिकाको नागरिक वडापत्र (aadarshamun.gov.np) — वडा तर्फ (संरक्षक प्रमाणित / सिफारिस)"}, {"docs": ["निवेदन पत्र", "नागरिकता प्रमाणपत्रको प्रतिलिपि", "नाता प्रमाणित प्रमाणपत्रको प्रतिलिपि", "मृतकको मृत्यु दर्ता प्रमाणपत्र", "हकदार प्रमाणितका लागि स्थलगत सर्जमिन मुचुल्का", "हकदार प्रमाणित गर्ने थप अन्य कागजपत्रहरू"], "group": "सिफारिस तथा प्रमाणित", "name": "हकवाला वा हकदार प्रमाणित", "steps": ["निवेदनसहित तोकिएका कागजातहरू वडा कार्यालयमा पेश गर्नुहोस्", "वडाध्यक्षबाट सम्बन्धित कर्मचारीलाई तोक आदेश हुन्छ", "निवेदन दर्ता हुन्छ", "तोकिएका कर्मचारीले आवश्यकता अनुसार सर्जमिन मुचुल्का / प्रतिवेदनसहित सिफारिस वा प्रमाणित तयार गर्छन्", "कार्यालयले तोकेको शुल्क बुझाउनुहोस् (शुल्क कार्यालयमा बुझ्नुहोस्)", "चलानी गरी प्रमाणपत्र / सिफारिस प्राप्त गर्नुहोस्"], "source": "आदर्श गाउँपालिकाको नागरिक वडापत्र (aadarshamun.gov.np) — वडा तर्फ"}, {"docs": ["निवेदन पत्र (तीन पुस्ते नाता खुलेको)", "जग्गाधनी प्रमाणपुर्जाको प्रतिलिपि", "मृतकको मृत्यु दर्ता प्रमाणपत्र", "नाता प्रमाणित", "हकदारहरूको नागरिकताको प्रतिलिपि", "घर भए घरको नक्सा / नक्सापास प्रमाणपत्रको प्रतिलिपि", "एकीकृत सम्पत्ति कर बुझाएको रसिद"], "group": "सिफारिस तथा प्रमाणित", "name": "जग्गा नामसारी सिफारिस", "steps": ["निवेदनसहित तोकिएका कागजातहरू वडा कार्यालयमा पेश गर्नुहोस्", "वडाध्यक्षबाट सम्बन्धित कर्मचारीलाई तोक आदेश हुन्छ", "निवेदन दर्ता हुन्छ", "तोकिएका कर्मचारीले आवश्यकता अनुसार सर्जमिन मुचुल्का / प्रतिवेदनसहित सिफारिस वा प्रमाणित तयार गर्छन्", "कार्यालयले तोकेको शुल्क बुझाउनुहोस् (शुल्क कार्यालयमा बुझ्नुहोस्)", "चलानी गरी प्रमाणपत्र / सिफारिस प्राप्त गर्नुहोस्"], "source": "आदर्श गाउँपालिकाको नागरिक वडापत्र (aadarshamun.gov.np) — वडा तर्फ · काठमाडौं महानगरपालिकाको नागरिक वडापत्र (citizencharter.kathmandu.gov.np)"}, {"docs": ["निवेदन पत्र", "नागरिकता प्रमाणपत्रको प्रतिलिपि", "जग्गाधनी प्रमाणपुर्जाको प्रतिलिपि (भएसम्म)", "चालु आ.व. सम्मको मालपोत वा एकीकृत सम्पत्ति कर तिरेको रसिद", "जग्गाको कित्ता नम्बर र क्षेत्रफल खुल्ने विवरण", "प्रहरी मुचुल्का / हराएको सूचना (भएमा)"], "group": "सिफारिस तथा प्रमाणित", "name": "जग्गाधनी प्रमाणपुर्जा हराएको सिफारिस", "steps": ["निवेदनसहित तोकिएका कागजातहरू वडा कार्यालयमा पेश गर्नुहोस्", "वडाध्यक्षबाट सम्बन्धित कर्मचारीलाई तोक आदेश हुन्छ", "निवेदन दर्ता हुन्छ", "तोकिएका कर्मचारीले आवश्यकता अनुसार सर्जमिन मुचुल्का / प्रतिवेदनसहित सिफारिस वा प्रमाणित तयार गर्छन्", "कार्यालयले तोकेको शुल्क बुझाउनुहोस् (शुल्क कार्यालयमा बुझ्नुहोस्)", "चलानी गरी प्रमाणपत्र / सिफारिस प्राप्त गर्नुहोस्"], "source": "आदर्श गाउँपालिकाको नागरिक वडापत्र (aadarshamun.gov.np) — वडा तर्फ"}, {"docs": ["निवेदन पत्र", "नागरिकताको प्रतिलिपि", "जग्गाधनी प्रमाणपुर्जाको प्रतिलिपि", "जग्गाको प्रमाणित नापी नक्सा", "चालु आ.व. सम्मको घरजग्गा कर / सम्पत्ति कर तिरेको रसिद वा कर निर्धारण स्वीकृत भएको कागजात", "रायसहितको प्राविधिक निरीक्षण प्रतिवेदन"], "group": "सिफारिस तथा प्रमाणित", "name": "कित्ताकाट सिफारिस", "steps": ["निवेदनसहित तोकिएका कागजातहरू वडा कार्यालयमा पेश गर्नुहोस्", "वडाध्यक्षबाट सम्बन्धित (प्राविधिक) कर्मचारीलाई तोक आदेश हुन्छ", "निवेदन दर्ता हुन्छ", "प्राविधिक कर्मचारीले स्थलगत निरीक्षण गरी प्रतिवेदन तयार गर्छन्", "कार्यालयले तोकेको शुल्क बुझाउनुहोस् (शुल्क कार्यालयमा बुझ्नुहोस्)", "चलानी गरी कित्ताकाट सिफारिस प्राप्त गर्नुहोस्"], "source": "आदर्श गाउँपालिकाको नागरिक वडापत्र (aadarshamun.gov.np) — वडा तर्फ · सूर्योदय नगरपालिकाको नागरिक वडापत्र (suryodayamun.gov.np)"}, {"docs": ["मोही लगत कट्टा हुनुपर्ने पूर्ण विवरण खुलेको निवेदन", "निवेदकको नागरिकताको प्रतिलिपि", "जग्गाधनी प्रमाणपुर्जाको प्रतिलिपि", "मोहीसँग सम्बन्धित कागजात / सहमतिपत्र", "सर्जमिन मुचुल्का गरी बुझ्नुपर्ने भए सर्जमिन साक्षी बस्ने ५ जनाको नागरिकताको प्रतिलिपि", "चालु आ.व. सम्मको घरजग्गा सम्पत्ति कर तिरेको रसिद वा कर निर्धारण स्वीकृत भएको कागजात"], "group": "सिफारिस तथा प्रमाणित", "name": "मोही लगत कट्टा सिफारिस", "steps": ["निवेदनसहित तोकिएका कागजातहरू वडा कार्यालयमा पेश गर्नुहोस्", "वडाध्यक्षबाट सम्बन्धित कर्मचारीलाई तोक आदेश हुन्छ", "निवेदन दर्ता हुन्छ", "तोकिएका कर्मचारीले आवश्यकता अनुसार सर्जमिन मुचुल्का / प्रतिवेदनसहित सिफारिस वा प्रमाणित तयार गर्छन्", "कार्यालयले तोकेको शुल्क बुझाउनुहोस् (शुल्क कार्यालयमा बुझ्नुहोस्)", "चलानी गरी प्रमाणपत्र / सिफारिस प्राप्त गर्नुहोस्"], "source": "सूर्योदय नगरपालिकाको नागरिक वडापत्र (suryodayamun.gov.np)"}, {"docs": ["ब्यहोरा खुलेको निवेदन", "निवेदकको नागरिकता प्रमाणपत्रको प्रतिलिपि", "जग्गाधनी प्रमाणपुर्जाको प्रतिलिपि", "जग्गाको हालसालैको नापी नक्सा वा ट्रेस नक्साको प्रतिलिपि", "चालु आर्थिक वर्षसम्म तिर्नु-बुझाउनुपर्ने सबै कर तिरेको प्रमाण", "घरको फोटो (भएमा)"], "group": "सिफारिस तथा प्रमाणित", "name": "घर पाताल वा भत्के/भत्काएको प्रमाणित", "steps": ["ब्यहोरा खुलेको निवेदनसहित कागजातहरू वडा कार्यालयमा पेश गर्नुहोस्", "निवेदन दर्ता हुन्छ", "कर्मचारीले स्थलगत निरीक्षण / अध्ययन गरी प्रतिवेदन तयार गर्छन् (आवश्यक परे सर्जमिन मुचुल्का)", "कार्यालयले तोकेको शुल्क बुझाउनुहोस् (शुल्क कार्यालयमा बुझ्नुहोस्)", "चलानी गरी घर पाताल प्रमाणित प्राप्त गर्नुहोस्"], "source": "काठमाडौं महानगरपालिकाको नागरिक वडापत्र (citizencharter.kathmandu.gov.np)"}, {"docs": ["जग्गाधनी प्रमाणपुर्जाको प्रतिलिपि", "निवेदकको नागरिकताको प्रतिलिपि"], "group": "सिफारिस तथा प्रमाणित", "name": "जग्गा रेखाङ्कन रोहवर", "steps": ["निवेदनसहित तोकिएका कागजातहरू वडा कार्यालयमा पेश गर्नुहोस्", "वडाध्यक्षबाट सम्बन्धित कर्मचारीलाई तोक आदेश हुन्छ", "निवेदन दर्ता हुन्छ", "तोकिएका कर्मचारीले आवश्यकता अनुसार सर्जमिन मुचुल्का / प्रतिवेदनसहित सिफारिस वा प्रमाणित तयार गर्छन्", "कार्यालयले तोकेको शुल्क बुझाउनुहोस् (शुल्क कार्यालयमा बुझ्नुहोस्)", "चलानी गरी प्रमाणपत्र / सिफारिस प्राप्त गर्नुहोस्"], "source": "टिप्पणी: यस सेवाको विस्तृत आधिकारिक कागजात सूची प्रकाशित वडापत्रमा फेला परेन — माथिको सूची सामान्य हो, अन्तिम सूची वडा कार्यालयमा बुझ्नुहोस्"}, {"docs": ["तीन पुस्ते विवरण खुलेको निवेदन", "नागरिकताको प्रतिलिपि", "जग्गाधनी प्रमाणपुर्जाको प्रमाणित प्रतिलिपि", "हकभोगको स्रोत खुल्ने कागजात", "चालु आ.व. सम्मको घरजग्गा कर / सम्पत्ति कर तिरेको रसिद वा कर निर्धारण स्वीकृत भएको कागजात", "अन्य आवश्यक कागजातहरू"], "group": "सिफारिस तथा प्रमाणित", "name": "धारा तथा विद्युत् मिटर जडान सिफारिस", "steps": ["निवेदनसहित तोकिएका कागजातहरू वडा कार्यालयमा पेश गर्नुहोस्", "वडाध्यक्षबाट सम्बन्धित कर्मचारीलाई तोक आदेश हुन्छ", "निवेदन दर्ता हुन्छ", "तोकिएका कर्मचारीले आवश्यकता अनुसार सर्जमिन मुचुल्का / प्रतिवेदनसहित सिफारिस वा प्रमाणित तयार गर्छन्", "कार्यालयले तोकेको शुल्क बुझाउनुहोस् (शुल्क कार्यालयमा बुझ्नुहोस्)", "चलानी गरी प्रमाणपत्र / सिफारिस प्राप्त गर्नुहोस्"], "source": "सूर्योदय नगरपालिकाको नागरिक वडापत्र (suryodayamun.gov.np) (विद्युत जडान सिफारिस) · आदर्श गाउँपालिकाको नागरिक वडापत्र (aadarshamun.gov.np) — वडा तर्फ"}, {"docs": ["निवेदन पत्र", "नागरिकता प्रमाणपत्रको प्रतिलिपि", "जग्गाधनी प्रमाणपुर्जाको प्रतिलिपि", "घर भए नक्सा / नक्सापास प्रमाणपत्रको प्रतिलिपि", "चालु आ.व. सम्मको एकीकृत सम्पत्ति कर तिरेको रसिदको प्रतिलिपि", "आयस्रोत भए आयस्रोत खुल्ने कागजात", "सर्जमिन मुचुल्का"], "group": "सिफारिस तथा प्रमाणित", "name": "आर्थिक अवस्था सम्पन्नता प्रमाणित", "steps": ["निवेदनसहित तोकिएका कागजातहरू वडा कार्यालयमा पेश गर्नुहोस्", "वडाध्यक्षबाट सम्बन्धित कर्मचारीलाई तोक आदेश हुन्छ", "निवेदन दर्ता हुन्छ", "तोकिएका कर्मचारीले आवश्यकता अनुसार सर्जमिन मुचुल्का / प्रतिवेदनसहित सिफारिस वा प्रमाणित तयार गर्छन्", "कार्यालयले तोकेको शुल्क बुझाउनुहोस् (शुल्क कार्यालयमा बुझ्नुहोस्)", "चलानी गरी प्रमाणपत्र / सिफारिस प्राप्त गर्नुहोस्"], "source": "आदर्श गाउँपालिकाको नागरिक वडापत्र (aadarshamun.gov.np) — वडा तर्फ (आर्थिक अवस्था कमजोर वा सम्पन्न सिफारिस)"}, {"docs": ["निवेदन पत्र", "नागरिकता प्रमाणपत्रको प्रतिलिपि", "जग्गाधनी प्रमाणपुर्जाको प्रतिलिपि (भएमा)", "परिवारको आर्थिक अवस्था खुल्ने विवरण / विपन्नता खुल्ने प्रमाण कागजात", "चालु आ.व. सम्मको एकीकृत सम्पत्ति कर तिरेको रसिदको प्रतिलिपि (भएमा)", "सर्जमिन मुचुल्का"], "group": "सिफारिस तथा प्रमाणित", "name": "आर्थिक अवस्था विपन्नता प्रमाणित", "steps": ["निवेदनसहित तोकिएका कागजातहरू वडा कार्यालयमा पेश गर्नुहोस्", "वडाध्यक्षबाट सम्बन्धित कर्मचारीलाई तोक आदेश हुन्छ", "निवेदन दर्ता हुन्छ", "तोकिएका कर्मचारीले आवश्यकता अनुसार सर्जमिन मुचुल्का / प्रतिवेदनसहित सिफारिस वा प्रमाणित तयार गर्छन्", "कार्यालयले तोकेको शुल्क बुझाउनुहोस् (शुल्क कार्यालयमा बुझ्नुहोस्)", "चलानी गरी प्रमाणपत्र / सिफारिस प्राप्त गर्नुहोस्"], "source": "आदर्श गाउँपालिकाको नागरिक वडापत्र (aadarshamun.gov.np) — वडा तर्फ (आर्थिक अवस्था कमजोर वा सम्पन्न सिफारिस)"}, {"docs": ["निवेदन पत्र", "नागरिकताको प्रतिलिपि", "आयस्रोत खुल्ने कागजात (तलब प्रमाणपत्र / व्यवसाय दर्ता / जग्गाधनी प्रमाणपुर्जा आदि)", "सम्पत्ति / आम्दानी खुल्ने अन्य कागजात"], "group": "सिफारिस तथा प्रमाणित", "name": "आम्दानी तथा आयस्रोत प्रमाणित", "steps": ["निवेदनसहित तोकिएका कागजातहरू वडा कार्यालयमा पेश गर्नुहोस्", "वडाध्यक्षबाट सम्बन्धित कर्मचारीलाई तोक आदेश हुन्छ", "निवेदन दर्ता हुन्छ", "तोकिएका कर्मचारीले आवश्यकता अनुसार सर्जमिन मुचुल्का / प्रतिवेदनसहित सिफारिस वा प्रमाणित तयार गर्छन्", "कार्यालयले तोकेको शुल्क बुझाउनुहोस् (शुल्क कार्यालयमा बुझ्नुहोस्)", "चलानी गरी प्रमाणपत्र / सिफारिस प्राप्त गर्नुहोस्"], "source": "आदर्श गाउँपालिकाको नागरिक वडापत्र (aadarshamun.gov.np) — वडा तर्फ (आर्थिक अवस्था सिफारिसमा आयस्रोत खुल्ने कागजात अनिवार्य भनिएको आधारमा)"}, {"docs": ["स्पष्ट आधार खुलेको निवेदन", "नागरिकता प्रमाणपत्रको प्रतिलिपि", "सम्बन्धित व्यक्तिको नागरिकता / जन्म दर्ता", "अभिभावकको मृत्यु दर्ता (अनाथको हकमा)", "नाता खुल्ने कागजात", "पालनपोषणका लागि आवश्यक आर्थिक आधारको प्रमाण", "स्थलगत अध्ययन (कार्यालयबाट हुने)"], "group": "सिफारिस तथा प्रमाणित", "name": "अशक्त, असहाय तथा अनाथको पालनपोषण सिफारिस", "steps": ["निवेदनसहित तोकिएका कागजातहरू वडा कार्यालयमा पेश गर्नुहोस्", "वडाध्यक्षबाट सम्बन्धित कर्मचारीलाई तोक आदेश हुन्छ", "निवेदन दर्ता हुन्छ", "तोकिएका कर्मचारीले आवश्यकता अनुसार सर्जमिन मुचुल्का / प्रतिवेदनसहित सिफारिस वा प्रमाणित तयार गर्छन्", "कार्यालयले तोकेको शुल्क बुझाउनुहोस् (शुल्क कार्यालयमा बुझ्नुहोस्)", "चलानी गरी प्रमाणपत्र / सिफारिस प्राप्त गर्नुहोस्"], "source": "आदर्श गाउँपालिकाको नागरिक वडापत्र (aadarshamun.gov.np) — वडा तर्फ"}, {"docs": ["निवेदन", "नागरिकताको प्रतिलिपि वा जन्म दर्ता", "कार्यालयबाट उपलब्ध फारम भरेको", "पासपोर्ट साइज फोटो", "अपाङ्गता भएको अङ्ग देखिने भागसहितको फोटो", "अपाङ्ग व्यक्ति स्वयं उपस्थित हुनुपर्ने — सो अवस्था नभए सम्बन्धित कर्मचारीको प्रतिवेदन", "स्वास्थ्य संस्थाबाट अपाङ्गता जाँच / सिफारिस (भएमा)"], "group": "सिफारिस तथा प्रमाणित", "name": "अपाङ्गता परिचयपत्र सिफारिस", "steps": ["निवेदन र फारमसहित कागजातहरू वडा कार्यालयमा पेश गर्नुहोस्", "अपाङ्ग व्यक्ति स्वयं उपस्थित भई जाँच / सनाखत गर्नुहोस् (उपस्थित हुन नसके कर्मचारीले प्रतिवेदन तयार गर्छन्)", "कर्मचारीले आवश्यकता अनुसार प्रतिवेदनसहित सिफारिस तयार गर्छन्", "चलानी गरी अपाङ्गता परिचयपत्रका लागि सिफारिस प्राप्त गर्नुहोस्"], "source": "सूर्योदय नगरपालिकाको नागरिक वडापत्र (suryodayamun.gov.np) (अपाङ्ग सिफारिस) · आदर्श गाउँपालिकाको नागरिक वडापत्र (aadarshamun.gov.np) — वडा तर्फ (अपांग परिचय पत्र)"}, {"docs": ["निवेदन", "नागरिकता प्रमाणपत्रको प्रतिलिपि", "नेपालीमा जारी भएको मूल सिफारिस / प्रमाणपत्र र विषयसँग सम्बन्धित प्रमाण कागजातको प्रतिलिपि", "चालु आ.व. सम्मको मालपोत र घरजग्गा कर वा एकीकृत सम्पत्ति कर तिरेको रसिद"], "group": "सिफारिस तथा प्रमाणित", "name": "अङ्ग्रेजी भाषामा सिफारिस तथा प्रमाणित", "steps": ["निवेदनसहित तोकिएका कागजातहरू वडा कार्यालयमा पेश गर्नुहोस्", "वडाध्यक्षबाट सम्बन्धित कर्मचारीलाई तोक आदेश हुन्छ", "निवेदन दर्ता हुन्छ", "तोकिएका कर्मचारीले आवश्यकता अनुसार सर्जमिन मुचुल्का / प्रतिवेदनसहित सिफारिस वा प्रमाणित तयार गर्छन्", "कार्यालयले तोकेको शुल्क बुझाउनुहोस् (शुल्क कार्यालयमा बुझ्नुहोस्)", "चलानी गरी प्रमाणपत्र / सिफारिस प्राप्त गर्नुहोस्"], "source": "शैलुङ गाउँपालिकाको सेवा सूची (shailungmun.gov.np) — अंग्रेजी सिफारिस तथा प्रमाणित"}, {"docs": ["निवेदन पत्र", "अदालतबाट सम्बन्ध विच्छेद भएको फैसलाको प्रमाणित प्रतिलिपि", "पति र पत्नी दुवैको नागरिकताको प्रतिलिपि १/१ प्रति", "विवाह दर्ता प्रमाणपत्रको प्रतिलिपि"], "group": "पञ्जीकरण (घटना दर्ता)", "name": "सम्बन्ध विच्छेद दर्ता", "steps": ["अदालतको फैसला भएको मितिले ३५ दिनभित्र वडा कार्यालयमा निवेदनसहित कागजात पेश गर्नुहोस् (ढिलो भए जरिवाना लाग्न सक्छ — रकम कार्यालयमा बुझ्नुहोस्)", "कर्मचारीले फैसलाको प्रमाणित प्रतिलिपि र नागरिकता जाँच गर्छन्", "घटना दर्ता किताबमा सम्बन्ध विच्छेद दर्ता हुन्छ", "सम्बन्ध विच्छेद दर्ता प्रमाणपत्र प्राप्त गर्नुहोस्"], "source": "आदर्श गाउँपालिकाको नागरिक वडापत्र (aadarshamun.gov.np) — वडा तर्फ · शैलुङ गाउँपालिकाको सेवा सूची"}, {"docs": ["तोकआदेश भई दर्ता भएको निवेदन", "समूहको विधानको प्रतिलिपि", "वडा कार्यालयको सिफारिस पत्र", "सम्पूर्ण सदस्यको नागरिकता प्रमाणपत्रको प्रतिलिपि", "जिम्मेवार व्यक्तिको पासपोर्ट साइज फोटो", "समूहको छाप", "राजस्व तिरेको रसिद", "समूह गठन निर्णयको प्रतिलिपि"], "group": "कृषि तथा समूह", "name": "कृषक समूह दर्ता", "source": "शुक्लाफाँटा नगरपालिकाको नागरिक वडापत्र २०८० (कृषि/पशुपंक्षी विकास शाखा)", "steps": ["समूह गठन गरी गठन निर्णय गर्नुहोस्", "तोकआदेश भई दर्ता भएको निवेदनसहित माथिका कागजातहरू नगरपालिकाको कृषि / पशुपंक्षी विकास शाखामा पेश गर्नुहोस्", "शाखाले विधान, सदस्य विवरण र कागजात जाँच गर्छ", "राजस्व तिरेको रसिदसहित दर्ता प्रक्रिया अघि बढ्छ", "समूह दर्ता प्रमाणपत्र प्राप्त गर्नुहोस्"]}, {"docs": ["तोकआदेश भई दर्ता भएको निवेदन", "समूह गठन निर्णयको प्रतिलिपि", "समूह दर्ताको सक्कल प्रमाणपत्र", "राजस्व तिरेको रसिद"], "group": "कृषि तथा समूह", "name": "कृषक समूह नवीकरण", "source": "शुक्लाफाँटा नगरपालिकाको नागरिक वडापत्र २०८०", "steps": ["तोकआदेश भई दर्ता भएको निवेदनसहित माथिका कागजातहरू नगरपालिकाको कृषि / पशुपंक्षी विकास शाखामा पेश गर्नुहोस्", "शाखाले समूह दर्ताको सक्कल प्रमाणपत्र र गठन निर्णय जाँच गर्छ", "राजस्व तिरेको रसिद बुझाउनुहोस्", "नवीकरण भएको प्रमाणपत्र / अभिलेख प्राप्त गर्नुहोस्"]}, {"docs": ["जग्गाधनी प्रमाणपुर्जाको प्रतिलिपि", "गत आ.व. सम्मको घरजग्गा कर / एकीकृत सम्पत्ति कर तिरेको रसिद वा कर निर्धारण स्वीकृत भएको कागजात"], "group": "कर तथा व्यवसाय", "name": "मालपोत तथा सम्पत्ति कर भुक्तानी", "steps": ["वडा कार्यालयको कर फाँटमा कागजातसहित जानुहोस्", "तोकिएका फाँटवाला कर्मचारीले बाँकी बक्यौता जाँच गरी यकिन गर्छन्", "तोकिएको रकम बुझाउनुहोस्", "आधिकारिक रसिद प्राप्त गर्नुहोस्"], "source": "सूर्योदय नगरपालिकाको नागरिक वडापत्र (suryodayamun.gov.np) (मालपोत/भूमिकर/सम्पत्ति कर भुक्तानी)"}, {"docs": ["निवेदन पत्र", "घरधनीको नागरिकता प्रमाणपत्रको प्रतिलिपि", "जग्गाधनी प्रमाणपुर्जाको प्रतिलिपि", "घरबहाल सम्झौता पत्रको प्रतिलिपि (बहालमा दिने र लिने दुवैको विवरण खुलेको)", "घरबहाल कर तिरेको रसिद (अघिल्लो भए)"], "group": "कर तथा व्यवसाय", "name": "घरबहाल कर दर्ता", "steps": ["निवेदनसहित तोकिएका कागजातहरू वडा कार्यालयमा पेश गर्नुहोस्", "वडाध्यक्षबाट सम्बन्धित कर्मचारीलाई तोक आदेश हुन्छ", "निवेदन दर्ता हुन्छ", "तोकिएका कर्मचारीले आवश्यकता अनुसार सर्जमिन मुचुल्का / प्रतिवेदनसहित सिफारिस वा प्रमाणित तयार गर्छन्", "कार्यालयले तोकेको शुल्क बुझाउनुहोस् (शुल्क कार्यालयमा बुझ्नुहोस्)", "चलानी गरी प्रमाणपत्र / सिफारिस प्राप्त गर्नुहोस्"], "source": "सुनवल नगरपालिका र पुर्चौडी नगरपालिकाका वडापत्रमा बहालसम्बन्धी कागजात (घरबहाल सम्झौता पत्र, घरबहाल कर रसिद, घरधनीको सनाखत) को आधारमा · प्रक्रिया: सूर्योदय नगरपालिका र सुनवल नगरपालिकाका नागरिक वडापत्रमा प्रकाशित वडा सेवाको मानक प्रक्रिया"}, {"docs": ["आमभेलाको निर्णयको प्रतिलिपि", "समितिका सदस्यहरूको नागरिकताको प्रतिलिपि", "वडा कार्यालयको सिफारिस"], "group": "योजना तथा उपभोक्ता समिति", "name": "उपभोक्ता समिति गठन तथा दर्ता", "steps": ["लाभान्वितहरूको आमभेला गरी उपभोक्ता समिति गठन गर्नुहोस् र निर्णयको प्रतिलिपि तयार गर्नुहोस्", "समितिका सदस्यहरूको नागरिकता प्रतिलिपिसहित वडा कार्यालयमा दर्ताका लागि पेश गर्नुहोस्", "वडा कार्यालयको सिफारिससहित नगरपालिकामा योजना सम्झौता हुन्छ", "सम्झौताअनुसार कार्यान्वयन र अनुगमनपछि भुक्तानी प्रक्रिया अघि बढ्छ (विस्तृत प्रक्रिया कार्यालयमा बुझ्नुहोस्)"]}, {"docs": null, "group": "योजना तथा उपभोक्ता समिति", "name": "योजना सम्झौता तथा भुक्तानी प्रक्रिया", "steps": ["योजना सम्झौता, कार्यान्वयन, प्राविधिक मूल्याङ्कन र भुक्तानीका चरणहरू योजनाअनुसार फरक हुन्छन् — विस्तृत प्रक्रिया नगरपालिका / वडा कार्यालयमा बुझ्नुहोस्"]}, {"docs": ["विवादको विवरण खुल्ने निवेदन", "सम्बन्धित कागजात भए संलग्न गर्नुहोस्", "अन्य आवश्यक कागजात वडा कार्यालयमा बुझ्नुहोस्"], "group": "मेलमिलाप र गुनासो", "name": "मेलमिलाप केन्द्रमा विवाद दर्ता", "steps": ["विवादको विवरण खुल्ने निवेदन वडा कार्यालय / न्यायिक समितिमा दर्ता गर्नुहोस्", "दुवै पक्षलाई मेलमिलाप केन्द्रमा छलफलका लागि बोलाइन्छ", "मेलमिलापकर्ताको रोहबरमा छलफल हुन्छ", "सहमति भए मिलापत्र तयार हुन्छ; सहमति नभए न्यायिक समितिको थप प्रक्रिया अघि बढ्छ"], "source": "स्थानीय सरकार सञ्चालन ऐन, २०७४ अन्तर्गत न्यायिक समिति / मेलमिलाप प्रक्रिया"}, {"docs": ["विद्यालय खोल्ने हकमा: निवेदन पत्रसहित निवेदकको नागरिकता प्रमाणपत्रको प्रतिलिपि", "कक्षा थपको हकमा: कक्षा थपका लागि निवेदन पत्र", "विद्यालय दर्ता प्रमाणपत्रको प्रतिलिपि र नवीकरण गरेको प्रमाणपत्रको प्रतिलिपि (कक्षा थपको हकमा)", "सरकारी बाहेकका विद्यालयका हकमा चालु आ.व. सम्मको मालपोत वा एकीकृत सम्पत्ति कर तिरेको रसिद", "बहालमा भए सम्झौता पत्रको प्रतिलिपि र बहाल कर तिरेको रसिदको प्रतिलिपि"], "group": "शिक्षा", "name": "विद्यालय खोल्ने / कक्षा थप सिफारिस", "steps": ["निवेदनसहित तोकिएका कागजातहरू वडा कार्यालयमा पेश गर्नुहोस्", "वडाध्यक्षबाट सम्बन्धित कर्मचारीलाई तोक आदेश हुन्छ", "निवेदन दर्ता हुन्छ", "तोकिएका कर्मचारीले आवश्यकता अनुसार सर्जमिन मुचुल्का / प्रतिवेदनसहित सिफारिस वा प्रमाणित तयार गर्छन्", "कार्यालयले तोकेको शुल्क बुझाउनुहोस् (शुल्क कार्यालयमा बुझ्नुहोस्)", "चलानी गरी प्रमाणपत्र / सिफारिस प्राप्त गर्नुहोस्"], "source": "आदर्श गाउँपालिकाको नागरिक वडापत्र (aadarshamun.gov.np) — वडा तर्फ (विद्यालय खोल्न / कक्षा थप सिफारिस)"}];
+var NEW_SERVICES=[{"docs": ["निवेदकको नागरिकताको प्रतिलिपि", "सम्बन्धित व्यक्तिको नागरिकता / जन्म दर्ताको प्रतिलिपि", "पासपोर्ट साइज फोटो"], "group": "सिफारिस तथा प्रमाणित", "name": "जीवित रहेको सिफारिस"}, {"docs": ["विवाह दर्ता प्रमाणपत्रको प्रतिलिपि", "पति र पत्नी दुवैको नागरिकताको प्रतिलिपि"], "group": "सिफारिस तथा प्रमाणित", "name": "विवाह प्रमाणित"}, {"docs": ["निवेदकको नागरिकताको प्रतिलिपि", "जन्म दर्ता प्रमाणपत्रको प्रतिलिपि"], "group": "सिफारिस तथा प्रमाणित", "name": "अविवाहित प्रमाणित"}, {"docs": ["जन्म दर्ता प्रमाणपत्रको प्रतिलिपि", "नागरिकता / शैक्षिक प्रमाणपत्र (भएमा)"], "group": "सिफारिस तथा प्रमाणित", "name": "जन्म मिति प्रमाणित"}, {"docs": ["निवेदकको नागरिकताको प्रतिलिपि", "प्रमाणित गराउनुपर्ने विवरण खुल्ने कागजात"], "group": "सिफारिस तथा प्रमाणित", "name": "व्यक्तिगत विवरण प्रमाणित वा सिफारिस"}, {"docs": ["निवेदकको नागरिकताको प्रतिलिपि", "जग्गाधनी प्रमाणपुर्जा / घरधनीसँगको सम्झौता (भाडामा भए)"], "group": "सिफारिस तथा प्रमाणित", "name": "स्थायी तथा अस्थायी बसोबास प्रमाणित"}, {"docs": ["संरक्षक बन्ने र संरक्षण पाउने दुवैको नागरिकता / जन्म दर्ता", "नाता खुल्ने कागजात"], "group": "सिफारिस तथा प्रमाणित", "name": "संरक्षक सिफारिस"}, {"docs": ["मृतकको मृत्यु दर्ता प्रमाणपत्र", "नाता प्रमाणित", "हकदारहरूको नागरिकताको प्रतिलिपि"], "group": "सिफारिस तथा प्रमाणित", "name": "हकवाला वा हकदार प्रमाणित"}, {"docs": ["जग्गाधनी प्रमाणपुर्जाको प्रतिलिपि", "मृतकको मृत्यु दर्ता प्रमाणपत्र", "नाता प्रमाणित", "हकदारहरूको नागरिकताको प्रतिलिपि"], "group": "सिफारिस तथा प्रमाणित", "name": "जग्गा नामसारी सिफारिस"}, {"docs": ["निवेदकको नागरिकताको प्रतिलिपि", "जग्गाको कित्ता नम्बर र क्षेत्रफल खुल्ने विवरण", "प्रहरी मुचुल्का / हराएको सूचना (भएमा)"], "group": "सिफारिस तथा प्रमाणित", "name": "जग्गाधनी प्रमाणपुर्जा हराएको सिफारिस"}, {"docs": ["जग्गाधनी प्रमाणपुर्जाको प्रतिलिपि", "निवेदकको नागरिकताको प्रतिलिपि", "नापी नक्सा (भएमा)"], "group": "सिफारिस तथा प्रमाणित", "name": "कित्ताकाट सिफारिस"}, {"docs": ["जग्गाधनी प्रमाणपुर्जाको प्रतिलिपि", "मोहीसँग सम्बन्धित कागजात / सहमतिपत्र", "दुवै पक्षको नागरिकताको प्रतिलिपि"], "group": "सिफारिस तथा प्रमाणित", "name": "मोही लगत कट्टा सिफारिस"}, {"docs": ["जग्गाधनी प्रमाणपुर्जाको प्रतिलिपि", "निवेदकको नागरिकताको प्रतिलिपि", "घरको फोटो (भएमा)"], "group": "सिफारिस तथा प्रमाणित", "name": "घर पाताल वा भत्के/भत्काएको प्रमाणित"}, {"docs": ["जग्गाधनी प्रमाणपुर्जाको प्रतिलिपि", "निवेदकको नागरिकताको प्रतिलिपि"], "group": "सिफारिस तथा प्रमाणित", "name": "जग्गा रेखाङ्कन रोहवर"}, {"docs": ["निवेदकको नागरिकताको प्रतिलिपि", "जग्गाधनी प्रमाणपुर्जा / घरधनीको प्रमाण"], "group": "सिफारिस तथा प्रमाणित", "name": "धारा तथा विद्युत् मिटर जडान सिफारिस"}, {"docs": ["निवेदकको नागरिकताको प्रतिलिपि", "सम्पत्ति / आम्दानी खुल्ने कागजात"], "group": "सिफारिस तथा प्रमाणित", "name": "आर्थिक अवस्था सम्पन्नता प्रमाणित"}, {"docs": ["निवेदकको नागरिकताको प्रतिलिपि", "परिवारको आर्थिक अवस्था खुल्ने विवरण"], "group": "सिफारिस तथा प्रमाणित", "name": "आर्थिक अवस्था विपन्नता प्रमाणित"}, {"docs": ["निवेदकको नागरिकताको प्रतिलिपि", "आयस्रोत खुल्ने कागजात (तलब प्रमाणपत्र / व्यवसाय दर्ता आदि)"], "group": "सिफारिस तथा प्रमाणित", "name": "आम्दानी तथा आयस्रोत प्रमाणित"}, {"docs": ["सम्बन्धित व्यक्तिको नागरिकता / जन्म दर्ता", "अभिभावकको मृत्यु दर्ता (अनाथको हकमा)", "नाता खुल्ने कागजात"], "group": "सिफारिस तथा प्रमाणित", "name": "अशक्त, असहाय तथा अनाथको पालनपोषण सिफारिस"}, {"docs": ["सम्बन्धित व्यक्तिको नागरिकता / जन्म दर्ताको प्रतिलिपि", "पासपोर्ट साइज फोटो", "स्वास्थ्य संस्थाबाट अपाङ्गता जाँच/सिफारिस"], "group": "सिफारिस तथा प्रमाणित", "name": "अपाङ्गता परिचयपत्र सिफारिस"}, {"docs": ["नेपालीमा जारी भएको मूल सिफारिस / प्रमाणपत्र", "निवेदकको नागरिकताको प्रतिलिपि"], "group": "सिफारिस तथा प्रमाणित", "name": "अङ्ग्रेजी भाषामा सिफारिस तथा प्रमाणित"}, {"docs": ["अदालतको फैसला वा दुवै पक्षको सहमतिपत्र", "पति र पत्नी दुवैको नागरिकताको प्रतिलिपि", "विवाह दर्ता प्रमाणपत्रको प्रतिलिपि"], "group": "पञ्जीकरण (घटना दर्ता)", "name": "सम्बन्ध विच्छेद दर्ता"}, {"docs": ["तोकआदेश भई दर्ता भएको निवेदन", "समूहको विधानको प्रतिलिपि", "वडा कार्यालयको सिफारिस पत्र", "सम्पूर्ण सदस्यको नागरिकता प्रमाणपत्रको प्रतिलिपि", "जिम्मेवार व्यक्तिको पासपोर्ट साइज फोटो", "समूहको छाप", "राजस्व तिरेको रसिद", "समूह गठन निर्णयको प्रतिलिपि"], "group": "कृषि तथा समूह", "name": "कृषक समूह दर्ता", "source": "शुक्लाफाँटा नगरपालिकाको नागरिक वडापत्र २०८० (कृषि/पशुपंक्षी विकास शाखा)"}, {"docs": ["तोकआदेश भई दर्ता भएको निवेदन", "समूह गठन निर्णयको प्रतिलिपि", "समूह दर्ताको सक्कल प्रमाणपत्र", "राजस्व तिरेको रसिद"], "group": "कृषि तथा समूह", "name": "कृषक समूह नवीकरण", "source": "शुक्लाफाँटा नगरपालिकाको नागरिक वडापत्र २०८०"}, {"docs": ["जग्गाधनी प्रमाणपुर्जाको प्रतिलिपि", "अघिल्लो वर्षको कर तिरेको रसिद (भएमा)"], "group": "कर तथा व्यवसाय", "name": "मालपोत तथा सम्पत्ति कर भुक्तानी"}, {"docs": null, "group": "कर तथा व्यवसाय", "name": "घरबहाल कर दर्ता"}, {"docs": ["आमभेलाको निर्णयको प्रतिलिपि", "समितिका सदस्यहरूको नागरिकताको प्रतिलिपि", "वडा कार्यालयको सिफारिस"], "group": "योजना तथा उपभोक्ता समिति", "name": "उपभोक्ता समिति गठन तथा दर्ता"}, {"docs": null, "group": "योजना तथा उपभोक्ता समिति", "name": "योजना सम्झौता तथा भुक्तानी प्रक्रिया"}, {"docs": ["विवादको विवरण खुल्ने निवेदन", "सम्बन्धित कागजात भए संलग्न गर्नुहोस्", "अन्य आवश्यक कागजात वडा कार्यालयमा बुझ्नुहोस्"], "group": "मेलमिलाप र गुनासो", "name": "मेलमिलाप केन्द्रमा विवाद दर्ता"}, {"docs": null, "group": "शिक्षा", "name": "विद्यालय खोल्ने / कक्षा थप सिफारिस"}];
 (function(){
   var wrap=document.getElementById('extSvc');if(!wrap)return;
   var groups=[],gmap={};
   NEW_SERVICES.forEach(function(s){if(!gmap[s.group]){gmap[s.group]=[];groups.push(s.group);}gmap[s.group].push(s);});
-  var svcIdx=0;
   var head=document.createElement('p');head.className='sub';head.style.cssText='color:var(--ink2);margin:4px 0 12px';
-  head.innerHTML='थप <b>'+toNep(NEW_SERVICES.length)+' सेवाहरू</b> — समूहअनुसार फोल्डरमा राखिएका छन्। प्रत्येक सेवामा आवश्यक कागजात, प्रक्रिया र निवेदन ढाँचा दिइएको छ; कागजातको सूची नभएको सेवामा कार्यालयमा बुझ्नुहोस्।';
+  head.innerHTML='थप <b>'+toNep(NEW_SERVICES.length)+' सेवाहरू</b> — समूहअनुसार फोल्डरमा राखिएका छन्। कागजातको सूची नभएको सेवामा कार्यालयमा बुझ्नुहोस्।';
   wrap.appendChild(head);
   groups.forEach(function(g){
     var det=document.createElement('details');det.className='folder';
@@ -3168,15 +2573,9 @@ var NEW_SERVICES=[{"docs": ["निवेदन पत्र", "निवेद�
       var docsHtml=s.docs?('<h4>📄 आवश्यक कागजातहरू ('+toNep(s.docs.length)+')</h4><ul class="checklist">'+s.docs.map(function(x){return '<li>'+x+'</li>';}).join('')+'</ul>')
                          :('<h4>📄 आवश्यक कागजातहरू</h4><p style="margin:0">आवश्यक कागजातको विवरण वडा कार्यालयमा बुझ्नुहोस्</p>');
       var srcHtml=s.source?('<p style="font-size:.86rem;color:var(--ink2);margin:10px 0 0">स्रोत: '+s.source+'</p>'):'';
-      var stepsHtml=s.steps?('<h4>🔄 प्रक्रिया</h4><ol class="steps">'+s.steps.map(function(x){return '<li>'+x+'</li>';}).join('')+'</ol>'):'';
-      var fid='xfmt'+(svcIdx++);
-      var fmtHtml='<h4>✍️ निवेदन ढाँचा</h4><div class="appfmt" id="'+fid+'">'+appFormat(s.name)+'</div>'
-        +'<div class="btnrow"><button class="btn ghost" type="button" data-copy="'+fid+'">📋 ढाँचा कपी गर्नुहोस्</button><button class="btn ghost" type="button" data-dl="'+fid+'">⬇️ डाउनलोड (.txt)</button><button class="btn ghost" type="button" data-print="'+fid+'">🖨️ प्रिन्ट</button></div>';
       return '<details class="svc"><summary><span>'+s.name+'</span><span class="n">विस्तृत सेवा</span></summary><div class="body">'
         +docsHtml
-        +stepsHtml
         +'<div class="fee-note">💰 '+FEE+'</div>'
-        +fmtHtml
         +srcHtml
         +'</div></details>';
     }).join('');
@@ -3186,7 +2585,7 @@ var NEW_SERVICES=[{"docs": ["निवेदन पत्र", "निवेद�
 })();
 
 /* ---------- 📚 अध्ययन कक्षा — कक्षा ५, ८ र १० का भिडियोहरू (grade फोल्डर) ---------- */
-var CLASS_VIDEOS=[{"channel": "Nani & Babu", "grade": "नर्सरी / KG", "id": "H3if5Xf4uFc", "subject": "बालगीत", "title": "Tali Bajou ताली बजाउ | Nepali Rhymes for Kids | बाल गीत"}, {"channel": "Chhunumunu TV", "grade": "नर्सरी / KG", "id": "CBNHbE50kZY", "subject": "वर्णमाला", "title": "Ka, Kha, Ga, Gha Song — Learning Nepali Alphabets (क, ख, ग, घ बाल गीत)"}, {"channel": "Nani & Babu", "grade": "नर्सरी / KG", "id": "NGdJxP7EXe4", "subject": "गिन्ती", "title": "Ek Dui Tin एक दुई तीन | Nepali Rhymes for Kids | बाल गीत"}, {"channel": "PANI MUNI MACHHA", "grade": "नर्सरी / KG", "id": "AwKb7yRGQjg", "subject": "बालगीत", "title": "Pani Muni Machha पानी मुनि माछा — Popular Nepali Nursery Rhyme"}, {"channel": "NCED Virtual (राष्ट्रिय शैक्षिक तालिम केन्द्र)", "grade": "कक्षा १–४", "id": "CDjl9SivQ3M", "subject": "गणित", "title": "कक्षा १ | मेरो गणित | पाठ ११ | २० सम्मका सङ्ख्याहरूको घटाउ"}, {"channel": "NCED Virtual (राष्ट्रिय शैक्षिक तालिम केन्द्र)", "grade": "कक्षा १–४", "id": "BaXlvIBocTQ", "subject": "नेपाली", "title": "कक्षा २ | नेपाली | मेरो प्यारो परिवार"}, {"channel": "NCED Virtual (राष्ट्रिय शैक्षिक तालिम केन्द्र)", "grade": "कक्षा १–४", "id": "xTzLLUld5KY", "subject": "अंग्रेजी", "title": "Class 3 English Unit 1 — Telling Time (Daily Routine)"}, {"channel": "NCED Virtual (राष्ट्रिय शैक्षिक तालिम केन्द्र)", "grade": "कक्षा १–४", "id": "cgpfJDr7SGs", "subject": "गणित", "title": "Class 4 Mathematics Unit 4 — Percentage"}, {"channel": "NCED Virtual (राष्ट्रिय शैक्षिक तालिम केन्द्र)", "grade": "कक्षा ५", "id": "ZyZhQDEpWRY", "subject": "गणित", "title": "कक्षा ५ गणित पाठ १ — ज्यामिती"}, {"channel": "NCED Virtual (राष्ट्रिय शैक्षिक तालिम केन्द्र)", "grade": "कक्षा ५", "id": "m1MQFCYVp98", "subject": "गणित", "title": "कक्षा ५ गणित पाठ १ — ज्यामिति (भाग २)"}, {"channel": "NCED Virtual (राष्ट्रिय शैक्षिक तालिम केन्द्र)", "grade": "कक्षा ५", "id": "zRT1j0lrSYI", "subject": "अंग्रेजी", "title": "Class 5 English Lesson 1 — Meeting People"}, {"channel": "Nepal Online School", "grade": "कक्षा ५", "id": "JFJMJl-0krw", "subject": "अंग्रेजी", "title": "Class 5 English Unit 1 — Expressing Wants"}, {"channel": "NCED Virtual (राष्ट्रिय शैक्षिक तालिम केन्द्र)", "grade": "कक्षा ६–७", "id": "1jUtB4NgDjs", "subject": "विज्ञान", "title": "Class 6 Science and Technology Unit 1 — Scientific Learning"}, {"channel": "NCED Virtual (राष्ट्रिय शैक्षिक तालिम केन्द्र)", "grade": "कक्षा ६–७", "id": "5ASEXWysx0M", "subject": "अंग्रेजी", "title": "Class 6 English Unit 5 — Getting Started"}, {"channel": "NCED Virtual (राष्ट्रिय शैक्षिक तालिम केन्द्र)", "grade": "कक्षा ६–७", "id": "APenfVCUAhQ", "subject": "गणित", "title": "Class 7 Math Lesson 1 — Sets"}, {"channel": "Jyoti Tuition center", "grade": "कक्षा ६–७", "id": "gY5guhRiV_g", "subject": "गणित", "title": "Class 7 Set — Chapter 1 Exercise 1.1 (Compulsory Math)"}, {"channel": "Nepal Online School", "grade": "कक्षा ८ (BLE)", "id": "O2Ads0EH42A", "subject": "विज्ञान", "title": "Class 8 Science Chapter 1 — Measurement"}, {"channel": "Nepal Online School", "grade": "कक्षा ८ (BLE)", "id": "i_70244sCFc", "subject": "विज्ञान", "title": "Class 8 Science Chapter 2 — Velocity and Acceleration"}, {"channel": "MindYourChoices", "grade": "कक्षा ८ (BLE)", "id": "0DbRS8OgkRA", "subject": "गणित", "title": "BLE Class 8 Math 2082 — Question with Answer"}, {"channel": "Devchuli Deep Learning Hub Nepal", "grade": "कक्षा ८ (BLE)", "id": "SBpxNjtPIpo", "subject": "अंग्रेजी", "title": "Class 8 English — Very Important Essays (BLE 2083)"}, {"channel": "PLR Education", "grade": "कक्षा ८ (BLE)", "id": "PwIlTnP1Q08", "subject": "नेपाली", "title": "नेपाली कक्षा ८ — सहिदहरुको सम्झनामा (पूरा अभ्याससहित)"}, {"channel": "Gurukul Nepal", "grade": "कक्षा ८ (BLE)", "id": "X73UTFrOI7Q", "subject": "सामाजिक अध्ययन", "title": "Class 8 Social Studies Model Questions Solution 2081"}, {"channel": "Ambition Guru -SEE", "grade": "कक्षा ९–१० (SEE)", "id": "3lvoJ9bUEyw", "subject": "गणित", "title": "Class 10 Math — SEE Maharevision (One Shot)"}, {"channel": "Dipendra Education Tech", "grade": "कक्षा ९–१० (SEE)", "id": "-ksXpt0yg-A", "subject": "गणित", "title": "SEE 2083 Class 10 Maths Model Question Paper"}, {"channel": "UDAAN NEPAL", "grade": "कक्षा ९–१० (SEE)", "id": "02cnytJQsH4", "subject": "विज्ञान", "title": "Scientific Study — Class 10 Science (SEE)"}, {"channel": "Excel with Roma", "grade": "कक्षा ९–१० (SEE)", "id": "FVX1fNgtp4c", "subject": "अंग्रेजी", "title": "Direct & Indirect Speech One Shot — Class 10 English Grammar (SEE 2083)"}, {"channel": "NK-1st Foundation", "grade": "कक्षा ९–१० (SEE)", "id": "Ax__M-NZOU0", "subject": "नेपाली", "title": "Class 10 Nepali Byakaran One Shot (SEE 2082)"}, {"channel": "Gurubaa", "grade": "कक्षा ९–१० (SEE)", "id": "whLJ8CoHvLI", "subject": "सामाजिक अध्ययन", "title": "Class 10 Social Studies Unit 1 — हामी र हाम्रो समाज"}, {"channel": "Gurukul Nepal", "grade": "कक्षा ९–१० (SEE)", "id": "43jRDMNqwzQ", "subject": "विज्ञान", "title": "Class 9 Science Chapter 1 Solution 2081 — Scientific Study"}, {"channel": "Let's Science With Amir Ali", "grade": "कक्षा ९–१० (SEE)", "id": "Pgq5wbRyuzE", "subject": "गणित", "title": "Class 9 Math Chapter 1 — Sets Exercise 1.1"}, {"channel": "Virtual School Nepal", "grade": "कक्षा ९–१० (SEE)", "id": "vMl4uNSVC0g", "subject": "विज्ञान", "title": "Class 9 Science — Solubility Part 1: Mixture and its Types"}, {"channel": "Sky EduCourse", "grade": "कक्षा ११–१२ (+2)", "id": "j38taqdgCcw", "subject": "भौतिक विज्ञान", "title": "Complete Physics NEB Class 11 (Day 1) — Dynamics"}, {"channel": "NEB DOSE", "grade": "कक्षा ११–१२ (+2)", "id": "VTNfQ3uskC8", "subject": "रसायन विज्ञान", "title": "Nitrogen and Its Compounds One Shot — Class 11 Chemistry (NEB)"}, {"channel": "NEB DOSE", "grade": "कक्षा ११–१२ (+2)", "id": "crkVeNTV5l0", "subject": "नेपाली", "title": "Class 11 Nepali — All Chapter Summary (NEB)"}, {"channel": "Gurubaa", "grade": "कक्षा ११–१२ (+2)", "id": "u9CzuJ_IsH8", "subject": "लेखा", "title": "Class 12 Account One Shot — All Numerical Explained (NEB)"}, {"channel": "Secret Education", "grade": "Bachelor (स्नातक)", "id": "wloVslAJFJ0", "subject": "लेखा", "title": "BBS 1st Year Account Chapter 7 — Accounting for Receivable (Full Class)"}, {"channel": "Gurubaa", "grade": "Bachelor (स्नातक)", "id": "sL4Cn-ob9XU", "subject": "अर्थशास्त्र", "title": "BBS 1st Year Economics Unit 1 — Microeconomics Full Chapter (PPC)"}, {"channel": "Gurubaa", "grade": "Bachelor (स्नातक)", "id": "rlkas7LNEDE", "subject": "लेखा", "title": "BBS 1st Year Account — Important Theory Questions with Answers (All Chapters)"}, {"channel": "EDU GLOBAL FOUNDATION", "grade": "Bachelor (स्नातक)", "id": "WTfwdcwv1Sw", "subject": "तथ्याङ्कशास्त्र", "title": "Basic Probability Part 1 — Important Question Solution (BBS/BBA Statistics, TU)"}, {"channel": "EDU GLOBAL FOUNDATION", "grade": "Master (स्नातकोत्तर)", "id": "XkNDxXQ__oA", "subject": "तथ्याङ्कशास्त्र", "title": "Estimation Part 1 — Introduction in Nepali (MBS/MBA Statistics, TU)"}, {"channel": "GyanFalcon Academy", "grade": "Master (स्नातकोत्तर)", "id": "yqd9ddAtdSk", "subject": "तथ्याङ्कशास्त्र", "title": "Poisson Distribution Day 1 — MBS 1st Sem Statistical Methods (TU)"}];
+var CLASS_VIDEOS=[{"channel": "Ambition Guru -SEE", "grade": "कक्षा १० (SEE)", "id": "3lvoJ9bUEyw", "subject": "गणित", "title": "Class 10 Math — SEE Maharevision (One Shot)"}, {"channel": "Dipendra Education Tech", "grade": "कक्षा १० (SEE)", "id": "-ksXpt0yg-A", "subject": "गणित", "title": "SEE 2083 Class 10 Maths Model Question Paper"}, {"channel": "UDAAN NEPAL", "grade": "कक्षा १० (SEE)", "id": "02cnytJQsH4", "subject": "विज्ञान", "title": "Scientific Study — Class 10 Science (SEE)"}, {"channel": "Excel with Roma", "grade": "कक्षा १० (SEE)", "id": "FVX1fNgtp4c", "subject": "अंग्रेजी", "title": "Direct & Indirect Speech One Shot — Class 10 English Grammar (SEE 2083)"}, {"channel": "NK-1st Foundation", "grade": "कक्षा १० (SEE)", "id": "Ax__M-NZOU0", "subject": "नेपाली", "title": "Class 10 Nepali Byakaran One Shot (SEE 2082)"}, {"channel": "Gurubaa", "grade": "कक्षा १० (SEE)", "id": "whLJ8CoHvLI", "subject": "सामाजिक अध्ययन", "title": "Class 10 Social Studies Unit 1 — हामी र हाम्रो समाज"}, {"channel": "Nepal Online School", "grade": "कक्षा ८ (BLE)", "id": "O2Ads0EH42A", "subject": "विज्ञान", "title": "Class 8 Science Chapter 1 — Measurement"}, {"channel": "Nepal Online School", "grade": "कक्षा ८ (BLE)", "id": "i_70244sCFc", "subject": "विज्ञान", "title": "Class 8 Science Chapter 2 — Velocity and Acceleration"}, {"channel": "MindYourChoices", "grade": "कक्षा ८ (BLE)", "id": "0DbRS8OgkRA", "subject": "गणित", "title": "BLE Class 8 Math 2082 — Question with Answer"}, {"channel": "Devchuli Deep Learning Hub Nepal", "grade": "कक्षा ८ (BLE)", "id": "SBpxNjtPIpo", "subject": "अंग्रेजी", "title": "Class 8 English — Very Important Essays (BLE 2083)"}, {"channel": "PLR Education", "grade": "कक्षा ८ (BLE)", "id": "PwIlTnP1Q08", "subject": "नेपाली", "title": "नेपाली कक्षा ८ — सहिदहरुको सम्झनामा (पूरा अभ्याससहित)"}, {"channel": "Gurukul Nepal", "grade": "कक्षा ८ (BLE)", "id": "X73UTFrOI7Q", "subject": "सामाजिक अध्ययन", "title": "Class 8 Social Studies Model Questions Solution 2081"}, {"channel": "NCED Virtual (राष्ट्रिय शैक्षिक तालिम केन्द्र)", "grade": "कक्षा ५", "id": "ZyZhQDEpWRY", "subject": "गणित", "title": "कक्षा ५ गणित पाठ १ — ज्यामिती"}, {"channel": "NCED Virtual (राष्ट्रिय शैक्षिक तालिम केन्द्र)", "grade": "कक्षा ५", "id": "m1MQFCYVp98", "subject": "गणित", "title": "कक्षा ५ गणित पाठ १ — ज्यामिति (भाग २)"}, {"channel": "NCED Virtual (राष्ट्रिय शैक्षिक तालिम केन्द्र)", "grade": "कक्षा ५", "id": "zRT1j0lrSYI", "subject": "अंग्रेजी", "title": "Class 5 English Lesson 1 — Meeting People"}, {"channel": "Nepal Online School", "grade": "कक्षा ५", "id": "JFJMJl-0krw", "subject": "अंग्रेजी", "title": "Class 5 English Unit 1 — Expressing Wants"}];
 (function(){
   var wrap=document.getElementById('studyFolders');if(!wrap)return;
   var grades=[],gmap={};
@@ -3395,20 +2794,6 @@ function toEng(s){return String(s).replace(/[०-९]/g,function(d){return NEP.i
 function cleanPhone(raw){return toEng(raw).replace(/[\s-]/g,'');}
 function validPhone(raw){return /^(97|98)\d{8}$/.test(cleanPhone(raw));}
 function todayBs(){var bs=adToBs(new Date());return toNep(bs.y)+"/"+toNep(bs.m+1)+"/"+toNep(bs.d);}
-var APP_TEMPLATES={
- sifaris:{addr:'वडाध्यक्ष',subject:'…………………… सिफारिस सम्बन्धमा',body:'उपरोक्त सम्बन्धमा म/हामी …………………………………… लाई …………………………………… प्रयोजनका लागि …………………………………… सिफारिस आवश्यक परेको हुँदा आवश्यक कागजात संलग्न गरी यो निवेदन पेश गरेको छु/छौं। नियमानुसार सिफारिस गरिदिनुहुन विनम्र अनुरोध गर्दछु/गर्दछौं।'},
- gunaso:{addr:'वडाध्यक्ष',subject:'गुनासो सम्बन्धमा',body:'उपरोक्त सम्बन्धमा हाम्रो टोल/बस्तीमा …………………………………… सम्बन्धी समस्या रहेको व्यहोरा जानकारी गराउँदछु/छौं। विवरण: …………………………………… । यसले …………………………………… असर परेको छ। उक्त समस्याको छानबिन गरी समाधान गरिदिनुहुन अनुरोध गर्दछु/गर्दछौं।'},
- rti:{addr:'सूचना अधिकारी',subject:'सूचनाको हक सम्बन्धी ऐन, २०६४ बमोजिम सूचना उपलब्ध गराइदिने बारे',body:'नेपालको संविधानको धारा २७ तथा सूचनाको हक सम्बन्धी ऐन, २०६४ को दफा ३ र ७ अनुसार मलाई देहायको सूचना/प्रमाणित प्रतिलिपि आवश्यक परेको हुँदा उपलब्ध गराइदिनुहुन यो निवेदन पेश गरेको छु।\n\nमाग गरिएको सूचना:\n१. ……………………………………\n२. ……………………………………\nप्रयोजन: ……………………………………\n\nउक्त सूचना ऐनको दफा ७(२) बमोजिम उपलब्ध गराइदिनुहुन अनुरोध गर्दछु। सूचना उपलब्ध गराउँदा लाग्ने कानुनबमोजिमको दस्तुर बुझाउन म तयार छु।'},
- sahayog:{addr:'वडाध्यक्ष',subject:'सहयोग / अनुदान उपलब्ध गराइदिने बारे',body:'उपरोक्त सम्बन्धमा म/हामी …………………………………… । मेरो/हाम्रो अवस्था …………………………………… रहेको हुँदा …………………………………… का लागि सहयोग/अनुदान आवश्यक परेको छ। आवश्यक कागजात संलग्न गरी यो निवेदन पेश गरेको छु/छौं। नियमानुसार सहयोग/अनुदान उपलब्ध गराइदिनुहुन विनम्र अनुरोध गर्दछु/गर्दछौं।'},
- samasya:{addr:'वडाध्यक्ष',subject:'बाटो / पानी / बिजुली समस्या समाधान गरिदिने बारे',body:'उपरोक्त सम्बन्धमा हाम्रो टोल …………………………………… मा बाटो/पानी/बिजुली सम्बन्धी देहायको समस्या रहेको जानकारी गराउँदछु/छौं।\nसमस्या: ……………………………………\nकहिलेदेखि: ……………………………………\nपरिरहेको असर: ……………………………………\nस्थलगत निरीक्षण गरी समस्या समाधान गरिदिनुहुन अनुरोध गर्दछु/गर्दछौं।'},
- anya:{addr:'वडाध्यक्ष',subject:'',body:''}
-};
-document.getElementById('aType').addEventListener('change',function(){
-  var t=APP_TEMPLATES[this.value];if(!t)return;
-  document.getElementById('aAddr').value=t.addr;
-  document.getElementById('aSubject').value=t.subject;
-  document.getElementById('aBody').value=t.body;
-});
 document.getElementById('appForm').addEventListener('submit',function(e){
   e.preventDefault();
   var rawPhone=document.getElementById('aPhone').value.trim();
@@ -4684,7 +4069,7 @@ var SANGRAH=[["HH_a6aRO1TE","संकटमोचन हनुमान अष�
     if(ytPlayer&&ytPlayer.destroy){try{ytPlayer.destroy();}catch(e){}}
     ytPlayer=null;
     if(sgVideo){sgVideo.classList.remove('hasvid');sgVideo.innerHTML='<span>तलको सूचीबाट एउटा भजन छान्नुहोस् ▶</span>';}
-    studyReset();sportsReset();
+    studyReset();
     video.classList.add('hasvid');
     video.innerHTML='<iframe id="bhajanYtFrame" src="https://www.youtube.com/embed/'+BHAJANS[i].id+'?rel=0&autoplay=1&enablejsapi=1'+(startSec>5?'&start='+Math.floor(startSec):'')+'" title="'+BHAJANS[i].t+' — YouTube प्लेयर" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>';
     ytBind();
@@ -4707,7 +4092,7 @@ var SANGRAH=[["HH_a6aRO1TE","संकटमोचन हनुमान अष�
     ytPlayer=null;
     video.classList.remove('hasvid');
     video.innerHTML='<span>📜 भजन संग्रहको गीत बजिरहेको छ — भिडियो “भजन संग्रह” खण्डमा हेर्नुहोस्</span>';
-    studyReset();sportsReset();
+    studyReset();
     if(sgVideo){sgVideo.classList.add('hasvid');
     sgVideo.innerHTML='<iframe id="bhajanYtFrame" src="https://www.youtube.com/embed/'+SANGRAH[ci][0]+'?rel=0&autoplay=1&enablejsapi=1'+(startSec>5?'&start='+Math.floor(startSec):'')+'" title="'+SANGRAH[ci][1]+' — YouTube प्लेयर" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>';}
     ytBind();
@@ -4730,7 +4115,7 @@ var SANGRAH=[["HH_a6aRO1TE","संकटमोचन हनुमान अष�
     ytPlayer=null;
     video.classList.remove('hasvid');
     video.innerHTML='<span>▶ खोजबाट छानिएको भिडियो बजिरहेको छ — भिडियो “भजन संग्रह” खण्डमा हेर्नुहोस्</span>';
-    studyReset();sportsReset();
+    studyReset();
     if(sgVideo){sgVideo.classList.add('hasvid');
     sgVideo.innerHTML='<iframe id="bhajanYtFrame" src="https://www.youtube.com/embed/'+id+'?rel=0&autoplay=1&enablejsapi=1'+(startSec>5?'&start='+Math.floor(startSec):'')+'" title="खोजबाट छानिएको YouTube भिडियो" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>';}
     ytBind();
@@ -4759,7 +4144,6 @@ var SANGRAH=[["HH_a6aRO1TE","संकटमोचन हनुमान अष�
     video.classList.remove('hasvid');
     video.innerHTML='<span>▶ अध्ययन भिडियो बजिरहेको छ — “अध्ययन कक्षा” खण्डमा हेर्नुहोस्</span>';
     if(sgVideo){sgVideo.classList.remove('hasvid');sgVideo.innerHTML='<span>तलको सूचीबाट एउटा भजन छान्नुहोस् ▶</span>';}
-    sportsReset();
     sv.classList.add('hasvid');
     sv.innerHTML='<iframe id="bhajanYtFrame" src="https://www.youtube.com/embed/'+id+'?rel=0&autoplay=1&enablejsapi=1" title="अध्ययन भिडियो — YouTube प्लेयर" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>';
     ytBind();
@@ -4769,37 +4153,6 @@ var SANGRAH=[["HH_a6aRO1TE","संकटमोचन हनुमान अष�
     if(sv.scrollIntoView){try{sv.scrollIntoView({behavior:'smooth',block:'center'});}catch(e){}}
   }
   window.__playStudy=playStudy;
-
-  /* ----- 🏏 खेलकुद: आफ्नै खण्डको बाकस, तर उही केन्द्रीय player र pause/resume समन्वयक (playStudy कै ढाँचा) ----- */
-  function sportsReset(){
-    var pv=document.getElementById('sportsVideo');
-    if(pv){pv.classList.remove('hasvid');pv.innerHTML='<span>तलको फोल्डरबाट एउटा खेल भिडियो छान्नुहोस् ▶</span>';}
-  }
-  function playSport(id,title){
-    var pv=document.getElementById('sportsVideo');
-    if(!pv){playExternal(id,title,0);return;}
-    saveWatchPos();
-    extId=id;extTitle=title||'खेल भिडियो';
-    collCurrent=-1;current=-1;
-    bhajanWanted=true;bhajanUserPaused=false;ytState=-1;ytReady=false;pauseByUs=false;pausePending=false;miniPauseWanted=false;
-    stackDropBhajan();bhajanOnTop=true;autoTrack=-1;autoColl=-1;autoExt=null;cancelResumeRetry();
-    clearResume();
-    pauseAllVideos();
-    if(ytPlayer&&ytPlayer.destroy){try{ytPlayer.destroy();}catch(e){}}
-    ytPlayer=null;
-    video.classList.remove('hasvid');
-    video.innerHTML='<span>▶ खेल भिडियो बजिरहेको छ — “खेलकुद” खण्डमा हेर्नुहोस्</span>';
-    if(sgVideo){sgVideo.classList.remove('hasvid');sgVideo.innerHTML='<span>तलको सूचीबाट एउटा भजन छान्नुहोस् ▶</span>';}
-    studyReset();sportsReset();
-    pv.classList.add('hasvid');
-    pv.innerHTML='<iframe id="bhajanYtFrame" src="https://www.youtube.com/embed/'+id+'?rel=0&autoplay=1&enablejsapi=1" title="खेल भिडियो — YouTube प्लेयर" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>';
-    ytBind();
-    fab.classList.add('playing');
-    fab.textContent='🎶';
-    markOn();
-    if(pv.scrollIntoView){try{pv.scrollIntoView({behavior:'smooth',block:'center'});}catch(e){}}
-  }
-  window.__playSport=playSport;
   function stopBhajan(resumeVid){
     saveWatchPos(); /* रोक्नुअघि हालको track को हेरिएको progress सेभ (player destroy हुनुअघि) */
     stopping=true;
@@ -4813,7 +4166,7 @@ var SANGRAH=[["HH_a6aRO1TE","संकटमोचन हनुमान अष�
     video.classList.remove('hasvid');
     video.innerHTML='<span>तलको सूचीबाट एउटा भजन/मन्त्र छान्नुहोस् ▶</span>';
     if(sgVideo){sgVideo.classList.remove('hasvid');sgVideo.innerHTML='<span>तलको सूचीबाट एउटा भजन छान्नुहोस् ▶</span>';}
-    studyReset();sportsReset();
+    studyReset();
     fab.classList.remove('playing');
     fab.textContent='🎵';
     markOn();
